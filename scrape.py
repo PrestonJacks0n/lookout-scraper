@@ -368,6 +368,43 @@ async def run(companies):
     return results
 
 
+CARRY_HOURS = 48
+
+
+def carry_forward(results):
+    """A board that fails this run keeps the postings it had when last read (up to CARRY_HOURS old).
+
+    Every so often a GitHub runner gets blocked by Workday and a few other boards, so a whole run loses
+    their postings. The board still shows as failed; its error says the postings shown are from the last read.
+    """
+    now = dt.datetime.now(dt.timezone.utc)
+    prev = {}
+    try:
+        old = json.loads((OUT / "postings.json").read_text())
+        for r in old.get("companies", []):
+            read_at = r.get("read_at") or (old.get("generated_at_utc") if r.get("status") == "ok" else None)
+            if read_at and r.get("postings"):
+                prev[r["name"]] = (read_at, r["postings"])
+    except Exception:
+        pass
+    for r in results:
+        if r["status"] == "ok":
+            r["read_at"] = now.isoformat(timespec="seconds")
+            continue
+        if r["postings"] or r["name"] not in prev:
+            continue
+        read_at, posts = prev[r["name"]]
+        try:
+            age = now - dt.datetime.fromisoformat(read_at)
+        except ValueError:
+            continue
+        if age > dt.timedelta(hours=CARRY_HOURS):
+            continue
+        pt = dt.datetime.fromisoformat(read_at).astimezone(dt.timezone(dt.timedelta(hours=-8)))
+        r["postings"], r["read_at"] = posts, read_at
+        r["error"] = f"showing {len(posts)} postings last read {pt.strftime('%b %d %H:%M')} PT; this run: {r['error']}"
+
+
 def write_outputs(results):
     now = dt.datetime.now(dt.timezone.utc)
     pt = now.astimezone(dt.timezone(dt.timedelta(hours=-8)))
@@ -381,6 +418,7 @@ def write_outputs(results):
             "ok": sum(r["status"] == "ok" for r in results),
             "failed": sum(r["status"] == "failed" for r in results),
             "postings": sum(len(r["postings"]) for r in results),
+            "carried_forward": sum(r["status"] == "failed" and bool(r["postings"]) for r in results),
         },
         "companies": results,
     }
@@ -402,7 +440,7 @@ def write_outputs(results):
            f"{feed['summary']['ok']} boards read, {feed['summary']['failed']} failed, {feed['summary']['postings']} internship postings.",
            "STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.", ""]
     for r in results:
-        txt.append(f"STATUS | {r['name']} | {r['status']} | {r['method']} | {r['error'][:120] if r['status'] == 'failed' else ''}")
+        txt.append(f"STATUS | {r['name']} | {r['status']} | {r['method']} | {r['error'][:160] if r['status'] == 'failed' else ''}")
     txt.append("")
     dropped = 0
     for r in results:
@@ -447,6 +485,7 @@ def main():
     if only:
         companies = [c for c in companies if c["name"].lower() in only]
     results = asyncio.run(run(companies))
+    carry_forward(results)
     feed = write_outputs(results)
     print((OUT / "report.md").read_text()[:6000])
     try:
