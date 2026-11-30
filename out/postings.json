@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-11-30T00:13:51+00:00",
- "generated_at_pacific_approx": "2026-11-29 16:13",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/46327434632",
+ "generated_at_utc": "2026-11-30T08:21:16+00:00",
+ "generated_at_pacific_approx": "2026-11-30 00:21",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/46380625696",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 30,
-  "failed": 2,
-  "postings": 135
+  "ok": 29,
+  "failed": 3,
+  "postings": 137
  },
  "companies": [
   {
@@ -22,6 +22,12 @@
      "title": "Internships",
      "location": "",
      "url": "https://www.kaiserpermanentejobs.org/internships",
+     "posted": ""
+    },
+    {
+     "title": "Consulting Master's Intern",
+     "location": "Pleasanton, CA, Remote, Temporary, Full-time, Day shift, 40 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008",
      "posted": ""
     },
     {
@@ -52,12 +58,6 @@
      "title": "Pharmacy Intern",
      "location": "Sacramento, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/sacramento/pharmacy-intern/641/103576516784",
-     "posted": ""
-    },
-    {
-     "title": "Consulting Master's Intern",
-     "location": "Pleasanton, CA, Remote, Temporary, Full-time, Day shift, 40 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008",
      "posted": ""
     },
     {
@@ -109,7 +109,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.0
+   "seconds": 9.8
   },
   {
    "name": "Intuit",
@@ -234,7 +234,7 @@
      "posted": ""
     }
    ],
-   "seconds": 23.8
+   "seconds": 24.6
   },
   {
    "name": "Qualcomm",
@@ -273,35 +273,41 @@
      "location": "San Diego, California, United States of America",
      "url": "https://careers.qualcomm.com/careers/job/446720740553",
      "posted": ""
+    },
+    {
+     "title": "2026 Intern-Machine Learning/AI Engineer",
+     "location": "Beijing, China",
+     "url": "https://careers.qualcomm.com/careers/job/446717251723",
+     "posted": ""
     }
    ],
-   "seconds": 8.7
+   "seconds": 9.1
   },
   {
    "name": "ResMed",
-   "method": "browser (api fallback)",
+   "method": "workday",
    "source": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
    "status": "ok",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs",
-   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
+   "error": "",
+   "detail": "api: 321 jobs checked",
    "postings": [
     {
      "title": "Intern, Manufacturing Engineering",
      "location": "Singapore, Singapore",
      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Engineering_JR_053879-1",
-     "posted": "Posted 25 Days Ago"
+     "posted": "Posted 26 Days Ago"
     },
     {
      "title": "Intern, Manufacturing Digital Transformation",
      "location": "Singapore, Singapore",
      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Digital-Transformation_JR_054269",
-     "posted": "Posted 25 Days Ago"
+     "posted": "Posted 26 Days Ago"
     },
     {
      "title": "Intern, Manufacturing Project Lead",
      "location": "Singapore, Singapore",
      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Project-Lead_JR_053375-2",
-     "posted": "Posted 25 Days Ago"
+     "posted": "Posted 26 Days Ago"
     },
     {
      "title": "Technical Service & Support Intern LATAM",
@@ -310,7 +316,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 12.5
+   "seconds": 3.4
   },
   {
    "name": "Shield AI",
@@ -328,7 +334,7 @@
    "source": "https://careers.servicenow.com/jobs/?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "api: 194 jobs checked",
+   "detail": "api: 193 jobs checked",
    "postings": [
     {
      "title": "Security Software Engineer Intern",
@@ -504,7 +510,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.3
+   "seconds": 8.4
   },
   {
    "name": "General Atomics",
@@ -575,7 +581,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.7
+   "seconds": 7.2
   },
   {
    "name": "Viasat",
@@ -658,7 +664,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.7
+   "seconds": 8.5
   },
   {
    "name": "Drata",
@@ -668,7 +674,7 @@
    "error": "",
    "detail": "api: 23 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Cordial",
@@ -688,7 +694,7 @@
    "error": "",
    "detail": "api: 50 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Scripps Health",
@@ -698,7 +704,7 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 11.2
+   "seconds": 9.5
   },
   {
    "name": "Illumina",
@@ -708,7 +714,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
    "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 11.2
+   "seconds": 10.5
   },
   {
    "name": "Turquoise Health",
@@ -718,7 +724,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 167 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 9.1
+   "seconds": 20.5
   },
   {
    "name": "Cortica",
@@ -728,7 +734,7 @@
    "error": "",
    "detail": "api: 47 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Aya Healthcare",
@@ -738,7 +744,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 6.6
+   "seconds": 7.2
   },
   {
    "name": "Dexcom",
@@ -755,7 +761,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.2
+   "seconds": 7.7
   },
   {
    "name": "LPL Financial",
@@ -769,19 +775,19 @@
      "title": "Intern 2027 - FAR Program - Business Management & Service Transformation",
      "location": "Fort Mill/Charlotte",
      "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Service-Transformation---Data-Analytics_R-053219",
-     "posted": "Posted 13 Days Ago"
+     "posted": "Posted 14 Days Ago"
     },
     {
      "title": "New Grad Summer 2027 - Financial Service Professional (Fort Mill)",
      "location": "Fort Mill/Charlotte",
      "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598",
-     "posted": "Posted 13 Days Ago"
+     "posted": "Posted 14 Days Ago"
     },
     {
      "title": "Intern 2027 - Business Development",
      "location": "2 Locations",
      "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926",
-     "posted": "Posted 17 Days Ago"
+     "posted": "Posted 18 Days Ago"
     },
     {
      "title": "Intern 2027 - Transition Support Partner",
@@ -814,7 +820,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 10.9
+   "seconds": 33.6
   },
   {
    "name": "Experian",
@@ -843,7 +849,7 @@
      "posted": "2026-10-19"
     }
    ],
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "name": "Petco",
@@ -866,7 +872,7 @@
      "posted": ""
     }
    ],
-   "seconds": 11.2
+   "seconds": 9.6
   },
   {
    "name": "SDCCU",
@@ -876,7 +882,7 @@
    "error": "",
    "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 10.5
+   "seconds": 9.9
   },
   {
    "name": "Navy Federal",
@@ -959,13 +965,19 @@
      "posted": "2026-09-09"
     },
     {
+     "title": "Summer Associate Internship (Product Security Engineer)",
+     "location": "Vienna, VA, United States",
+     "url": "",
+     "posted": "2026-09-09"
+    },
+    {
      "title": "Interns",
      "location": "",
      "url": "",
      "posted": ""
     }
    ],
-   "seconds": 12.9
+   "seconds": 9.8
   },
   {
    "name": "Axos",
@@ -1042,7 +1054,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 10.9
+   "seconds": 11.1
   },
   {
    "name": "Trust+Will",
@@ -1052,7 +1064,7 @@
    "error": "",
    "detail": "api: 4 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Clear Street",
@@ -1069,7 +1081,7 @@
      "posted": "2026-11-13"
     }
    ],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Schwab",
@@ -1104,7 +1116,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.4
+   "seconds": 10.2
   },
   {
    "name": "In-N-Out",
@@ -1114,7 +1126,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 6.4
+   "seconds": 6.3
   },
   {
    "name": "Reef",
@@ -1124,17 +1136,17 @@
    "error": "",
    "detail": "browser: http 200, 3 links, 16 json responses, title 'Career Center | Recruitment'",
    "postings": [],
-   "seconds": 7.9
+   "seconds": 6.9
   },
   {
    "name": "WD-40",
    "method": "browser",
    "source": "https://www.wd40company.com/careers/current-opportunities/",
-   "status": "ok",
-   "error": "",
-   "detail": "browser: http 200, 111 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
+   "status": "failed",
+   "error": "browser: blocked or error page (http 500, 0 links, 0 json responses, title '')",
+   "detail": "",
    "postings": [],
-   "seconds": 7.3
+   "seconds": 5.8
   },
   {
    "name": "Karl Strauss",
@@ -1144,7 +1156,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 8.9
+   "seconds": 9.1
   },
   {
    "name": "AleSmith",
@@ -1154,7 +1166,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 32.0
+   "seconds": 31.5
   }
  ]
 }
