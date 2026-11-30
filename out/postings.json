@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-11-30T08:21:16+00:00",
- "generated_at_pacific_approx": "2026-11-30 00:21",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/46380625696",
+ "generated_at_utc": "2026-11-30T23:26:10+00:00",
+ "generated_at_pacific_approx": "2026-11-30 15:26",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/46536270821",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 29,
-  "failed": 3,
-  "postings": 137
+  "ok": 30,
+  "failed": 2,
+  "postings": 135
  },
  "companies": [
   {
@@ -86,6 +86,12 @@
     },
     {
      "title": "Intern Pharmacist",
+     "location": "Fontana, CA, Onsite, Regular, Part-time, Variable shift, 16 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/fontana/intern-pharmacist/641/104010787616",
+     "posted": ""
+    },
+    {
+     "title": "Intern Pharmacist",
      "location": "Panorama City, CA, Onsite, Regular, Part-time, Variable shift, 24 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/panorama-city/intern-pharmacist/641/102658456928",
      "posted": ""
@@ -101,15 +107,9 @@
      "location": "Los Angeles, CA, Onsite, Regular, Part-time, Variable shift, 24 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist-pt24/641/99721284064",
      "posted": ""
-    },
-    {
-     "title": "Inpatient Pharmacy Intern - Capitol Hill/Seattle",
-     "location": "Seattle, WA, Onsite, Regular, Part-time, Variable shift, 8 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/seattle/inpatient-pharmacy-intern-capitol-hill-seattle/641/103441713264",
-     "posted": ""
     }
    ],
-   "seconds": 9.8
+   "seconds": 9.6
   },
   {
    "name": "Intuit",
@@ -234,7 +234,7 @@
      "posted": ""
     }
    ],
-   "seconds": 24.6
+   "seconds": 24.3
   },
   {
    "name": "Qualcomm",
@@ -242,18 +242,12 @@
    "source": "https://careers.qualcomm.com/careers?query=intern&location=United%20States",
    "status": "ok",
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100",
-   "detail": "browser: http 200, 44 links, 17 json responses, title 'intern at United States | Qualcomm'",
+   "detail": "browser: http 200, 44 links, 18 json responses, title 'intern at United States | Qualcomm'",
    "postings": [
     {
      "title": "Finance & Accounting Internship - Summer 2027",
      "location": "San Diego, California, United States of America",
      "url": "https://careers.qualcomm.com/careers/job/446721159170",
-     "posted": ""
-    },
-    {
-     "title": "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "location": "San Diego, California, United States of America",
-     "url": "https://careers.qualcomm.com/careers/job/446720740636",
      "posted": ""
     },
     {
@@ -275,21 +269,27 @@
      "posted": ""
     },
     {
+     "title": "Wireless Systems Engineering Internship - Summer 2027",
+     "location": "San Diego, California, United States of America; Boxborough, Massachusetts, United States of America; New Jersey, United States of America; Santa Clara, California, United States of America",
+     "url": "https://careers.qualcomm.com/careers/job/446720740637",
+     "posted": ""
+    },
+    {
      "title": "2026 Intern-Machine Learning/AI Engineer",
      "location": "Beijing, China",
      "url": "https://careers.qualcomm.com/careers/job/446717251723",
      "posted": ""
     }
    ],
-   "seconds": 9.1
+   "seconds": 9.8
   },
   {
    "name": "ResMed",
-   "method": "workday",
+   "method": "browser (api fallback)",
    "source": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
    "status": "ok",
-   "error": "",
-   "detail": "api: 321 jobs checked",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs",
+   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
    "postings": [
     {
      "title": "Intern, Manufacturing Engineering",
@@ -316,7 +316,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 3.4
+   "seconds": 11.4
   },
   {
    "name": "Shield AI",
@@ -326,7 +326,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "name": "ServiceNow",
@@ -510,7 +510,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.4
+   "seconds": 8.1
   },
   {
    "name": "General Atomics",
@@ -581,7 +581,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.2
+   "seconds": 8.1
   },
   {
    "name": "Viasat",
@@ -589,7 +589,7 @@
    "source": "https://careers.viasat.com/jobs?keywords=intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 65 links, 23 json responses, title 'Viasat Careers'",
+   "detail": "browser: http 200, 61 links, 23 json responses, title 'Viasat Careers'",
    "postings": [
     {
      "title": "Industrial Engineer Intern",
@@ -602,12 +602,6 @@
      "location": "Tempe",
      "url": "https://careers.viasat.com/jobs/6691?lang=en-us",
      "posted": "2026-11-06T21:22:00+0000"
-    },
-    {
-     "title": "Mechanical Engineering Intern",
-     "location": "Carlsbad",
-     "url": "https://careers.viasat.com/jobs/10181?lang=en-us",
-     "posted": "2026-11-23T21:13:00+0000"
     },
     {
      "title": "Embedded Software Engineer Intern - Viasat Government",
@@ -640,12 +634,6 @@
      "posted": ""
     },
     {
-     "title": "Read More about Mechanical Engineering Intern 10181",
-     "location": "",
-     "url": "https://careers.viasat.com/jobs/10181?lang=en-us",
-     "posted": ""
-    },
-    {
      "title": "Read More about Embedded Software Engineer Intern - Viasat Government 10478",
      "location": "",
      "url": "https://careers.viasat.com/jobs/10478?lang=en-us",
@@ -664,7 +652,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.5
+   "seconds": 9.7
   },
   {
    "name": "Drata",
@@ -672,9 +660,9 @@
    "source": "drata",
    "status": "ok",
    "error": "",
-   "detail": "api: 23 jobs checked",
+   "detail": "api: 15 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Cordial",
@@ -694,7 +682,7 @@
    "error": "",
    "detail": "api: 50 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Scripps Health",
@@ -704,7 +692,7 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 9.5
+   "seconds": 9.3
   },
   {
    "name": "Illumina",
@@ -714,7 +702,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
    "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 10.5
+   "seconds": 11.3
   },
   {
    "name": "Turquoise Health",
@@ -722,9 +710,9 @@
    "source": "https://turquoise.health/careers",
    "status": "ok",
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
-   "detail": "browser: http 200, 167 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
+   "detail": "browser: http 200, 173 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 20.5
+   "seconds": 9.9
   },
   {
    "name": "Cortica",
@@ -732,9 +720,9 @@
    "source": "cortica",
    "status": "ok",
    "error": "",
-   "detail": "api: 47 jobs checked",
+   "detail": "api: 48 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Aya Healthcare",
@@ -744,7 +732,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.2
+   "seconds": 6.7
   },
   {
    "name": "Dexcom",
@@ -761,7 +749,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.7
+   "seconds": 9.7
   },
   {
    "name": "LPL Financial",
@@ -820,7 +808,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 33.6
+   "seconds": 10.0
   },
   {
    "name": "Experian",
@@ -828,7 +816,7 @@
    "source": "https://jobs.experian.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "api: 62 jobs checked",
+   "detail": "api: 65 jobs checked",
    "postings": [
     {
      "title": "Operations Assistant Internship",
@@ -872,7 +860,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.6
+   "seconds": 12.5
   },
   {
    "name": "SDCCU",
@@ -882,7 +870,7 @@
    "error": "",
    "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 9.9
+   "seconds": 9.8
   },
   {
    "name": "Navy Federal",
@@ -953,12 +941,6 @@
      "posted": "2026-09-09"
     },
     {
-     "title": "Intern - Year Round (Systems Support)",
-     "location": "Pensacola, FL, United States",
-     "url": "",
-     "posted": "2026-11-20"
-    },
-    {
      "title": "Summer Associate Internship (Consumer Lending Experience Management)",
      "location": "Vienna, VA, United States",
      "url": "",
@@ -971,13 +953,19 @@
      "posted": "2026-09-09"
     },
     {
+     "title": "Intern - Year Round (Systems Support)",
+     "location": "Pensacola, FL, United States",
+     "url": "",
+     "posted": "2026-11-20"
+    },
+    {
      "title": "Interns",
      "location": "",
      "url": "",
      "posted": ""
     }
    ],
-   "seconds": 9.8
+   "seconds": 8.5
   },
   {
    "name": "Axos",
@@ -1054,7 +1042,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 11.1
+   "seconds": 9.9
   },
   {
    "name": "Trust+Will",
@@ -1062,9 +1050,9 @@
    "source": "trustwill",
    "status": "ok",
    "error": "",
-   "detail": "api: 4 jobs checked",
+   "detail": "api: 2 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Clear Street",
@@ -1072,7 +1060,7 @@
    "source": "clearstreet",
    "status": "ok",
    "error": "",
-   "detail": "api: 31 jobs checked",
+   "detail": "api: 29 jobs checked",
    "postings": [
     {
      "title": "Co-Op Program (Computer Science)",
@@ -1081,7 +1069,7 @@
      "posted": "2026-11-13"
     }
    ],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Schwab",
@@ -1089,7 +1077,7 @@
    "source": "https://www.schwabjobs.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 65 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab'",
+   "detail": "browser: http 200, 66 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab'",
    "postings": [
     {
      "title": "Interns",
@@ -1116,7 +1104,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.2
+   "seconds": 23.5
   },
   {
    "name": "In-N-Out",
@@ -1136,17 +1124,17 @@
    "error": "",
    "detail": "browser: http 200, 3 links, 16 json responses, title 'Career Center | Recruitment'",
    "postings": [],
-   "seconds": 6.9
+   "seconds": 9.0
   },
   {
    "name": "WD-40",
    "method": "browser",
    "source": "https://www.wd40company.com/careers/current-opportunities/",
-   "status": "failed",
-   "error": "browser: blocked or error page (http 500, 0 links, 0 json responses, title '')",
-   "detail": "",
+   "status": "ok",
+   "error": "",
+   "detail": "browser: http 200, 110 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 5.8
+   "seconds": 8.5
   },
   {
    "name": "Karl Strauss",
@@ -1156,7 +1144,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 9.1
+   "seconds": 8.9
   },
   {
    "name": "AleSmith",
@@ -1166,7 +1154,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 31.5
+   "seconds": 31.7
   }
  ]
 }

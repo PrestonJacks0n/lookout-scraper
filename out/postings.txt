@@ -1,11 +1,11 @@
-LOOKOUT SCRAPER FEED · generated 2026-11-30 00:21 Pacific (2026-11-30T08:21:16+00:00)
-29 boards read, 3 failed, 137 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-11-30 15:26 Pacific (2026-11-30T23:26:10+00:00)
+30 boards read, 2 failed, 135 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
 STATUS | Intuit | ok | browser | 
 STATUS | Qualcomm | ok | browser (api fallback) | 
-STATUS | ResMed | ok | workday | 
+STATUS | ResMed | ok | browser (api fallback) | 
 STATUS | Shield AI | ok | lever | 
 STATUS | ServiceNow | ok | smartrecruiters | 
 STATUS | Teradata | ok | browser | 
@@ -31,7 +31,7 @@ STATUS | Clear Street | ok | greenhouse |
 STATUS | Schwab | ok | browser | 
 STATUS | In-N-Out | failed | browser | browser: page asks for a login (title: Login | In-N-Out)
 STATUS | Reef | ok | browser | 
-STATUS | WD-40 | failed | browser | browser: blocked or error page (http 500, 0 links, 0 json responses, title '')
+STATUS | WD-40 | ok | browser | 
 STATUS | Karl Strauss | ok | browser | 
 STATUS | AleSmith | ok | browser | 
 
@@ -46,10 +46,10 @@ POSTING | Kaiser Permanente | Consulting Bachelor's Intern | Pasadena, CA, Flexi
 POSTING | Kaiser Permanente | Consulting Master's Intern | Pasadena, CA, Flexible, Regular, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/pasadena/consulting-master-s-intern/641/103232041440
 POSTING | Kaiser Permanente | Cybersecurity Master's Intern | Pasadena, CA, Flexible, Regular, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/pasadena/cybersecurity-master-s-intern/641/103276809584
 POSTING | Kaiser Permanente | Intern Pharmacist | Los Angeles, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist/641/98719524864
+POSTING | Kaiser Permanente | Intern Pharmacist | Fontana, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/fontana/intern-pharmacist/641/104010787616
 POSTING | Kaiser Permanente | Intern Pharmacist | Panorama City, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/panorama-city/intern-pharmacist/641/102658456928
 POSTING | Kaiser Permanente | Intern Pharmacist | Ontario, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/ontario/intern-pharmacist/641/102168622080
 POSTING | Kaiser Permanente | Intern Pharmacist PT24 | Los Angeles, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist-pt24/641/99721284064
-POSTING | Kaiser Permanente | Inpatient Pharmacy Intern - Capitol Hill/Seattle | Seattle, WA, Onsite, Regular, Part-time, Variable shift, 8 hours |  | https://www.kaiserpermanentejobs.org/job/seattle/inpatient-pharmacy-intern-capitol-hill-seattle/641/103441713264
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
 POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
 POSTING | Intuit | Summer 2027: MBA Corporate Strategy & Development Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-corporate-strategy-and-development-intern/27595/101313096080
@@ -70,10 +70,10 @@ POSTING | Intuit | Summer 2027: MBA Marketing Intern, Out-Market Investment Diag
 POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
 POSTING | Intuit | Summer 2027: Sales Intern, Core SMB/EMM | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-sales-intern-core-smb-emm/27595/101580723824
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
-POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
 POSTING | Qualcomm | Embedded Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720737089
 POSTING | Qualcomm | Software Engineering Internship - Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740529
 POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
+POSTING | Qualcomm | Wireless Systems Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720740637
 POSTING | ServiceNow | Security Software Engineer Intern | Kirkland, Washington, United States | 2026-11-20 | https://jobs.smartrecruiters.com/ServiceNow/744000162827365
 POSTING | ServiceNow | Corporate Business Development Intern - MBA | San Francisco, CALIFORNIA, United States | 2026-11-20 | https://jobs.smartrecruiters.com/ServiceNow/744000162808049
 POSTING | ServiceNow | Corporate Strategy Manager Intern - MBA | Santa Clara, CALIFORNIA, United States | 2026-11-20 | https://jobs.smartrecruiters.com/ServiceNow/744000162629690
@@ -110,13 +110,11 @@ POSTING | General Atomics | Intern - Manufacturing |  |  | https://sjobs.brassri
 POSTING | General Atomics | Intern - Business |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234643
 POSTING | Viasat | Industrial Engineer Intern | Duluth | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Industrial Engineer Intern | Tempe | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
-POSTING | Viasat | Mechanical Engineering Intern | Carlsbad | 2026-11-23T21:13:00+0000 | https://careers.viasat.com/jobs/10181?lang=en-us
 POSTING | Viasat | Embedded Software Engineer Intern - Viasat Government | Tempe | 2026-11-23T17:27:00+0000 | https://careers.viasat.com/jobs/10478?lang=en-us
 POSTING | Viasat | Program Management Intern | Duluth | 2026-11-19T15:45:00+0000 | https://careers.viasat.com/jobs/8491?lang=en-us
 POSTING | Viasat | Early career internships |  |  | https://careers.viasat.com/internships
 POSTING | Viasat | Read More about Industrial Engineer Intern 6691 |  |  | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Read More about Industrial Engineer Intern 6692 |  |  | https://careers.viasat.com/jobs/6692?lang=en-us
-POSTING | Viasat | Read More about Mechanical Engineering Intern 10181 |  |  | https://careers.viasat.com/jobs/10181?lang=en-us
 POSTING | Viasat | Read More about Embedded Software Engineer Intern - Viasat Government 10478 |  |  | https://careers.viasat.com/jobs/10478?lang=en-us
 POSTING | Viasat | Read More about Program Management Intern 8491 |  |  | https://careers.viasat.com/jobs/8491?lang=en-us
 POSTING | Viasat | Early careers internship |  |  | https://careers.viasat.com/internships
@@ -142,9 +140,9 @@ POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - S
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - Security) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Legal) | Vienna, VA, United States | 2026-09-09 | 
-POSTING | Navy Federal | Intern - Year Round (Systems Support) | Pensacola, FL, United States | 2026-11-20 | 
 POSTING | Navy Federal | Summer Associate Internship (Consumer Lending Experience Management) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | 2026-09-09 | 
+POSTING | Navy Federal | Intern - Year Round (Systems Support) | Pensacola, FL, United States | 2026-11-20 | 
 POSTING | Navy Federal | Interns |  |  | 
 POSTING | Axos | Accounting Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5607
 POSTING | Axos | Finance Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5614
