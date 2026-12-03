@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-02T13:54:28+00:00",
- "generated_at_pacific_approx": "2026-12-02 05:54",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/46896182204",
+ "generated_at_utc": "2026-12-03T16:36:17+00:00",
+ "generated_at_pacific_approx": "2026-12-03 08:36",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/47151954767",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 29,
-  "failed": 3,
-  "postings": 142
+  "ok": 26,
+  "failed": 6,
+  "postings": 89
  },
  "companies": [
   {
@@ -16,7 +16,7 @@
    "source": "https://www.kaiserpermanentejobs.org/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 74 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente'",
+   "detail": "browser: http 200, 74 links, 2 json responses, title 'Search our Job Opportunities at Kaiser Permanente'",
    "postings": [
     {
      "title": "Internships",
@@ -32,14 +32,14 @@
     },
     {
      "title": "Pharmacy Intern",
-     "location": "San Jose, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264",
+     "location": "Redwood City, CA, Onsite, Regular, Call-in/On-Call, Day shift, 1 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/redwood-city/pharmacy-intern/641/104121166272",
      "posted": ""
     },
     {
      "title": "Pharmacy Intern",
-     "location": "Vacaville, CA, Onsite, Regular, Call-in/On-Call, Day shift, 1 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/vacaville/pharmacy-intern/641/103704296672",
+     "location": "San Jose, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264",
      "posted": ""
     },
     {
@@ -74,6 +74,18 @@
     },
     {
      "title": "Intern Pharmacist",
+     "location": "Victorville, CA, Onsite, Regular, Part-time, Variable shift, 16 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/victorville/intern-pharmacist/641/104104299216",
+     "posted": ""
+    },
+    {
+     "title": "Intern Pharmacist",
+     "location": "Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160",
+     "posted": ""
+    },
+    {
+     "title": "Intern Pharmacist",
      "location": "Fontana, CA, Onsite, Regular, Part-time, Variable shift, 16 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/fontana/intern-pharmacist/641/104010787616",
      "posted": ""
@@ -85,31 +97,13 @@
      "posted": ""
     },
     {
-     "title": "Intern Pharmacist",
-     "location": "Ontario, CA, Onsite, Regular, Part-time, Variable shift, 16 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/ontario/intern-pharmacist/641/102168622080",
-     "posted": ""
-    },
-    {
      "title": "Intern Pharmacist PT24",
      "location": "Los Angeles, CA, Onsite, Regular, Part-time, Variable shift, 24 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist-pt24/641/99721284064",
      "posted": ""
-    },
-    {
-     "title": "Inpatient Pharmacy Intern - Capitol Hill/Seattle",
-     "location": "Seattle, WA, Onsite, Regular, Part-time, Variable shift, 8 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/seattle/inpatient-pharmacy-intern-capitol-hill-seattle/641/103441713264",
-     "posted": ""
-    },
-    {
-     "title": "Speech Clinical Fellows Year Intern, Pediatrics",
-     "location": "San Rafael, Marin, CA, Onsite, Regular, Full-time, Day shift, 40 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/san-rafael/speech-clinical-fellows-year-intern-pediatrics/641/102818032512",
-     "posted": ""
     }
    ],
-   "seconds": 11.9
+   "seconds": 9.5
   },
   {
    "name": "Intuit",
@@ -127,114 +121,96 @@
     },
     {
      "title": "Summer 2027 Product Manager Intern",
-     "location": "Multiple Locations Save",
+     "location": "Multiple Locations",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632",
      "posted": ""
     },
     {
      "title": "Summer 2027: Product Design Intern",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648",
      "posted": ""
     },
     {
      "title": "Summer 2027: AI Science Intern",
-     "location": "Multiple Locations Save",
+     "location": "Multiple Locations",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536",
      "posted": ""
     },
     {
      "title": "Summer 2027: Cybersecurity Compliance Intern",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192",
      "posted": ""
     },
     {
      "title": "Summer 2027: MBA Strategic Finance Intern, GBSG",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576",
      "posted": ""
     },
     {
      "title": "Summer 2027: Technical Compliance Manager Intern",
-     "location": "San Diego, California Save",
+     "location": "San Diego, California",
      "url": "https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496",
      "posted": ""
     },
     {
      "title": "Summer 2027: PhD AI Research Intern",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776",
      "posted": ""
     },
     {
      "title": "Summer 2027: MBA Finance Strategy Intern",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-finance-strategy-intern/27595/101319972336",
      "posted": ""
     },
     {
-     "title": "Summer 2027: MBA Pricing & Monetization Strategy Intern",
-     "location": "Mountain View, California Save",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-pricing-and-monetization-strategy-intern/27595/101313096048",
-     "posted": ""
-    },
-    {
      "title": "Summer 2027: MS Fraud & Risk Intern",
-     "location": "Multiple Locations Save",
+     "location": "Multiple Locations",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744",
      "posted": ""
     },
     {
      "title": "Summer 2027: Technical Program Manager (TPM) Intern",
-     "location": "Multiple Locations Save",
+     "location": "Multiple Locations",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664",
      "posted": ""
     },
     {
      "title": "Summer 2027: MBA Strategic Finance Intern, Consumer Group",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560",
      "posted": ""
     },
     {
      "title": "Summer 2027: Strategic MBA Finance Intern, Consumer Group",
-     "location": "San Diego, California Save",
+     "location": "San Diego, California",
      "url": "https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544",
      "posted": ""
     },
     {
      "title": "Summer 2027: MBA Product Marketing Intern, Payments",
-     "location": "Mountain View, California Save",
+     "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448",
      "posted": ""
     },
     {
      "title": "Summer 2027: MBA Strategic Sourcing Intern, Technology",
-     "location": "San Diego, California Save",
+     "location": "San Diego, California",
      "url": "https://jobs.intuit.com/job/san-diego/summer-2027-mba-strategic-sourcing-intern-technology/27595/101062769088",
      "posted": ""
     },
     {
-     "title": "Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF)",
+     "title": "Summer 2027: MBA Strategic Finance Intern, Tech Eco",
      "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376",
-     "posted": ""
-    },
-    {
-     "title": "Summer 2027: Cybersecurity Compliance Intern",
-     "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192",
-     "posted": ""
-    },
-    {
-     "title": "Summer 2027: MBA Strategic Finance Intern, Corporate FP&A",
-     "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896",
+     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624",
      "posted": ""
     }
    ],
-   "seconds": 24.4
+   "seconds": 23.6
   },
   {
    "name": "Qualcomm",
@@ -242,7 +218,7 @@
    "source": "https://careers.qualcomm.com/careers?query=intern&location=United%20States",
    "status": "ok",
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100",
-   "detail": "browser: http 200, 45 links, 13 json responses, title 'intern at United States | Qualcomm'",
+   "detail": "browser: http 200, 44 links, 17 json responses, title 'intern at United States | Qualcomm'",
    "postings": [
     {
      "title": "Finance & Accounting Internship - Summer 2027",
@@ -275,42 +251,17 @@
      "posted": ""
     }
    ],
-   "seconds": 7.9
+   "seconds": 7.5
   },
   {
    "name": "ResMed",
-   "method": "workday",
+   "method": "browser (api fallback)",
    "source": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
-   "status": "ok",
-   "error": "",
-   "detail": "api: 324 jobs checked",
-   "postings": [
-    {
-     "title": "Intern, Manufacturing Engineering",
-     "location": "Singapore, Singapore",
-     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Engineering_JR_053879-1",
-     "posted": "Posted 28 Days Ago"
-    },
-    {
-     "title": "Intern, Manufacturing Digital Transformation",
-     "location": "Singapore, Singapore",
-     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Digital-Transformation_JR_054269",
-     "posted": "Posted 28 Days Ago"
-    },
-    {
-     "title": "Intern, Manufacturing Project Lead",
-     "location": "Singapore, Singapore",
-     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Project-Lead_JR_053375-2",
-     "posted": "Posted 28 Days Ago"
-    },
-    {
-     "title": "Technical Service & Support Intern LATAM",
-     "location": "Brooklin, Sao Paulo, BR",
-     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Technical-Service---Support-Intern-LATAM_JR_047268-1",
-     "posted": "Posted 30+ Days Ago"
-    }
-   ],
-   "seconds": 7.9
+   "status": "failed",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
+   "detail": "",
+   "postings": [],
+   "seconds": 12.7
   },
   {
    "name": "Shield AI",
@@ -320,7 +271,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "ServiceNow",
@@ -328,166 +279,9 @@
    "source": "https://careers.servicenow.com/jobs/?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "api: 191 jobs checked",
-   "postings": [
-    {
-     "title": "Security Software Engineer Intern",
-     "location": "Kirkland, Washington, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162827365",
-     "posted": "2026-11-20"
-    },
-    {
-     "title": "Corporate Business Development Intern - MBA",
-     "location": "San Francisco, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162808049",
-     "posted": "2026-11-20"
-    },
-    {
-     "title": "Outbound Product Manager Intern",
-     "location": "Dublin, , Ireland",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162748649",
-     "posted": "2026-11-20"
-    },
-    {
-     "title": "Corporate Strategy Manager Intern - MBA",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162629690",
-     "posted": "2026-11-20"
-    },
-    {
-     "title": "Associate Accessibility Engineer Intern",
-     "location": "Dublin, , Ireland",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162586889",
-     "posted": "2026-11-19"
-    },
-    {
-     "title": "Forward Deployed Solution Engineer Intern (Masters Summer 2027)",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161936020",
-     "posted": "2026-11-16"
-    },
-    {
-     "title": "Inbound Product Manager (Masters Summer 2027)",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161885234",
-     "posted": "2026-11-16"
-    },
-    {
-     "title": "AI Identity Intern",
-     "location": "Kirkland, Washington, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161594249",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Security Engineer Intern",
-     "location": "Kirkland, Washington, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161592679",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Sr Outbound Product Manager Intern (MBA Summer 2027)",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161590090",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Strategic Operations Intern (Summer 2027 - Masters Degree)",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161583461",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Sr Inbound Product Manager Intern (MBA Summer 2027)",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161584449",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Information Security Analyst Intern",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161550869",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "AI Security Engineer Intern",
-     "location": "San Diego, California, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161548289",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Intern – Business Development Representative (Native/Fluent Dutch, Finnish, Danish, Norwegian, Swedish, Spanish, Italian, Swedish, Arabic OR French Speaking)",
-     "location": "Dublin, , Ireland",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161449069",
-     "posted": "2026-11-13"
-    },
-    {
-     "title": "Product Security Intern",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161385779",
-     "posted": "2026-11-12"
-    },
-    {
-     "title": "Assoc Detection Engineering Intern",
-     "location": "Kirkland, Washington, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161210069",
-     "posted": "2026-11-12"
-    },
-    {
-     "title": "Assoc Security Engineering & Automation Intern",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209810",
-     "posted": "2026-11-12"
-    },
-    {
-     "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209600",
-     "posted": "2026-11-12"
-    },
-    {
-     "title": "Assoc Information Security Engineer Intern",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161204235",
-     "posted": "2026-11-12"
-    },
-    {
-     "title": "Finance Intern - Undergrad Summer 2027",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159255618",
-     "posted": "2026-11-02"
-    },
-    {
-     "title": "Experience Team – Associate Product Design Internships – Summer 2027",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158130527",
-     "posted": "2026-10-27"
-    },
-    {
-     "title": "Experience Team – Associate Technical Writing Internships – Summer 2027",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157921759",
-     "posted": "2026-10-26"
-    },
-    {
-     "title": "Experience Team – UX Research Internships – Summer 2027",
-     "location": "San Diego, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157919529",
-     "posted": "2026-10-26"
-    },
-    {
-     "title": "AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345889",
-     "posted": "2026-10-13"
-    },
-    {
-     "title": "AI Engineering - Software Engineer Internships - Summer 2027 (Masters)",
-     "location": "Santa Clara, CALIFORNIA, United States",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345689",
-     "posted": "2026-10-13"
-    }
-   ],
-   "seconds": 0.9
+   "detail": "api: 0 jobs checked",
+   "postings": [],
+   "seconds": 0.4
   },
   {
    "name": "Teradata",
@@ -495,7 +289,7 @@
    "source": "https://careers.teradata.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 235 links, 9 json responses, title 'Search Careers at Teradata'",
+   "detail": "browser: http 200, 207 links, 9 json responses, title 'Search Careers at Teradata'",
    "postings": [
     {
      "title": "College & Interns",
@@ -523,24 +317,24 @@
     },
     {
      "title": "AI Studio Product Manager Intern - 220858",
-     "location": "Full Time Hybrid San Diego, CA, USA Posted within last 24 Hours Apply Our Internship Program Our Internship Program Our summer internship program last",
-     "url": "https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=3",
+     "location": "Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 wee",
+     "url": "https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=14",
      "posted": ""
     },
     {
      "title": "Product Manager Intern - Agentic Developer Platform - 220857",
-     "location": "Full Time Hybrid San Diego, CA, USA Posted within last 24 Hours Apply Our Internship Program Our Internship Program Our summer internship program last",
-     "url": "https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=4",
+     "location": "Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 wee",
+     "url": "https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=15",
      "posted": ""
     },
     {
      "title": "Software Engineer Intern — Agentic Database - 220844",
-     "location": "Full Time Remote San Diego, CA, USA Posted within last 24 Hours Apply Our Internship Program Our Internship Program Our summer internship program last",
-     "url": "https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=5",
+     "location": "Full Time Remote San Diego, CA, USA Posted 1 day ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 wee",
+     "url": "https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=16",
      "posted": ""
     }
    ],
-   "seconds": 9.3
+   "seconds": 7.8
   },
   {
    "name": "General Atomics",
@@ -551,15 +345,15 @@
    "detail": "browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
    "postings": [
     {
-     "title": "Intern - Accounting",
+     "title": "Intern - Research & Development",
      "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238167",
      "posted": ""
     },
     {
-     "title": "Legal Intern (Year-Round)",
+     "title": "Intern - Accounting",
      "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5112468",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363",
      "posted": ""
     },
     {
@@ -611,7 +405,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.7
+   "seconds": 8.4
   },
   {
    "name": "Viasat",
@@ -619,8 +413,14 @@
    "source": "https://careers.viasat.com/jobs?keywords=intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 61 links, 23 json responses, title 'Viasat Careers'",
+   "detail": "browser: http 200, 61 links, 22 json responses, title 'Viasat Careers'",
    "postings": [
+    {
+     "title": "Antenna Engineer Intern",
+     "location": "Duluth",
+     "url": "https://careers.viasat.com/jobs/9950?lang=en-us",
+     "posted": "2026-12-02T18:19:00+0000"
+    },
     {
      "title": "Industrial Engineer Intern",
      "location": "Duluth",
@@ -632,12 +432,6 @@
      "location": "Tempe",
      "url": "https://careers.viasat.com/jobs/6691?lang=en-us",
      "posted": "2026-11-06T21:22:00+0000"
-    },
-    {
-     "title": "Embedded Software Engineer Intern - Viasat Government",
-     "location": "Tempe",
-     "url": "https://careers.viasat.com/jobs/10478?lang=en-us",
-     "posted": "2026-11-23T17:27:00+0000"
     },
     {
      "title": "Program Management Intern",
@@ -664,15 +458,15 @@
      "posted": ""
     },
     {
-     "title": "Read More about Embedded Software Engineer Intern - Viasat Government 10478",
-     "location": "",
-     "url": "https://careers.viasat.com/jobs/10478?lang=en-us",
-     "posted": ""
-    },
-    {
      "title": "Read More about Program Management Intern 8491",
      "location": "",
      "url": "https://careers.viasat.com/jobs/8491?lang=en-us",
+     "posted": ""
+    },
+    {
+     "title": "Read More about Antenna Engineer Intern 9950",
+     "location": "",
+     "url": "https://careers.viasat.com/jobs/9950?lang=en-us",
      "posted": ""
     },
     {
@@ -682,7 +476,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.8
+   "seconds": 9.1
   },
   {
    "name": "Drata",
@@ -690,7 +484,7 @@
    "source": "drata",
    "status": "ok",
    "error": "",
-   "detail": "api: 5 jobs checked",
+   "detail": "api: 4 jobs checked",
    "postings": [],
    "seconds": 0.0
   },
@@ -710,7 +504,7 @@
    "source": "https://clickup.com/careers",
    "status": "ok",
    "error": "",
-   "detail": "api: 49 jobs checked",
+   "detail": "api: 50 jobs checked",
    "postings": [],
    "seconds": 0.1
   },
@@ -722,17 +516,17 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 9.7
+   "seconds": 10.5
   },
   {
    "name": "Illumina",
-   "method": "workday",
+   "method": "browser (api fallback)",
    "source": "https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting",
-   "status": "ok",
-   "error": "",
-   "detail": "api: 0 jobs checked",
+   "status": "failed",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
+   "detail": "",
    "postings": [],
-   "seconds": 1.5
+   "seconds": 9.5
   },
   {
    "name": "Turquoise Health",
@@ -742,7 +536,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 173 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 20.8
+   "seconds": 9.5
   },
   {
    "name": "Cortica",
@@ -750,7 +544,7 @@
    "source": "cortica",
    "status": "ok",
    "error": "",
-   "detail": "api: 46 jobs checked",
+   "detail": "api: 44 jobs checked",
    "postings": [],
    "seconds": 0.1
   },
@@ -762,7 +556,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.5
+   "seconds": 6.8
   },
   {
    "name": "Dexcom",
@@ -779,90 +573,17 @@
      "posted": ""
     }
    ],
-   "seconds": 9.3
+   "seconds": 7.7
   },
   {
    "name": "LPL Financial",
-   "method": "workday",
+   "method": "browser (api fallback)",
    "source": "https://lplfinancial.wd1.myworkdayjobs.com/University",
-   "status": "ok",
-   "error": "",
-   "detail": "api: 48 jobs checked",
-   "postings": [
-    {
-     "title": "Intern 2027 - FAR Program - Business Management & Service Transformation",
-     "location": "Fort Mill/Charlotte",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Service-Transformation---Data-Analytics_R-053219",
-     "posted": "Posted 16 Days Ago"
-    },
-    {
-     "title": "New Grad Summer 2027 - Financial Service Professional (Fort Mill)",
-     "location": "Fort Mill/Charlotte",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598",
-     "posted": "Posted 16 Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Business Development",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926",
-     "posted": "Posted 20 Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Transition Support Partner",
-     "location": "Fort Mill/Charlotte",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Wealth Advisory Group",
-     "location": "Fort Mill/Charlotte",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Internship-Summer-2027-Wealth-Advisor-Group_R-052554",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Product Analyst",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Cybersecurity Analyst",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Data Engineer",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Project Management and Business Analyst",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027- Platform Engineer",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027- Software Engineer",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "New Grad Summer 2027 - Financial Service Professional (Tempe)",
-     "location": "Tempe",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611",
-     "posted": "Posted 30+ Days Ago"
-    }
-   ],
-   "seconds": 2.9
+   "status": "failed",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
+   "detail": "",
+   "postings": [],
+   "seconds": 10.7
   },
   {
    "name": "Experian",
@@ -899,7 +620,7 @@
    "source": "https://careers.petco.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 49 links, 31 json responses, title 'Search our Job Opportunities at Petco'",
+   "detail": "browser: http 200, 49 links, 32 json responses, title 'Search our Job Opportunities at Petco'",
    "postings": [
     {
      "title": "Intern, Accounting – Inventory Accounting",
@@ -914,7 +635,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.8
+   "seconds": 12.0
   },
   {
    "name": "SDCCU",
@@ -924,7 +645,7 @@
    "error": "",
    "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 8.7
+   "seconds": 11.7
   },
   {
    "name": "Navy Federal",
@@ -1019,84 +740,17 @@
      "posted": ""
     }
    ],
-   "seconds": 9.7
+   "seconds": 9.4
   },
   {
    "name": "Axos",
    "method": "browser (api fallback)",
    "source": "https://axos.wd5.myworkdayjobs.com/Axos",
-   "status": "ok",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs",
-   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
-   "postings": [
-    {
-     "title": "Accounting Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5607",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Finance Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5614",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Product Intern",
-     "location": "4 Locations",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Edison-NJ/Product-Intern_JR5663",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Product Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5664",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Accounting Intern",
-     "location": "Omaha, NE",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Accounting-Intern_JR5618",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Enablement Intern",
-     "location": "Centennial, CO",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Enablement-Intern_JR5669",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Product Intern",
-     "location": "2 Locations",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Audit Analyst Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Audit-Analyst-Intern_JR5569",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Business Analyst Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Business-Analyst-Intern_JR5593",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Program Management Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Program-Management-Intern_JR5587",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Commercial Banking Intern",
-     "location": "HQ - San Diego, CA",
-     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594",
-     "posted": "Posted 30+ Days Ago"
-    }
-   ],
-   "seconds": 11.0
+   "status": "failed",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
+   "detail": "",
+   "postings": [],
+   "seconds": 10.0
   },
   {
    "name": "Trust+Will",
@@ -1131,12 +785,36 @@
    "source": "https://www.schwabjobs.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab'",
+   "detail": "browser: http 200, 66 links, 3 json responses, title 'Search our Job Opportunities at Charles Schwab'",
    "postings": [
     {
      "title": "Interns",
      "location": "",
      "url": "https://www.schwabjobs.com/internship-academy",
+     "posted": ""
+    },
+    {
+     "title": "2027 Treasury Modeling Intern",
+     "location": "Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-04",
+     "url": "https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240",
+     "posted": ""
+    },
+    {
+     "title": "2027 Marketing Intern (Austin Only)",
+     "location": "Austin, TX Requisition ID: 2026-126261 Application deadline: 2026-12-06",
+     "url": "https://www.schwabjobs.com/job/austin/2027-marketing-intern-austin-only/33727/100943331328",
+     "posted": ""
+    },
+    {
+     "title": "2027 SOX Compliance Intern",
+     "location": "Lone Tree, CO Requisition ID: 2026-126253 Application deadline: 2026-12-04",
+     "url": "https://www.schwabjobs.com/job/lone-tree/2027-sox-compliance-intern/33727/100959818672",
+     "posted": ""
+    },
+    {
+     "title": "2027 Model Risk Software Engineering Intern (Southlake Only)",
+     "location": "Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-07",
+     "url": "https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680",
      "posted": ""
     },
     {
@@ -1146,7 +824,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.8
+   "seconds": 9.5
   },
   {
    "name": "In-N-Out",
@@ -1156,7 +834,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 7.9
+   "seconds": 6.8
   },
   {
    "name": "Reef",
@@ -1166,17 +844,17 @@
    "error": "",
    "detail": "browser: http 200, 3 links, 15 json responses, title 'Career Center | Recruitment'",
    "postings": [],
-   "seconds": 7.4
+   "seconds": 9.0
   },
   {
    "name": "WD-40",
    "method": "browser",
    "source": "https://www.wd40company.com/careers/current-opportunities/",
-   "status": "failed",
-   "error": "browser: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://www.wd40company.com/careers/current-opportunities/\nCall log:\n  - navigating to \"https://www.wd40company.com/careers/current-opportunities/",
-   "detail": "",
+   "status": "ok",
+   "error": "",
+   "detail": "browser: http 200, 111 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 0.2
+   "seconds": 6.1
   },
   {
    "name": "Karl Strauss",
@@ -1186,7 +864,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 9.3
+   "seconds": 9.0
   },
   {
    "name": "AleSmith",
@@ -1196,7 +874,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 31.2
+   "seconds": 31.6
   }
  ]
 }
