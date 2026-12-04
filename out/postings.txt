@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-03 08:36 Pacific (2026-12-03T16:36:17+00:00)
-26 boards read, 6 failed, 89 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-04 01:42 Pacific (2026-12-04T09:42:43+00:00)
+27 boards read, 5 failed, 103 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -15,7 +15,7 @@ STATUS | Drata | ok | ashby |
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
 STATUS | Scripps Health | ok | browser | 
-STATUS | Illumina | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/
+STATUS | Illumina | ok | browser (api fallback) | 
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
@@ -65,20 +65,33 @@ POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | S
 POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
 POSTING | Intuit | Summer 2027: MBA Strategic Sourcing Intern, Technology | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-mba-strategic-sourcing-intern-technology/27595/101062769088
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
+POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
+POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
+POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
+POSTING | Qualcomm | Mechanical Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720741704
+POSTING | Qualcomm | FY27 Intern - Business Development/Sales intern - Colombia Remote | Colombia - Remote, Colombia; Remote |  | https://careers.qualcomm.com/careers/job/446719378698
+POSTING | Qualcomm | Product Management Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720741706
+POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
+POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
+POSTING | Qualcomm | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740525
 POSTING | Qualcomm | Wireless Systems Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720740637
 POSTING | Qualcomm | RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027 | San Diego, California, United States of America; Tempe, Arizona, United States o |  | https://careers.qualcomm.com/careers/job/446720740912
-POSTING | Qualcomm | Modular Engineering Internship – Summer 2027 | Los Altos, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721246663
-POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
+POSTING | Qualcomm | Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740649
 POSTING | Teradata | College & Interns |  |  | 
+POSTING | Teradata | HR Innovation and Automation Intern |  | 2026-12-03T17:16:44.883Z | 
+POSTING | Teradata | Legal Innovation and Automation Intern |  | 2026-12-03T17:14:14.96Z | 
 POSTING | Teradata | AI Studio Product Manager Intern |  | 2026-12-01T22:41:08.74Z | 
 POSTING | Teradata | Product Manager Intern - Agentic Developer Platform |  | 2026-12-01T22:40:13.623Z | 
 POSTING | Teradata | Software Engineer Intern — Agentic Database |  | 2026-12-01T22:38:56.387Z | 
-POSTING | Teradata | AI Studio Product Manager Intern - 220858 | Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Progra |  | https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=14
-POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Progra |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=15
-POSTING | Teradata | Software Engineer Intern — Agentic Database - 220844 | Full Time Remote San Diego, CA, USA Posted 1 day ago Apply Our Internship Progra |  | https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=16
+POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted within last 24 Hours Apply Our compan |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=0
+POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted within last 24 Hours Apply Our compan |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=1
+POSTING | Teradata | AI Studio Product Manager Intern - 220858 | Full Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=16
+POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Full Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=17
+POSTING | Teradata | Software Engineer Intern — Agentic Database - 220844 | Full Time Remote San Diego, CA, USA Posted 2 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=18
 POSTING | General Atomics | Intern - Research & Development |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238167
 POSTING | General Atomics | Intern - Accounting |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363
+POSTING | General Atomics | Legal Intern (Year-Round) |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5112468
 POSTING | General Atomics | Intern - Nuclear Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234630
 POSTING | General Atomics | Intern - Information Technology Systems |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234629
 POSTING | General Atomics | Intern - Mechanical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234633
@@ -86,11 +99,10 @@ POSTING | General Atomics | Intern - Chemical Engineering |  |  | https://sjobs.
 POSTING | General Atomics | Intern - Aerospace/ Aeronautical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234632
 POSTING | General Atomics | Intern - Electrical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635
 POSTING | General Atomics | Intern - Software/ Computer Engineering, Computer Science |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234636
-POSTING | General Atomics | Intern - Manufacturing |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234641
-POSTING | Viasat | Antenna Engineer Intern | Duluth | 2026-12-02T18:19:00+0000 | https://careers.viasat.com/jobs/9950?lang=en-us
 POSTING | Viasat | Industrial Engineer Intern | Duluth | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Industrial Engineer Intern | Tempe | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Program Management Intern | Duluth | 2026-11-19T15:45:00+0000 | https://careers.viasat.com/jobs/8491?lang=en-us
+POSTING | Viasat | Antenna Engineer Intern | Duluth | 2026-12-02T18:19:00+0000 | https://careers.viasat.com/jobs/9950?lang=en-us
 POSTING | Viasat | Early career internships |  |  | https://careers.viasat.com/internships
 POSTING | Viasat | Read More about Industrial Engineer Intern 6691 |  |  | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Read More about Industrial Engineer Intern 6692 |  |  | https://careers.viasat.com/jobs/6692?lang=en-us
@@ -120,6 +132,7 @@ POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID:
 POSTING | Schwab | 2027 Marketing Intern (Austin Only) | Austin, TX Requisition ID: 2026-126261 Application deadline: 2026-12-06 |  | https://www.schwabjobs.com/job/austin/2027-marketing-intern-austin-only/33727/100943331328
 POSTING | Schwab | 2027 SOX Compliance Intern | Lone Tree, CO Requisition ID: 2026-126253 Application deadline: 2026-12-04 |  | https://www.schwabjobs.com/job/lone-tree/2027-sox-compliance-intern/33727/100959818672
 POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-07 |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
+POSTING | Schwab | 2027 Third Party Platform Intern (Graduate Degree Only) | Westlake, TX; Austin, TX Requisition ID: 2026-130247 Application deadline: 2026- |  | https://www.schwabjobs.com/job/westlake/2027-third-party-platform-intern-graduate-degree-only/33727/104134416000
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 
-(3 postings located only outside the US are left out of this file; they are in postings.json.)
+(4 postings located only outside the US are left out of this file; they are in postings.json.)
