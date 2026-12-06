@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-06T13:30:17+00:00",
- "generated_at_pacific_approx": "2026-12-06 05:30",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/47655154019",
+ "generated_at_utc": "2026-12-06T21:54:33+00:00",
+ "generated_at_pacific_approx": "2026-12-06 13:54",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/47706528921",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 26,
-  "failed": 6,
-  "postings": 105
+  "ok": 30,
+  "failed": 2,
+  "postings": 119
  },
  "companies": [
   {
@@ -103,7 +103,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.0
+   "seconds": 9.7
   },
   {
    "name": "Intuit",
@@ -228,7 +228,7 @@
      "posted": ""
     }
    ],
-   "seconds": 24.9
+   "seconds": 23.7
   },
   {
    "name": "Qualcomm",
@@ -236,7 +236,7 @@
    "source": "https://careers.qualcomm.com/careers?query=intern&location=United%20States",
    "status": "ok",
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100",
-   "detail": "browser: http 200, 44 links, 17 json responses, title 'intern at United States | Qualcomm'",
+   "detail": "browser: http 200, 45 links, 13 json responses, title 'intern at United States | Qualcomm'",
    "postings": [
     {
      "title": "Sales & Business Development Internship - Summer 2027",
@@ -257,15 +257,15 @@
      "posted": ""
     },
     {
-     "title": "Embedded Engineering Internship - Summer 2027",
-     "location": "San Diego, California, United States of America; Boxborough, Massachusetts, United States of America; Santa Clara, California, United States of America",
-     "url": "https://careers.qualcomm.com/careers/job/446720737089",
+     "title": "Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027",
+     "location": "San Diego, California, United States of America; Austin, Texas, United States of America; Boxborough, Massachusetts, United States of America; New Jersey, United States of America; New York City, New ",
+     "url": "https://careers.qualcomm.com/careers/job/446720740525",
      "posted": ""
     },
     {
-     "title": "Software Engineering Internship - Summer 2027",
-     "location": "San Diego, California, United States of America; Austin, Texas, United States of America; Boxborough, Massachusetts, United States of America; New Jersey, United States of America; Tempe, Arizona, Uni",
-     "url": "https://careers.qualcomm.com/careers/job/446720740529",
+     "title": "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "location": "San Diego, California, United States of America",
+     "url": "https://careers.qualcomm.com/careers/job/446720740636",
      "posted": ""
     },
     {
@@ -311,12 +311,6 @@
      "posted": ""
     },
     {
-     "title": "Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027",
-     "location": "San Diego, California, United States of America; Austin, Texas, United States of America; Boxborough, Massachusetts, United States of America; New Jersey, United States of America; New York City, New ",
-     "url": "https://careers.qualcomm.com/careers/job/446720740525",
-     "posted": ""
-    },
-    {
      "title": "Multimedia Engineering Internship – Summer 2027",
      "location": "San Diego, California, United States of America; Santa Clara, California, United States of America",
      "url": "https://careers.qualcomm.com/careers/job/446720740640",
@@ -329,17 +323,42 @@
      "posted": ""
     }
    ],
-   "seconds": 12.0
+   "seconds": 7.7
   },
   {
    "name": "ResMed",
    "method": "browser (api fallback)",
    "source": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
-   "postings": [],
-   "seconds": 12.4
+   "status": "ok",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs",
+   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
+   "postings": [
+    {
+     "title": "Intern, Manufacturing Engineering",
+     "location": "Singapore, Singapore",
+     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Engineering_JR_053879-1",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern, Manufacturing Digital Transformation",
+     "location": "Singapore, Singapore",
+     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Digital-Transformation_JR_054269",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern, Manufacturing Project Lead",
+     "location": "Singapore, Singapore",
+     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Project-Lead_JR_053375-2",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Technical Service & Support Intern LATAM",
+     "location": "Brooklin, Sao Paulo, BR",
+     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Technical-Service---Support-Intern-LATAM_JR_047268-1",
+     "posted": "Posted 30+ Days Ago"
+    }
+   ],
+   "seconds": 12.7
   },
   {
    "name": "Shield AI",
@@ -349,7 +368,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.9
+   "seconds": 0.1
   },
   {
    "name": "ServiceNow",
@@ -359,7 +378,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Teradata",
@@ -367,7 +386,7 @@
    "source": "https://careers.teradata.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 177 links, 9 json responses, title 'Search Careers at Teradata'",
+   "detail": "browser: http 200, 207 links, 8 json responses, title 'Search Careers at Teradata'",
    "postings": [
     {
      "title": "College & Interns",
@@ -407,13 +426,13 @@
     },
     {
      "title": "HR Innovation and Automation Intern - 220670",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informat",
+     "location": "Part Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informat",
      "url": "https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=4",
      "posted": ""
     },
     {
      "title": "Legal Innovation and Automation Intern - 220669",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informat",
+     "location": "Part Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informat",
      "url": "https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=5",
      "posted": ""
     },
@@ -436,7 +455,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.0
+   "seconds": 8.2
   },
   {
    "name": "General Atomics",
@@ -456,24 +475,6 @@
      "title": "Intern - Accounting",
      "location": "",
      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363",
-     "posted": ""
-    },
-    {
-     "title": "Intern - Electrical Engineer",
-     "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238039",
-     "posted": ""
-    },
-    {
-     "title": "Intern - Engineering Global Corporation",
-     "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237956",
-     "posted": ""
-    },
-    {
-     "title": "Intern - Composite Manufacturing Engineer",
-     "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237862",
      "posted": ""
     },
     {
@@ -505,9 +506,27 @@
      "location": "",
      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234634",
      "posted": ""
+    },
+    {
+     "title": "Intern - Aerospace/ Aeronautical Engineering",
+     "location": "",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234632",
+     "posted": ""
+    },
+    {
+     "title": "Intern - Electrical Engineering",
+     "location": "",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635",
+     "posted": ""
+    },
+    {
+     "title": "Intern - Software/ Computer Engineering, Computer Science",
+     "location": "",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234636",
+     "posted": ""
     }
    ],
-   "seconds": 7.6
+   "seconds": 8.7
   },
   {
    "name": "Viasat",
@@ -578,7 +597,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.6
+   "seconds": 10.0
   },
   {
    "name": "Drata",
@@ -618,17 +637,17 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 10.5
+   "seconds": 9.6
   },
   {
    "name": "Illumina",
    "method": "browser (api fallback)",
    "source": "https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
+   "status": "ok",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
+   "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 9.9
+   "seconds": 15.2
   },
   {
    "name": "Turquoise Health",
@@ -638,7 +657,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 173 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 8.4
+   "seconds": 9.7
   },
   {
    "name": "Cortica",
@@ -658,7 +677,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.5
+   "seconds": 7.0
   },
   {
    "name": "Dexcom",
@@ -675,17 +694,17 @@
      "posted": ""
     }
    ],
-   "seconds": 10.2
+   "seconds": 8.5
   },
   {
    "name": "LPL Financial",
    "method": "browser (api fallback)",
    "source": "https://lplfinancial.wd1.myworkdayjobs.com/University",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
+   "status": "ok",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs",
+   "detail": "browser: http 200, 7 links, 11 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 12.6
+   "seconds": 10.0
   },
   {
    "name": "Experian",
@@ -714,7 +733,7 @@
      "posted": "2026-10-19"
     }
    ],
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Petco",
@@ -722,7 +741,7 @@
    "source": "https://careers.petco.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 49 links, 33 json responses, title 'Search our Job Opportunities at Petco'",
+   "detail": "browser: http 200, 49 links, 34 json responses, title 'Search our Job Opportunities at Petco'",
    "postings": [
     {
      "title": "Intern, Accounting – Inventory Accounting",
@@ -737,7 +756,7 @@
      "posted": ""
     }
    ],
-   "seconds": 11.8
+   "seconds": 10.5
   },
   {
    "name": "SDCCU",
@@ -747,7 +766,7 @@
    "error": "",
    "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 9.5
+   "seconds": 11.5
   },
   {
    "name": "Navy Federal",
@@ -842,17 +861,84 @@
      "posted": ""
     }
    ],
-   "seconds": 8.3
+   "seconds": 8.7
   },
   {
    "name": "Axos",
    "method": "browser (api fallback)",
    "source": "https://axos.wd5.myworkdayjobs.com/Axos",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
-   "postings": [],
-   "seconds": 10.5
+   "status": "ok",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs",
+   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
+   "postings": [
+    {
+     "title": "Accounting Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5607",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Finance Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5614",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Product Intern",
+     "location": "4 Locations",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Edison-NJ/Product-Intern_JR5663",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Product Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5664",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Accounting Intern",
+     "location": "Omaha, NE",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Accounting-Intern_JR5618",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Enablement Intern",
+     "location": "Centennial, CO",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Enablement-Intern_JR5669",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Product Intern",
+     "location": "2 Locations",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Audit Analyst Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Audit-Analyst-Intern_JR5569",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Business Analyst Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Business-Analyst-Intern_JR5593",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Program Management Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Program-Management-Intern_JR5587",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Banking Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594",
+     "posted": "Posted 30+ Days Ago"
+    }
+   ],
+   "seconds": 9.8
   },
   {
    "name": "Trust+Will",
@@ -862,7 +948,7 @@
    "error": "",
    "detail": "api: 2 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Clear Street",
@@ -879,7 +965,7 @@
      "posted": "2026-12-01"
     }
    ],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Schwab",
@@ -887,7 +973,7 @@
    "source": "https://www.schwabjobs.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 66 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab'",
+   "detail": "browser: http 200, 66 links, 5 json responses, title 'Search our Job Opportunities at Charles Schwab'",
    "postings": [
     {
      "title": "Interns",
@@ -920,7 +1006,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.9
+   "seconds": 10.5
   },
   {
    "name": "In-N-Out",
@@ -930,7 +1016,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 6.3
+   "seconds": 6.8
   },
   {
    "name": "Reef",
@@ -940,7 +1026,7 @@
    "error": "",
    "detail": "browser: http 200, 3 links, 15 json responses, title 'Career Center | Recruitment'",
    "postings": [],
-   "seconds": 7.7
+   "seconds": 7.6
   },
   {
    "name": "WD-40",
@@ -950,7 +1036,7 @@
    "error": "",
    "detail": "browser: http 200, 111 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 6.3
+   "seconds": 6.2
   },
   {
    "name": "Karl Strauss",
@@ -960,7 +1046,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 9.0
+   "seconds": 9.6
   },
   {
    "name": "AleSmith",
@@ -970,7 +1056,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 32.3
+   "seconds": 31.1
   }
  ]
 }
