@@ -44,6 +44,8 @@ US_RE = re.compile(r"united states|\bUSA?\b|california|\b(CA|CO|TX|NY|WA|AZ|IL|M
 def us_relevant(loc: str) -> bool:
     return not loc or not FOREIGN_RE.search(loc) or bool(US_RE.search(loc))
 BROWSER_CONCURRENCY = 4
+WORKDAY_GAP = 15     # seconds between Workday page loads
+WORKDAY_RETRY = 45   # wait before retrying a Workday page that answered 429
 
 
 def is_intern(title: str) -> bool:
@@ -352,16 +354,40 @@ async def run(companies):
             browser = await p.chromium.launch(args=["--disable-blink-features=AutomationControlled"],
                                               executable_path=os.environ.get("CHROME_PATH") or None)
 
-            async def one(c, r):
-                async with sem:
-                    t0 = time.time()
+            # Since Dec 3 Workday has also answered the browser with 429 when its boards load at the same
+            # moment, so Workday pages load one at a time, spaced out, with one slower retry.
+            wd_lock = asyncio.Lock()
+
+            async def attempt(c):
+                return await asyncio.wait_for(browse(browser, c), timeout=120)
+
+            async def workday(c):
+                # Hold the Workday lock outside the shared slots so waiting boards don't block the others.
+                async with wd_lock:
+                    await asyncio.sleep(WORKDAY_GAP)
                     try:
-                        debug, posts = await asyncio.wait_for(browse(browser, c), timeout=120)
-                        r["postings"], r["detail"], r["status"] = posts, f"browser: {debug}", "ok"
+                        async with sem:
+                            return await attempt(c)
                     except Exception as e:
-                        r["status"] = "failed"
-                        r["error"] = (r["error"] + " | " if r["error"] else "") + f"browser: {str(e)[:200]}"
-                    r["seconds"] = round(r.get("seconds", 0) + time.time() - t0, 1)
+                        if "429" not in str(e):
+                            raise
+                    await asyncio.sleep(WORKDAY_RETRY)
+                    async with sem:
+                        return await attempt(c)
+
+            async def one(c, r):
+                t0 = time.time()
+                try:
+                    if c["type"] == "workday":
+                        debug, posts = await workday(c)
+                    else:
+                        async with sem:
+                            debug, posts = await attempt(c)
+                    r["postings"], r["detail"], r["status"] = posts, f"browser: {debug}", "ok"
+                except Exception as e:
+                    r["status"] = "failed"
+                    r["error"] = (r["error"] + " | " if r["error"] else "") + f"browser: {str(e)[:200]}"
+                r["seconds"] = round(r.get("seconds", 0) + time.time() - t0, 1)
 
             await asyncio.gather(*(one(c, r) for c, r in browser_jobs))
             await browser.close()
