@@ -1,11 +1,11 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-06 19:31 Pacific (2026-12-07T03:31:29+00:00)
-26 boards read, 6 failed, 101 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-07 07:20 Pacific (2026-12-07T15:20:09+00:00)
+27 boards read, 5 failed, 117 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
 STATUS | Intuit | ok | browser | 
 STATUS | Qualcomm | ok | browser (api fallback) | 
-STATUS | ResMed | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cx
+STATUS | ResMed | ok | browser (api fallback) | 
 STATUS | Shield AI | ok | lever | 
 STATUS | ServiceNow | ok | smartrecruiters | 
 STATUS | Teradata | ok | browser | 
@@ -25,7 +25,7 @@ STATUS | Experian | ok | smartrecruiters |
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
 STATUS | Navy Federal | ok | browser | 
-STATUS | Axos | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/
+STATUS | Axos | ok | browser (api fallback) | 
 STATUS | Trust+Will | ok | greenhouse | 
 STATUS | Clear Street | ok | greenhouse | 
 STATUS | Schwab | ok | browser | 
@@ -33,7 +33,9 @@ STATUS | In-N-Out | failed | browser | browser: page asks for a login (title: Lo
 STATUS | Reef | ok | browser | 
 STATUS | WD-40 | ok | browser | 
 STATUS | Karl Strauss | ok | browser | 
-STATUS | AleSmith | ok | browser | 
+STATUS | AleSmith | failed | browser | browser: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://alesmith.com/career-opportunities/", 
 
 POSTING | Kaiser Permanente | Internships |  |  | https://www.kaiserpermanentejobs.org/internships
 POSTING | Kaiser Permanente | Consulting Master's Intern | Pleasanton, CA, Remote, Temporary, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008
@@ -67,37 +69,37 @@ POSTING | Intuit | Summer 2027: MBA Strategic Sourcing Intern, Technology | San 
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
-POSTING | Qualcomm | Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740649
 POSTING | Qualcomm | Embedded Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720737089
 POSTING | Qualcomm | Software Engineering Internship - Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740529
+POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
 POSTING | Qualcomm | FY27 Intern - Business Development/Sales intern - Colombia Remote | Colombia - Remote, Colombia; Remote |  | https://careers.qualcomm.com/careers/job/446719378698
 POSTING | Qualcomm | Product Management Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720741706
-POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
 POSTING | Qualcomm | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740525
 POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Qualcomm | Wireless Systems Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720740637
 POSTING | Teradata | College & Interns |  |  | 
+POSTING | Teradata | CAO Innovation and Automation Intern |  | 2026-12-07T05:02:12.647Z | 
 POSTING | Teradata | HR Innovation and Automation Intern |  | 2026-12-03T17:16:44.883Z | 
 POSTING | Teradata | Legal Innovation and Automation Intern |  | 2026-12-03T17:14:14.96Z | 
 POSTING | Teradata | AI Studio Product Manager Intern |  | 2026-12-01T22:41:08.74Z | 
 POSTING | Teradata | Product Manager Intern - Agentic Developer Platform |  | 2026-12-01T22:40:13.623Z | 
 POSTING | Teradata | Software Engineer Intern — Agentic Database |  | 2026-12-01T22:38:56.387Z | 
-POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our company At Terad |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=4
-POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our company At Terad |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=5
-POSTING | Teradata | AI Studio Product Manager Intern - 220858 | Full Time Hybrid San Diego, CA, USA Posted 5 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=19
-POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Full Time Hybrid San Diego, CA, USA Posted 5 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=20
-POSTING | Teradata | Software Engineer Intern — Agentic Database - 220844 | Full Time Remote San Diego, CA, USA Posted 5 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=21
+POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our company At Terad |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=8
+POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our company At Terad |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=9
+POSTING | Teradata | AI Studio Product Manager Intern - 220858 | Full Time Hybrid San Diego, CA, USA Posted 5 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=23
+POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Full Time Hybrid San Diego, CA, USA Posted 5 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=24
+POSTING | Teradata | Software Engineer Intern — Agentic Database - 220844 | Full Time Remote San Diego, CA, USA Posted 5 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=25
 POSTING | General Atomics | Intern - Research & Development |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238167
 POSTING | General Atomics | Intern - Accounting |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363
+POSTING | General Atomics | Intern - Electrical Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238039
+POSTING | General Atomics | Intern - Engineering Global Corporation |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237956
+POSTING | General Atomics | Intern - Composite Manufacturing Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237862
+POSTING | General Atomics | Legal Intern (Year-Round) |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5112468
 POSTING | General Atomics | Intern - Nuclear Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234630
 POSTING | General Atomics | Intern - Information Technology Systems |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234629
 POSTING | General Atomics | Intern - Mechanical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234633
 POSTING | General Atomics | Intern - Chemical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234634
-POSTING | General Atomics | Intern - Aerospace/ Aeronautical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234632
-POSTING | General Atomics | Intern - Electrical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635
-POSTING | General Atomics | Intern - Software/ Computer Engineering, Computer Science |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234636
-POSTING | General Atomics | Intern - Manufacturing |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234641
 POSTING | Viasat | Industrial Engineer Intern | Duluth | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Industrial Engineer Intern | Tempe | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
 POSTING | Viasat | Program Management Intern | Duluth | 2026-11-19T15:45:00+0000 | https://careers.viasat.com/jobs/8491?lang=en-us
@@ -126,9 +128,20 @@ POSTING | Navy Federal | Summer Associate Internship (Consumer Lending Experienc
 POSTING | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Business Intelligence Analyst) | Pensacola, FL, United States | 2026-09-09 | 
 POSTING | Navy Federal | Interns |  |  | 
+POSTING | Axos | Accounting Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5607
+POSTING | Axos | Finance Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5614
+POSTING | Axos | Product Intern | 4 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Edison-NJ/Product-Intern_JR5663
+POSTING | Axos | Product Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5664
+POSTING | Axos | Accounting Intern | Omaha, NE | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Accounting-Intern_JR5618
+POSTING | Axos | Enablement Intern | Centennial, CO | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Enablement-Intern_JR5669
+POSTING | Axos | Product Intern | 2 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661
+POSTING | Axos | Audit Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Audit-Analyst-Intern_JR5569
+POSTING | Axos | Business Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Business-Analyst-Intern_JR5593
+POSTING | Axos | Program Management Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Program-Management-Intern_JR5587
+POSTING | Axos | Commercial Banking Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594
 POSTING | Schwab | Interns |  |  | https://www.schwabjobs.com/internship-academy
 POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-09 |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
 POSTING | Schwab | 2027 Third Party Platform Intern (Graduate Degree Only) | Westlake, TX; Austin, TX Requisition ID: 2026-130247 Application deadline: 2026- |  | https://www.schwabjobs.com/job/westlake/2027-third-party-platform-intern-graduate-degree-only/33727/104134416000
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 
-(6 postings located only outside the US are left out of this file; they are in postings.json.)
+(11 postings located only outside the US are left out of this file; they are in postings.json.)
