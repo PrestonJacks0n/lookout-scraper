@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-12 22:26 Pacific (2026-12-13T06:26:35+00:00)
-28 boards read, 4 failed, 123 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-13 15:48 Pacific (2026-12-13T23:48:54+00:00)
+26 boards read, 6 failed, 115 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -14,13 +14,13 @@ STATUS | Viasat | ok | browser |
 STATUS | Drata | ok | ashby | 
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
-STATUS | Scripps Health | ok | browser | 
-STATUS | Illumina | ok | workday | 
+STATUS | Scripps Health | failed | browser | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')
+STATUS | Illumina | ok | browser (api fallback) | 
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | ok | workday | 
+STATUS | LPL Financial | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/w
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
@@ -66,16 +66,18 @@ POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountai
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
 POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
+POSTING | Intuit | Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF) | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376
+POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
-POSTING | Qualcomm | Modular Engineering Internship – Summer 2027 | Los Altos, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721246663
-POSTING | Qualcomm | Embedded Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720737089
+POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
+POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Qualcomm | FY27 Intern - Business Development/Sales intern - Colombia Remote | Colombia - Remote, Colombia; Remote |  | https://careers.qualcomm.com/careers/job/446719378698
 POSTING | Qualcomm | Product Management Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720741706
-POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
+POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
 POSTING | Qualcomm | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740525
-POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | CAO Innovation and Automation Intern |  | 2026-12-07T05:02:12.647Z | 
 POSTING | Teradata | HR Innovation and Automation Intern |  | 2026-12-03T17:16:44.883Z | 
@@ -83,11 +85,11 @@ POSTING | Teradata | Legal Innovation and Automation Intern |  | 2026-12-03T17:1
 POSTING | Teradata | AI Studio Product Manager Intern |  | 2026-12-01T22:41:08.74Z | 
 POSTING | Teradata | Product Manager Intern - Agentic Developer Platform |  | 2026-12-01T22:40:13.623Z | 
 POSTING | Teradata | Software Engineer Intern — Agentic Database |  | 2026-12-01T22:38:56.387Z | 
-POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted 9 days ago Apply Our company At Terad |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=22
-POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted 9 days ago Apply Our company At Terad |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=23
-POSTING | Teradata | AI Studio Product Manager Intern - 220858 | Full Time Hybrid San Diego, CA, USA Posted 11 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=35
-POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Full Time Hybrid San Diego, CA, USA Posted 11 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=36
-POSTING | Teradata | Software Engineer Intern — Agentic Database - 220844 | Full Time Remote San Diego, CA, USA Posted 11 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=37
+POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted 10 days ago Apply Our company At Tera |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=25
+POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted 10 days ago Apply Our company At Tera |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=26
+POSTING | Teradata | AI Studio Product Manager Intern - 220858 | Full Time Hybrid San Diego, CA, USA Posted 12 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=41
+POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Full Time Hybrid San Diego, CA, USA Posted 12 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=42
+POSTING | Teradata | Software Engineer Intern — Agentic Database - 220844 | Full Time Remote San Diego, CA, USA Posted 12 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=43
 POSTING | General Atomics | Intern - Materials Modeling Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238297
 POSTING | General Atomics | Intern - Research & Development |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238167
 POSTING | General Atomics | Intern - Accounting |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363
@@ -119,17 +121,6 @@ POSTING | Viasat | Read More about Cybersecurity Software Engineer Intern 10907 
 POSTING | Viasat | Read More about Software Engineer Intern 12557 |  |  | https://careers.viasat.com/jobs/12557?lang=en-us
 POSTING | Viasat | Early careers internship |  |  | https://careers.viasat.com/internships
 POSTING | Dexcom | 2027 US Summer Internship - Early Interest | San Diego, California |  | https://careers.dexcom.com/careers/job/40100410
-POSTING | LPL Financial | Intern 2027 - Government Relations | Washington, DC | Posted 5 Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Washington-DC/Intern-2027---Government-Relations_R-054560
-POSTING | LPL Financial | New Grad Summer 2027 - Financial Service Professional (Tempe) | Tempe | Posted 9 Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611
-POSTING | LPL Financial | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | Fort Mill/Charlotte | Posted 26 Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598
-POSTING | LPL Financial | Intern 2027 - Business Development | 2 Locations | Posted 30 Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926
-POSTING | LPL Financial | Intern 2027 - Transition Support Partner | Fort Mill/Charlotte | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345
-POSTING | LPL Financial | Intern 2027 - Product Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918
-POSTING | LPL Financial | Intern 2027 - Cybersecurity Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919
-POSTING | LPL Financial | Intern 2027 - Data Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914
-POSTING | LPL Financial | Intern 2027 - Project Management and Business Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922
-POSTING | LPL Financial | Intern 2027- Platform Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1
-POSTING | LPL Financial | Intern 2027- Software Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921
 POSTING | Experian | Operations Assistant Internship | Mid Valley City, Lingkaran Syed Putra,, KUALA LUMPUR, Malaysia (remote) | 2026-11-25 | https://jobs.smartrecruiters.com/Experian/744000163630024
 POSTING | Petco | Intern, Accounting – Inventory Accounting |  |  | https://careers.petco.com/job/san-antonio/intern-accounting-inventory-accounting/47428/101142235168
 POSTING | Petco | Intern, Accounting – Accounts Payable |  |  | https://careers.petco.com/job/san-antonio/intern-accounting-accounts-payable/47428/101142234992
@@ -152,4 +143,4 @@ POSTING | Schwab | 2027 SOX Compliance Intern | Lone Tree, CO Requisition ID: 20
 POSTING | Schwab | 2027 Third Party Platform Intern (Graduate Degree Only) | Westlake, TX; Austin, TX Requisition ID: 2026-130247 Application deadline: 2026- |  | https://www.schwabjobs.com/job/westlake/2027-third-party-platform-intern-graduate-degree-only/33727/104134416000
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 
-(7 postings located only outside the US are left out of this file; they are in postings.json.)
+(8 postings located only outside the US are left out of this file; they are in postings.json.)
