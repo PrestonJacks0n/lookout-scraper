@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-14T14:02:44+00:00",
- "generated_at_pacific_approx": "2026-12-14 06:02",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/49303503160",
+ "generated_at_utc": "2026-12-15T11:28:29+00:00",
+ "generated_at_pacific_approx": "2026-12-15 03:28",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/49529201071",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 27,
-  "failed": 5,
-  "postings": 109
+  "ok": 29,
+  "failed": 3,
+  "postings": 157
  },
  "companies": [
   {
@@ -56,6 +56,12 @@
     },
     {
      "title": "Actuarial Services Bachelor's Intern",
+     "location": "Renton, WA, Flexible, Regular, Full-time, Day shift, 40 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/renton/actuarial-services-bachelor-s-intern/641/104619641072",
+     "posted": ""
+    },
+    {
+     "title": "Actuarial Services Bachelor's Intern",
      "location": "Hyattsville, MD, Flexible, Regular, Full-time, Day shift, 40 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/hyattsville/actuarial-services-bachelor-s-intern/641/104453358896",
      "posted": ""
@@ -95,15 +101,9 @@
      "location": "Panorama City, CA, Onsite, Regular, Part-time, Variable shift, 24 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/panorama-city/intern-pharmacist/641/102658456928",
      "posted": ""
-    },
-    {
-     "title": "Intern Pharmacist PT24",
-     "location": "Los Angeles, CA, Onsite, Regular, Part-time, Variable shift, 24 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist-pt24/641/99721284064",
-     "posted": ""
     }
    ],
-   "seconds": 10.5
+   "seconds": 10.2
   },
   {
    "name": "Intuit",
@@ -129,6 +129,12 @@
      "title": "Summer 2027: Product Design Intern",
      "location": "Mountain View, California Save",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648",
+     "posted": ""
+    },
+    {
+     "title": "Summer 2027: Design Technologist Intern",
+     "location": "Mountain View, California Save",
+     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912",
      "posted": ""
     },
     {
@@ -204,9 +210,9 @@
      "posted": ""
     },
     {
-     "title": "Summer 2027: MBA Strategic Finance Intern, Corporate FP&A",
-     "location": "Mountain View, California Save",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896",
+     "title": "Summer 2027: Design Technologist Intern",
+     "location": "Mountain View, California",
+     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912",
      "posted": ""
     },
     {
@@ -220,15 +226,9 @@
      "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192",
      "posted": ""
-    },
-    {
-     "title": "Summer 2027: MBA Strategic Finance Intern, Corporate FP&A",
-     "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896",
-     "posted": ""
     }
    ],
-   "seconds": 24.6
+   "seconds": 25.1
   },
   {
    "name": "Qualcomm",
@@ -236,7 +236,7 @@
    "source": "https://careers.qualcomm.com/careers?query=intern&location=United%20States",
    "status": "ok",
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100",
-   "detail": "browser: http 200, 45 links, 13 json responses, title 'intern at United States | Qualcomm'",
+   "detail": "browser: http 200, 44 links, 17 json responses, title 'intern at United States | Qualcomm'",
    "postings": [
     {
      "title": "Sales & Business Development Internship - Summer 2027",
@@ -323,7 +323,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.0
+   "seconds": 9.3
   },
   {
    "name": "ResMed",
@@ -333,7 +333,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 13.7
+   "seconds": 13.8
   },
   {
    "name": "Shield AI",
@@ -343,7 +343,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "ServiceNow",
@@ -361,7 +361,7 @@
    "source": "https://careers.teradata.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 174 links, 8 json responses, title 'Search Careers at Teradata'",
+   "detail": "browser: http 200, 174 links, 9 json responses, title 'Search Careers at Teradata'",
    "postings": [
     {
      "title": "College & Interns",
@@ -388,31 +388,67 @@
      "posted": "2026-12-03T17:14:14.96Z"
     },
     {
+     "title": "AI Studio Product Manager Intern",
+     "location": "",
+     "url": "",
+     "posted": "2026-12-01T22:41:08.74Z"
+    },
+    {
+     "title": "Product Manager Intern - Agentic Developer Platform",
+     "location": "",
+     "url": "",
+     "posted": "2026-12-01T22:40:13.623Z"
+    },
+    {
+     "title": "Software Engineer Intern — Agentic Database",
+     "location": "",
+     "url": "",
+     "posted": "2026-12-01T22:38:56.387Z"
+    },
+    {
      "title": "CAO Innovation and Automation Intern - 220667",
-     "location": "Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 7 days ago Apply Our Company At Teradata, we believe",
-     "url": "https://careers.teradata.com/jobs/220667/cao-innovation-and-automation-intern?j_idx=22",
+     "location": "Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 8 days ago Apply Our Company At Teradata, we believe",
+     "url": "https://careers.teradata.com/jobs/220667/cao-innovation-and-automation-intern?j_idx=25",
      "posted": ""
     },
     {
      "title": "CAO Innovation and Automation Intern - 220668",
-     "location": "Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 7 days ago Apply Our Company At Teradata, we believe",
-     "url": "https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=23",
+     "location": "Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 8 days ago Apply Our Company At Teradata, we believe",
+     "url": "https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=26",
      "posted": ""
     },
     {
      "title": "HR Innovation and Automation Intern - 220670",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 10 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
-     "url": "https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=28",
+     "location": "Part Time Hybrid San Diego, CA, USA Posted 11 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
+     "url": "https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=31",
      "posted": ""
     },
     {
      "title": "Legal Innovation and Automation Intern - 220669",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 10 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
-     "url": "https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=29",
+     "location": "Part Time Hybrid San Diego, CA, USA Posted 11 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
+     "url": "https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=32",
+     "posted": ""
+    },
+    {
+     "title": "AI Studio Product Manager Intern - 220858",
+     "location": "Full Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 w",
+     "url": "https://careers.teradata.com/jobs/220858/ai-studio-product-manager-intern?j_idx=46",
+     "posted": ""
+    },
+    {
+     "title": "Product Manager Intern - Agentic Developer Platform - 220857",
+     "location": "Full Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 w",
+     "url": "https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=47",
+     "posted": ""
+    },
+    {
+     "title": "Software Engineer Intern — Agentic Database - 220844",
+     "location": "Full Time Remote San Diego, CA, USA Posted 13 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 w",
+     "url": "https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database?j_idx=48",
      "posted": ""
     }
    ],
-   "seconds": 8.8
+   "seconds": 9.2
   },
   {
    "name": "General Atomics",
@@ -422,6 +458,18 @@
    "error": "",
    "detail": "browser: http 200, 52 links, 4 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
    "postings": [
+    {
+     "title": "Intern - Mechanical Engineer",
+     "location": "",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238021",
+     "posted": ""
+    },
+    {
+     "title": "Intern - Energy Management",
+     "location": "",
+     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238177",
+     "posted": ""
+    },
     {
      "title": "Intern - Materials Modeling Engineering",
      "location": "",
@@ -469,21 +517,9 @@
      "location": "",
      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234632",
      "posted": ""
-    },
-    {
-     "title": "Intern - Electrical Engineering",
-     "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635",
-     "posted": ""
-    },
-    {
-     "title": "Intern - Software/ Computer Engineering, Computer Science",
-     "location": "",
-     "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234636",
-     "posted": ""
     }
    ],
-   "seconds": 9.6
+   "seconds": 8.7
   },
   {
    "name": "Viasat",
@@ -491,8 +527,20 @@
    "source": "https://careers.viasat.com/jobs?keywords=intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 81 links, 23 json responses, title 'Viasat Careers'",
+   "detail": "browser: http 200, 85 links, 22 json responses, title 'Viasat Careers'",
    "postings": [
+    {
+     "title": "Mechanical Engineer Intern",
+     "location": "Duluth",
+     "url": "https://careers.viasat.com/jobs/11270?lang=en-us",
+     "posted": "2026-12-14T20:20:00+0000"
+    },
+    {
+     "title": "Cybersecurity Software Engineer Intern",
+     "location": "Carlsbad",
+     "url": "https://careers.viasat.com/jobs/14009?lang=en-us",
+     "posted": "2026-12-14T16:49:00+0000"
+    },
     {
      "title": "Industrial Engineer Intern",
      "location": "Duluth",
@@ -534,12 +582,6 @@
      "location": "Carlsbad",
      "url": "https://careers.viasat.com/jobs/11933?lang=en-us",
      "posted": "2026-12-10T17:35:00+0000"
-    },
-    {
-     "title": "Cybersecurity Software Engineer Intern",
-     "location": "Carlsbad",
-     "url": "https://careers.viasat.com/jobs/10907?lang=en-us",
-     "posted": "2026-12-07T19:48:00+0000"
     },
     {
      "title": "Software Engineer Intern",
@@ -584,6 +626,12 @@
      "posted": ""
     },
     {
+     "title": "Read More about Cybersecurity Software Engineer Intern 14009",
+     "location": "",
+     "url": "https://careers.viasat.com/jobs/14009?lang=en-us",
+     "posted": ""
+    },
+    {
      "title": "Read More about System Test Automation Engineer Intern 11933",
      "location": "",
      "url": "https://careers.viasat.com/jobs/11933?lang=en-us",
@@ -596,9 +644,9 @@
      "posted": ""
     },
     {
-     "title": "Read More about Cybersecurity Software Engineer Intern 10907",
+     "title": "Read More about Mechanical Engineer Intern 8061",
      "location": "",
-     "url": "https://careers.viasat.com/jobs/10907?lang=en-us",
+     "url": "https://careers.viasat.com/jobs/8061?lang=en-us",
      "posted": ""
     },
     {
@@ -614,7 +662,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.7
+   "seconds": 10.6
   },
   {
    "name": "Drata",
@@ -624,7 +672,7 @@
    "error": "",
    "detail": "api: 5 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Cordial",
@@ -634,7 +682,7 @@
    "error": "",
    "detail": "api: 9 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "ClickUp",
@@ -654,17 +702,17 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 9.4
+   "seconds": 10.4
   },
   {
    "name": "Illumina",
-   "method": "browser (api fallback)",
+   "method": "workday",
    "source": "https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting",
    "status": "ok",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
-   "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
+   "error": "",
+   "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 11.4
+   "seconds": 4.6
   },
   {
    "name": "Turquoise Health",
@@ -674,7 +722,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 169 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 20.7
+   "seconds": 9.2
   },
   {
    "name": "Cortica",
@@ -694,7 +742,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 6.6
+   "seconds": 7.1
   },
   {
    "name": "Dexcom",
@@ -711,17 +759,84 @@
      "posted": ""
     }
    ],
-   "seconds": 8.8
+   "seconds": 8.3
   },
   {
    "name": "LPL Financial",
-   "method": "browser (api fallback)",
+   "method": "workday",
    "source": "https://lplfinancial.wd1.myworkdayjobs.com/University",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
-   "postings": [],
-   "seconds": 11.6
+   "status": "ok",
+   "error": "",
+   "detail": "api: 46 jobs checked",
+   "postings": [
+    {
+     "title": "Intern 2027 - Government Relations",
+     "location": "Washington, DC",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Washington-DC/Intern-2027---Government-Relations_R-054560",
+     "posted": "Posted 8 Days Ago"
+    },
+    {
+     "title": "New Grad Summer 2027 - Financial Service Professional (Tempe)",
+     "location": "Tempe",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611",
+     "posted": "Posted 12 Days Ago"
+    },
+    {
+     "title": "New Grad Summer 2027 - Financial Service Professional (Fort Mill)",
+     "location": "Fort Mill/Charlotte",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598",
+     "posted": "Posted 29 Days Ago"
+    },
+    {
+     "title": "Intern 2027 - Business Development",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027 - Transition Support Partner",
+     "location": "Fort Mill/Charlotte",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027 - Product Analyst",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027 - Cybersecurity Analyst",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027 - Data Engineer",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027 - Project Management and Business Analyst",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027- Platform Engineer",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Intern 2027- Software Engineer",
+     "location": "2 Locations",
+     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921",
+     "posted": "Posted 30+ Days Ago"
+    }
+   ],
+   "seconds": 2.6
   },
   {
    "name": "Experian",
@@ -729,7 +844,7 @@
    "source": "https://jobs.experian.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "api: 67 jobs checked",
+   "detail": "api: 69 jobs checked",
    "postings": [
     {
      "title": "Operations Assistant Internship",
@@ -750,7 +865,7 @@
      "posted": "2026-10-19"
     }
    ],
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Petco",
@@ -758,7 +873,7 @@
    "source": "https://careers.petco.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 49 links, 34 json responses, title 'Search our Job Opportunities at Petco'",
+   "detail": "browser: http 200, 49 links, 32 json responses, title 'Search our Job Opportunities at Petco'",
    "postings": [
     {
      "title": "Intern, Accounting – Inventory Accounting",
@@ -773,7 +888,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.7
+   "seconds": 11.0
   },
   {
    "name": "SDCCU",
@@ -783,7 +898,7 @@
    "error": "",
    "detail": "browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 8.7
+   "seconds": 11.0
   },
   {
    "name": "Navy Federal",
@@ -860,10 +975,10 @@
      "posted": "2026-09-09"
     },
     {
-     "title": "Intern - Year Round (Desktop Request Management)",
-     "location": "Winchester, VA, United States",
+     "title": "Summer Associate Internship (Product Security Engineer)",
+     "location": "Vienna, VA, United States",
      "url": "",
-     "posted": "2026-12-07"
+     "posted": "2026-09-09"
     },
     {
      "title": "Interns",
@@ -872,17 +987,186 @@
      "posted": ""
     }
    ],
-   "seconds": 10.3
+   "seconds": 10.1
   },
   {
    "name": "Axos",
-   "method": "browser (api fallback)",
+   "method": "workday",
    "source": "https://axos.wd5.myworkdayjobs.com/Axos",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
-   "postings": [],
-   "seconds": 10.0
+   "status": "ok",
+   "error": "",
+   "detail": "api: 499 jobs checked",
+   "postings": [
+    {
+     "title": "Accounting Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5613",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Product Intern",
+     "location": "4 Locations",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Edison-NJ/Product-Intern_JR5663",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Product Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5664",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Accounting Intern",
+     "location": "Omaha, NE",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Accounting-Intern_JR5618",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Enablement Intern",
+     "location": "Centennial, CO",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Enablement-Intern_JR5669",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Product Intern",
+     "location": "2 Locations",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Finance Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5615",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Audit Analyst Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Audit-Analyst-Intern_JR5569",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Program Management Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Program-Management-Intern_JR5587",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Banking Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Risk & Compliance Intern",
+     "location": "Omaha, NE",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Risk---Compliance-Intern_JR5631",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Banking Intern",
+     "location": "San Francisco, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/San-Francisco-CA/Commercial-Banking-Intern_JR5588",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Data Analyst Intern",
+     "location": "Omaha, NE",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Data-Intern_JR5642",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Software Development Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Software-Development-Intern_JR5647",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Lending Intern",
+     "location": "2 Locations",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Menlo-Park-CA/Commercial-Lending-Intern_JR5695",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "AI Engineer Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer-Intern_JR5658",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Automation Analyst Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Automation-Analyst-Intern_JR5660",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Lending Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Lending-Intern_JR5698",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Risk & Compliance Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Risk---Compliance-Intern_JR5636",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Digital Marketing Intern",
+     "location": "San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/San-Diego-CA/Marketing-Intern_JR5670",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Financial Analyst Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Financial-Analyst-Intern_JR5645",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Banking Intern",
+     "location": "Centennial, CO",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Commercial-Banking-Intern_JR5605",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Lending Intern",
+     "location": "New York, NY",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/New-York-NY/Commercial-Lending-Intern_JR5699",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Business Analyst Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Business-Analyst-Intern_JR5704",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "UX Design Research Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/UX-Design-Research-Intern_JR5666",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Treasury Management Sales Intern",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Treasury-Management-Sales-Intern_JR5604",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Client Service & Operations Intern",
+     "location": "Centennial, CO",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Client-Service---Operations-Intern_JR5709",
+     "posted": "Posted 30+ Days Ago"
+    },
+    {
+     "title": "Commercial Banking Intern - Digital Product",
+     "location": "HQ - San Diego, CA",
+     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern---Digital-Product_JR5646",
+     "posted": "Posted 30+ Days Ago"
+    }
+   ],
+   "seconds": 2.6
   },
   {
    "name": "Trust+Will",
@@ -900,7 +1184,7 @@
    "source": "clearstreet",
    "status": "ok",
    "error": "",
-   "detail": "api: 27 jobs checked",
+   "detail": "api: 31 jobs checked",
    "postings": [],
    "seconds": 0.1
   },
@@ -943,7 +1227,7 @@
      "posted": ""
     }
    ],
-   "seconds": 24.3
+   "seconds": 9.3
   },
   {
    "name": "In-N-Out",
@@ -953,7 +1237,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 7.2
+   "seconds": 6.6
   },
   {
    "name": "Reef",
@@ -962,8 +1246,15 @@
    "status": "ok",
    "error": "",
    "detail": "browser: http 200, 3 links, 16 json responses, title 'Career Center | Recruitment'",
-   "postings": [],
-   "seconds": 9.6
+   "postings": [
+    {
+     "title": "Intern, Materials",
+     "location": "",
+     "url": "",
+     "posted": ""
+    }
+   ],
+   "seconds": 9.1
   },
   {
    "name": "WD-40",
@@ -973,7 +1264,7 @@
    "error": "",
    "detail": "browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 6.0
+   "seconds": 6.4
   },
   {
    "name": "Karl Strauss",
@@ -983,7 +1274,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 9.1
+   "seconds": 8.2
   },
   {
    "name": "AleSmith",
@@ -993,7 +1284,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 31.5
+   "seconds": 31.4
   }
  ]
 }
