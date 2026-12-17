@@ -1,41 +1,41 @@
 # Lookout scraper report
 
-Run: 2026-12-16 09:14 PT (approx) · 28 ok · 4 failed · 136 postings
+Run: 2026-12-16 16:05 PT (approx) · 28 ok · 4 failed · 142 postings
 
 | Company | Method | Status | Postings | Detail / error | Secs |
 |---|---|---|---|---|---|
 | Kaiser Permanente | browser | ok | 14 | browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 9.5 |
-| Intuit | browser | ok | 19 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 24.2 |
-| Qualcomm | browser (api fallback) | ok | 13 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 8.0 |
-| ResMed | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs / browser: blocked or  | 13.6 |
-| Shield AI | lever | ok | 0 | api: 0 jobs checked | 0.3 |
-| ServiceNow | smartrecruiters | ok | 0 | api: 0 jobs checked | 0.3 |
-| Teradata | browser | ok | 10 | browser: http 200, 173 links, 8 json responses, title 'Search Careers at Teradata' | 8.2 |
-| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 8.3 |
-| Viasat | browser | ok | 19 | browser: http 200, 81 links, 22 json responses, title 'Viasat Careers' | 9.7 |
+| Intuit | browser | ok | 19 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 23.7 |
+| Qualcomm | browser (api fallback) | ok | 13 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 20.9 |
+| ResMed | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs / browser: blocked or  | 12.3 |
+| Shield AI | lever | ok | 0 | api: 0 jobs checked | 1.4 |
+| ServiceNow | smartrecruiters | ok | 0 | api: 0 jobs checked | 0.2 |
+| Teradata | browser | ok | 10 | browser: http 200, 174 links, 9 json responses, title 'Search Careers at Teradata' | 7.2 |
+| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 7.5 |
+| Viasat | browser | ok | 14 | browser: http 200, 69 links, 22 json responses, title 'Viasat Careers' | 8.0 |
 | Drata | ashby | ok | 0 | api: 5 jobs checked | 0.0 |
-| Cordial | greenhouse | ok | 0 | api: 9 jobs checked | 0.2 |
-| ClickUp | ashby | ok | 0 | api: 51 jobs checked | 0.1 |
-| Scripps Health | browser | ok | 0 | browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results' | 10.4 |
-| Illumina | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | 13.6 |
-| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 20.7 |
-| Cortica | greenhouse | ok | 0 | api: 50 jobs checked | 0.2 |
-| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 6.5 |
-| Dexcom | browser (api fallback) | ok | 1 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 9.1 |
-| LPL Financial | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs / browser: blocked or e | 10.9 |
-| Experian | smartrecruiters | ok | 3 | api: 66 jobs checked | 0.3 |
-| Petco | browser | ok | 2 | browser: http 200, 47 links, 32 json responses, title 'Search our Job Opportunities at Petco' | 12.0 |
-| SDCCU | browser | ok | 0 | browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 8.8 |
-| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 9.5 |
-| Axos | workday | ok | 28 | api: 507 jobs checked | 7.3 |
+| Cordial | greenhouse | ok | 0 | api: 9 jobs checked | 0.1 |
+| ClickUp | ashby | ok | 0 | api: 44 jobs checked | 0.1 |
+| Scripps Health | browser | ok | 0 | browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results' | 13.5 |
+| Illumina | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs / browser: b | 10.5 |
+| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 10.0 |
+| Cortica | greenhouse | ok | 0 | api: 50 jobs checked | 0.1 |
+| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 7.3 |
+| Dexcom | browser (api fallback) | ok | 1 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 7.3 |
+| LPL Financial | workday | ok | 10 | api: 44 jobs checked | 4.2 |
+| Experian | smartrecruiters | ok | 3 | api: 64 jobs checked | 0.2 |
+| Petco | browser | ok | 2 | browser: http 200, 49 links, 33 json responses, title 'Search our Job Opportunities at Petco' | 10.5 |
+| SDCCU | browser | ok | 0 | browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 9.2 |
+| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 8.8 |
+| Axos | workday | ok | 28 | api: 499 jobs checked | 2.7 |
 | Trust+Will | greenhouse | ok | 0 | api: 2 jobs checked | 0.1 |
-| Clear Street | greenhouse | ok | 0 | api: 31 jobs checked | 0.2 |
-| Schwab | browser | ok | 3 | browser: http 200, 61 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 9.6 |
-| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 7.1 |
-| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 9.4 |
-| WD-40 | browser | ok | 0 | browser: http 200, 110 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 6.0 |
-| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 9.2 |
-| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 8 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.0 |
+| Clear Street | greenhouse | ok | 0 | api: 31 jobs checked | 0.1 |
+| Schwab | browser | ok | 4 | browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 8.6 |
+| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 6.4 |
+| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 8.4 |
+| WD-40 | browser | ok | 0 | browser: http 200, 110 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 5.8 |
+| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 7.7 |
+| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 12 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 32.7 |
 
 ## Kaiser Permanente
 - Internships ·  ·  · https://www.kaiserpermanentejobs.org/internships
@@ -77,14 +77,14 @@ Run: 2026-12-16 09:14 PT (approx) · 28 ok · 4 failed · 136 postings
 ## Qualcomm
 - Sales & Business Development Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446721346084
 - Finance & Accounting Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446721159170
-- Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446720740636
-- Multimedia Engineering Internship – Summer 2027 · San Diego, California, United States of America; Santa Clara, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446720740640
+- Modular Engineering Internship – Summer 2027 · Los Altos, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446721246663
 - Enterprise & Data Center AI Business Development Intern · Mexico City, Distrito Federal, Mexico ·  · https://careers.qualcomm.com/careers/job/446722504016
 - Edge AI Business Development Intern · Mexico City, Distrito Federal, Mexico ·  · https://careers.qualcomm.com/careers/job/446722503728
 - AI & Datacenter Business Development Intern (São Paulo) · Sao Paulo, São Paulo, Brazil ·  · https://careers.qualcomm.com/careers/job/446722651301
 - FY27 Intern - PAL Firmware Development Internship - Canada (16 months) · Markham, Ontario, Canada ·  · https://careers.qualcomm.com/careers/job/446721229661
 - Product Management Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446720741706
 - Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 · San Diego, California, United States of America; Austin, Texas, United States of America; Boxborough, Massachusetts, United States of America; New Jersey, United States of America; New York City, New  ·  · https://careers.qualcomm.com/careers/job/446720740525
+- Multimedia Engineering Internship – Summer 2027 · San Diego, California, United States of America; Santa Clara, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446720740640
 - FY27 Intern - Business Development/Sales intern - Colombia Remote · Colombia - Remote, Colombia; Remote ·  · https://careers.qualcomm.com/careers/job/446719378698
 - Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED · San Diego, California, United States of America ·  · 
 - Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027 · San Diego, California, United States of America; Austin, Texas, United States of America; Boxborough, Massachusetts, United States of America; Tempe, Arizona, United States of America; Santa Clara, Ca ·  · https://careers.qualcomm.com/careers/job/446720740649
@@ -96,10 +96,10 @@ Run: 2026-12-16 09:14 PT (approx) · 28 ok · 4 failed · 136 postings
 - HR Innovation and Automation Intern ·  · 2026-12-03T17:16:44.883Z · 
 - Legal Innovation and Automation Intern ·  · 2026-12-03T17:14:14.96Z · 
 - Agentic AI Intern - 220847 · Full Time Hybrid San Diego, CA, USA Posted within last 24 Hours Apply Our Internship Program Our Internship Program Our summer internship program last ·  · https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=5
-- CAO Innovation and Automation Intern - 220667 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 9 days ago Apply Our Company At Teradata, we believe ·  · https://careers.teradata.com/jobs/220667/cao-innovation-and-automation-intern?j_idx=42
-- CAO Innovation and Automation Intern - 220668 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 9 days ago Apply Our Company At Teradata, we believe ·  · https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=43
-- HR Innovation and Automation Intern - 220670 · Part Time Hybrid San Diego, CA, USA Posted 12 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=47
-- Legal Innovation and Automation Intern - 220669 · Part Time Hybrid San Diego, CA, USA Posted 12 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=48
+- CAO Innovation and Automation Intern - 220667 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 9 days ago Apply Our Company At Teradata, we believe ·  · https://careers.teradata.com/jobs/220667/cao-innovation-and-automation-intern?j_idx=32
+- CAO Innovation and Automation Intern - 220668 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 9 days ago Apply Our Company At Teradata, we believe ·  · https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=33
+- HR Innovation and Automation Intern - 220670 · Part Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=37
+- Legal Innovation and Automation Intern - 220669 · Part Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=38
 
 ## General Atomics
 - Intern - Mechanical Engineer ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238021
@@ -114,28 +114,35 @@ Run: 2026-12-16 09:14 PT (approx) · 28 ok · 4 failed · 136 postings
 - Intern - Electrical Engineering ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635
 
 ## Viasat
-- Mechanical Engineer Intern · Duluth · 2026-12-14T20:20:00+0000 · https://careers.viasat.com/jobs/8061?lang=en-us
+- Mechanical Engineer Intern · Duluth · 2026-12-16T19:16:00+0000 · https://careers.viasat.com/jobs/14669?lang=en-us
 - Industrial Engineer Intern · Duluth · 2026-11-06T21:22:00+0000 · https://careers.viasat.com/jobs/6691?lang=en-us
-- Antenna Engineer Intern · Duluth · 2026-12-02T18:19:00+0000 · https://careers.viasat.com/jobs/9950?lang=en-us
 - Industrial Engineer Intern · Tempe · 2026-11-06T21:22:00+0000 · https://careers.viasat.com/jobs/6691?lang=en-us
 - Program Management Intern · Duluth · 2026-11-19T15:45:00+0000 · https://careers.viasat.com/jobs/8491?lang=en-us
 - Cybersecurity Software Engineer Intern · Carlsbad · 2026-12-14T16:49:00+0000 · https://careers.viasat.com/jobs/14009?lang=en-us
 - System Test Automation Engineer Intern · Germantown · 2026-12-10T17:37:00+0000 · https://careers.viasat.com/jobs/11933?lang=en-us
-- Software Engineer Intern · Carlsbad · 2026-12-08T21:33:00+0000 · https://careers.viasat.com/jobs/12557?lang=en-us
 - Early career internships ·  ·  · https://careers.viasat.com/internships
 - Read More about Industrial Engineer Intern 6691 ·  ·  · https://careers.viasat.com/jobs/6691?lang=en-us
-- Read More about Antenna Engineer Intern 9950 ·  ·  · https://careers.viasat.com/jobs/9950?lang=en-us
 - Read More about Industrial Engineer Intern 6692 ·  ·  · https://careers.viasat.com/jobs/6692?lang=en-us
 - Read More about Program Management Intern 8491 ·  ·  · https://careers.viasat.com/jobs/8491?lang=en-us
 - Read More about Cybersecurity Software Engineer Intern 14009 ·  ·  · https://careers.viasat.com/jobs/14009?lang=en-us
 - Read More about System Test Automation Engineer Intern 11933 ·  ·  · https://careers.viasat.com/jobs/11933?lang=en-us
-- Read More about Mechanical Engineer Intern 8061 ·  ·  · https://careers.viasat.com/jobs/8061?lang=en-us
-- Read More about Software Engineer Intern 12557 ·  ·  · https://careers.viasat.com/jobs/12557?lang=en-us
-- Read More about Cybersecurity Software Engineer Intern 10907 ·  ·  · https://careers.viasat.com/jobs/10907?lang=en-us
+- Read More about Mechanical Engineer Intern 14669 ·  ·  · https://careers.viasat.com/jobs/14669?lang=en-us
 - Early careers internship ·  ·  · https://careers.viasat.com/internships
 
 ## Dexcom
 - 2027 US Summer Internship - Early Interest · San Diego, California ·  · https://careers.dexcom.com/careers/job/40100410
+
+## LPL Financial
+- New Grad Summer 2027 - Financial Service Professional (Tempe) · Tempe · Posted 13 Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611
+- New Grad Summer 2027 - Financial Service Professional (Fort Mill) · Fort Mill/Charlotte · Posted 30 Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598
+- Intern 2027 - Business Development · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926
+- Intern 2027 - Transition Support Partner · Fort Mill/Charlotte · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345
+- Intern 2027 - Product Analyst · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918
+- Intern 2027 - Cybersecurity Analyst · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919
+- Intern 2027 - Data Engineer · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914
+- Intern 2027 - Project Management and Business Analyst · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922
+- Intern 2027- Platform Engineer · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1
+- Intern 2027- Software Engineer · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921
 
 ## Experian
 - Operations Assistant Internship · Mid Valley City, Lingkaran Syed Putra,, KUALA LUMPUR, Malaysia (remote) · 2026-11-25 · https://jobs.smartrecruiters.com/Experian/744000163630024
@@ -156,9 +163,9 @@ Run: 2026-12-16 09:14 PT (approx) · 28 ok · 4 failed · 136 postings
 - Summer Associate Internship (Technical Risk Analyst) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Technical Risk Analyst - Security) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Legal) · Vienna, VA, United States · 2026-09-09 · 
-- Summer Associate Internship (Consumer Lending Experience Management) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Product Security Engineer) · Vienna, VA, United States · 2026-09-09 · 
-- Intern - Year Round (Desktop Request Management) · Winchester, VA, United States · 2026-12-07 · 
+- Summer Associate Internship (Consumer Lending Experience Management) · Vienna, VA, United States · 2026-09-09 · 
+- Summer Associate Internship (Identity & Access Management) · Vienna, VA, United States · 2026-09-09 · 
 - Interns ·  ·  · 
 
 ## Axos
@@ -194,6 +201,7 @@ Run: 2026-12-16 09:14 PT (approx) · 28 ok · 4 failed · 136 postings
 ## Schwab
 - Interns ·  ·  · https://www.schwabjobs.com/internship-academy
 - 2027 Treasury Modeling Intern · Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save for Later ·  · https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
+- 2027 Model Risk Software Engineering Intern (Southlake Only) · Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save for Later ·  · https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
 - Students · We’re all-in when it comes to developing talent – from internships and academies to our tech leader program. Learn more ·  · https://www.schwabjobs.com/internship-academy
 
 ## Reef
