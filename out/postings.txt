@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-17 05:02 Pacific (2026-12-17T13:02:19+00:00)
-28 boards read, 4 failed, 101 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-17 11:02 Pacific (2026-12-17T19:02:02+00:00)
+24 boards read, 8 failed, 90 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -10,17 +10,19 @@ STATUS | Shield AI | ok | lever |
 STATUS | ServiceNow | ok | smartrecruiters | 
 STATUS | Teradata | ok | browser | 
 STATUS | General Atomics | ok | browser | 
-STATUS | Viasat | ok | browser | 
+STATUS | Viasat | failed | browser | browser: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://careers.viasat.com/jobs?keywords=inte
 STATUS | Drata | ok | ashby | 
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
-STATUS | Scripps Health | ok | browser | 
-STATUS | Illumina | ok | browser (api fallback) | 
+STATUS | Scripps Health | failed | browser | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')
+STATUS | Illumina | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | ok | browser (api fallback) | 
+STATUS | LPL Financial | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/w
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
@@ -50,21 +52,24 @@ POSTING | Kaiser Permanente | Intern Pharmacist | Victorville, CA, Onsite, Regul
 POSTING | Kaiser Permanente | Intern Pharmacist | Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160
 POSTING | Kaiser Permanente | Intern Pharmacist | Fontana, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/fontana/intern-pharmacist/641/104010787616
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
-POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
-POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
+POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
+POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
+POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
+POSTING | Intuit | Summer 2027: AI Science Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
+POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, GBSG | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
+POSTING | Intuit | Summer 2027: Technical Compliance Manager Intern | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496
+POSTING | Intuit | Summer 2027: PhD AI Research Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
+POSTING | Intuit | Summer 2027: MS Fraud & Risk Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744
+POSTING | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Consumer Group | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
+POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
+POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
+POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-POSTING | Intuit | Summer 2027: AI Science Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
+POSTING | Intuit | Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF) | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376
 POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, GBSG | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
-POSTING | Intuit | Summer 2027: Technical Compliance Manager Intern | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496
-POSTING | Intuit | Summer 2027: PhD AI Research Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
-POSTING | Intuit | Summer 2027: MS Fraud & Risk Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744
-POSTING | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Consumer Group | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
-POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
-POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
-POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
 POSTING | Qualcomm | Mechanical Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720741704
@@ -79,9 +84,11 @@ POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z |
 POSTING | Teradata | CAO Innovation and Automation Intern |  | 2026-12-07T05:02:12.647Z | 
 POSTING | Teradata | HR Innovation and Automation Intern |  | 2026-12-03T17:16:44.883Z | 
 POSTING | Teradata | Legal Innovation and Automation Intern |  | 2026-12-03T17:14:14.96Z | 
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Progra |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=4
-POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our company At Tera |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=36
-POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our company At Tera |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=37
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Progra |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=5
+POSTING | Teradata | HR Innovation and Automation Intern - 220670 | Part Time Hybrid San Diego, CA, USA Posted 14 days ago Apply Our company At Tera |  | https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=37
+POSTING | Teradata | Legal Innovation and Automation Intern - 220669 | Part Time Hybrid San Diego, CA, USA Posted 14 days ago Apply Our company At Tera |  | https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=38
+POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
+POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
 POSTING | General Atomics | Intern - Mechanical Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238021
 POSTING | General Atomics | Intern - Energy Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238177
 POSTING | General Atomics | Intern - Materials Modeling Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238297
@@ -90,22 +97,6 @@ POSTING | General Atomics | Intern - Accounting |  |  | https://sjobs.brassring.
 POSTING | General Atomics | Intern - Nuclear Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234630
 POSTING | General Atomics | Intern - Information Technology Systems |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234629
 POSTING | General Atomics | Intern - Chemical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234634
-POSTING | General Atomics | Intern - Aerospace/ Aeronautical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234632
-POSTING | General Atomics | Intern - Electrical Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635
-POSTING | Viasat | Mechanical Engineer Intern | Duluth | 2026-12-16T19:16:00+0000 | https://careers.viasat.com/jobs/14669?lang=en-us
-POSTING | Viasat | Industrial Engineer Intern | Duluth | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
-POSTING | Viasat | Industrial Engineer Intern | Tempe | 2026-11-06T21:22:00+0000 | https://careers.viasat.com/jobs/6691?lang=en-us
-POSTING | Viasat | Program Management Intern | Duluth | 2026-11-19T15:45:00+0000 | https://careers.viasat.com/jobs/8491?lang=en-us
-POSTING | Viasat | Cybersecurity Software Engineer Intern | Carlsbad | 2026-12-14T16:49:00+0000 | https://careers.viasat.com/jobs/14009?lang=en-us
-POSTING | Viasat | System Test Automation Engineer Intern | Germantown | 2026-12-10T17:37:00+0000 | https://careers.viasat.com/jobs/11933?lang=en-us
-POSTING | Viasat | Early career internships |  |  | https://careers.viasat.com/internships
-POSTING | Viasat | Read More about Industrial Engineer Intern 6691 |  |  | https://careers.viasat.com/jobs/6691?lang=en-us
-POSTING | Viasat | Read More about Industrial Engineer Intern 6692 |  |  | https://careers.viasat.com/jobs/6692?lang=en-us
-POSTING | Viasat | Read More about Program Management Intern 8491 |  |  | https://careers.viasat.com/jobs/8491?lang=en-us
-POSTING | Viasat | Read More about Cybersecurity Software Engineer Intern 14009 |  |  | https://careers.viasat.com/jobs/14009?lang=en-us
-POSTING | Viasat | Read More about System Test Automation Engineer Intern 11933 |  |  | https://careers.viasat.com/jobs/11933?lang=en-us
-POSTING | Viasat | Read More about Mechanical Engineer Intern 14669 |  |  | https://careers.viasat.com/jobs/14669?lang=en-us
-POSTING | Viasat | Early careers internship |  |  | https://careers.viasat.com/internships
 POSTING | Dexcom | 2027 US Summer Internship - Early Interest | San Diego, California |  | https://careers.dexcom.com/careers/job/40100410
 POSTING | Experian | Operations Assistant Internship | Mid Valley City, Lingkaran Syed Putra,, KUALA LUMPUR, Malaysia (remote) | 2026-11-25 | https://jobs.smartrecruiters.com/Experian/744000163630024
 POSTING | Petco | Intern, Accounting – Accounts Payable |  |  | https://careers.petco.com/job/san-antonio/intern-accounting-accounts-payable/47428/101142234992
@@ -119,13 +110,13 @@ POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - S
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - Security) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Legal) | Vienna, VA, United States | 2026-09-09 | 
-POSTING | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Consumer Lending Experience Management) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Identity & Access Management) | Vienna, VA, United States | 2026-09-09 | 
+POSTING | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Interns |  |  | 
 POSTING | Schwab | Interns |  |  | https://www.schwabjobs.com/internship-academy
-POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
-POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
+POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save  |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
+POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save  |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 POSTING | Reef | Intern, Materials |  |  | 
 

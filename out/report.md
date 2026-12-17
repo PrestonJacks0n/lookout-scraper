@@ -1,41 +1,44 @@
 # Lookout scraper report
 
-Run: 2026-12-17 05:02 PT (approx) · 28 ok · 4 failed · 101 postings
+Run: 2026-12-17 11:02 PT (approx) · 24 ok · 8 failed · 90 postings
 
 | Company | Method | Status | Postings | Detail / error | Secs |
 |---|---|---|---|---|---|
-| Kaiser Permanente | browser | ok | 14 | browser: http 200, 73 links, 2 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 9.4 |
-| Intuit | browser | ok | 16 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 23.5 |
-| Qualcomm | browser (api fallback) | ok | 13 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 8.7 |
-| ResMed | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs / browser: blocked or  | 13.5 |
-| Shield AI | lever | ok | 0 | api: 0 jobs checked | 2.0 |
+| Kaiser Permanente | browser | ok | 14 | browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 9.6 |
+| Intuit | browser | ok | 19 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 25.0 |
+| Qualcomm | browser (api fallback) | ok | 13 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 9.3 |
+| ResMed | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs / browser: blocked or  | 14.4 |
+| Shield AI | lever | ok | 0 | api: 0 jobs checked | 0.5 |
 | ServiceNow | smartrecruiters | ok | 0 | api: 0 jobs checked | 0.4 |
-| Teradata | browser | ok | 10 | browser: http 200, 174 links, 9 json responses, title 'Search Careers at Teradata' | 8.0 |
-| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 8.6 |
-| Viasat | browser | ok | 14 | browser: http 200, 66 links, 13 json responses, title 'Viasat Careers' | 8.8 |
+| Teradata | browser | ok | 10 | browser: http 200, 173 links, 9 json responses, title 'Search Careers at Teradata' | 8.2 |
+| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 8.4 |
+| Viasat | browser | failed | 0 | browser: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://careers.viasat.com/jobs?keywords=intern", waiting until "domcontentloaded"
+ | 45.1 |
 | Drata | ashby | ok | 0 | api: 5 jobs checked | 0.0 |
-| Cordial | greenhouse | ok | 0 | api: 9 jobs checked | 0.1 |
-| ClickUp | ashby | ok | 0 | api: 43 jobs checked | 0.0 |
-| Scripps Health | browser | ok | 0 | browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results' | 10.4 |
-| Illumina | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | 10.9 |
-| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 9.1 |
-| Cortica | greenhouse | ok | 0 | api: 50 jobs checked | 0.1 |
-| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 6.8 |
-| Dexcom | browser (api fallback) | ok | 1 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 7.7 |
-| LPL Financial | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | 10.0 |
-| Experian | smartrecruiters | ok | 3 | api: 63 jobs checked | 0.5 |
-| Petco | browser | ok | 2 | browser: http 200, 45 links, 20 json responses, title 'Search our Job Opportunities at Petco' | 9.5 |
-| SDCCU | browser | ok | 0 | browser: http 200, 235 links, 7 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 8.8 |
-| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 9.8 |
-| Axos | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs / browser: blocked or error page (http 429, 0 | 9.8 |
+| Cordial | greenhouse | ok | 0 | api: 9 jobs checked | 0.2 |
+| ClickUp | ashby | ok | 0 | api: 42 jobs checked | 0.1 |
+| Scripps Health | browser | failed | 0 | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden') | 5.9 |
+| Illumina | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs / browser: b | 10.3 |
+| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 10.2 |
+| Cortica | greenhouse | ok | 0 | api: 54 jobs checked | 0.1 |
+| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 7.9 |
+| Dexcom | browser (api fallback) | ok | 1 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 9.3 |
+| LPL Financial | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs / browser: blocked or e | 10.4 |
+| Experian | smartrecruiters | ok | 3 | api: 63 jobs checked | 0.3 |
+| Petco | browser | ok | 2 | browser: http 200, 49 links, 32 json responses, title 'Search our Job Opportunities at Petco' | 12.8 |
+| SDCCU | browser | ok | 0 | browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 10.1 |
+| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 9.9 |
+| Axos | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs / browser: blocked or error page (http 429, 0 | 10.7 |
 | Trust+Will | greenhouse | ok | 0 | api: 2 jobs checked | 0.1 |
 | Clear Street | greenhouse | ok | 0 | api: 31 jobs checked | 0.1 |
-| Schwab | browser | ok | 4 | browser: http 200, 61 links, 3 json responses, title 'Search our Job Opportunities at Charles Schwab' | 9.5 |
-| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 6.9 |
-| Reef | browser | ok | 1 | browser: http 200, 1 links, 13 json responses, title 'Career Center / Recruitment' | 10.3 |
-| WD-40 | browser | ok | 0 | browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 6.0 |
-| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 8.6 |
-| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 4 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.1 |
+| Schwab | browser | ok | 4 | browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 10.2 |
+| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 7.1 |
+| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 8.4 |
+| WD-40 | browser | ok | 0 | browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 5.9 |
+| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 9.3 |
+| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 8 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.4 |
 
 ## Kaiser Permanente
 - Internships ·  ·  · https://www.kaiserpermanentejobs.org/internships
@@ -55,21 +58,24 @@ Run: 2026-12-17 05:02 PT (approx) · 28 ok · 4 failed · 101 postings
 
 ## Intuit
 - Internships ·  ·  · https://www.intuit.com/careers/programs/internships/
-- Summer 2027 Product Manager Intern · Multiple Locations ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
-- Summer 2027: Product Design Intern · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
+- Summer 2027 Product Manager Intern · Multiple Locations Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
+- Summer 2027: Product Design Intern · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
+- Summer 2027: Design Technologist Intern · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
+- Summer 2027: AI Science Intern · Multiple Locations Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
+- Summer 2027: Cybersecurity Compliance Intern · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
+- Summer 2027: MBA Strategic Finance Intern, GBSG · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
+- Summer 2027: Technical Compliance Manager Intern · San Diego, California Save ·  · https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496
+- Summer 2027: PhD AI Research Intern · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
+- Summer 2027: MS Fraud & Risk Intern · Multiple Locations Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744
+- Summer 2027: Technical Program Manager (TPM) Intern · Multiple Locations Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
+- Summer 2027: MBA Strategic Finance Intern, Consumer Group · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
+- Summer 2027: Strategic MBA Finance Intern, Consumer Group · San Diego, California Save ·  · https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
+- Summer 2027: MBA Product Marketing Intern, Payments · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
+- Summer 2027: MBA Strategic Finance Intern, Tech Eco · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
+- Summer 2027: Software Engineering Intern - Cybersecurity · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 - Summer 2027: Design Technologist Intern · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-- Summer 2027: AI Science Intern · Multiple Locations ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
+- Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF) · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376
 - Summer 2027: Cybersecurity Compliance Intern · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
-- Summer 2027: MBA Strategic Finance Intern, GBSG · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
-- Summer 2027: Technical Compliance Manager Intern · San Diego, California ·  · https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496
-- Summer 2027: PhD AI Research Intern · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
-- Summer 2027: MS Fraud & Risk Intern · Multiple Locations ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744
-- Summer 2027: Technical Program Manager (TPM) Intern · Multiple Locations ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
-- Summer 2027: MBA Strategic Finance Intern, Consumer Group · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
-- Summer 2027: Strategic MBA Finance Intern, Consumer Group · San Diego, California ·  · https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
-- Summer 2027: MBA Product Marketing Intern, Payments · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
-- Summer 2027: MBA Strategic Finance Intern, Tech Eco · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
-- Summer 2027: Software Engineering Intern - Cybersecurity · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 
 ## Qualcomm
 - Sales & Business Development Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446721346084
@@ -92,13 +98,15 @@ Run: 2026-12-17 05:02 PT (approx) · 28 ok · 4 failed · 101 postings
 - CAO Innovation and Automation Intern ·  · 2026-12-07T05:02:12.647Z · 
 - HR Innovation and Automation Intern ·  · 2026-12-03T17:16:44.883Z · 
 - Legal Innovation and Automation Intern ·  · 2026-12-03T17:14:14.96Z · 
-- Agentic AI Intern - 220847 · Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 wee ·  · https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=4
-- CAO Innovation and Automation Intern - 220667 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 10 days ago Apply Our Company At Teradata, we believ ·  · https://careers.teradata.com/jobs/220667/cao-innovation-and-automation-intern?j_idx=31
-- CAO Innovation and Automation Intern - 220668 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 10 days ago Apply Our Company At Teradata, we believ ·  · https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=32
-- HR Innovation and Automation Intern - 220670 · Part Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=36
-- Legal Innovation and Automation Intern - 220669 · Part Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=37
+- Agentic AI Intern - 220847 · Full Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 wee ·  · https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=5
+- CAO Innovation and Automation Intern - 220667 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 10 days ago Apply Our Company At Teradata, we believ ·  · https://careers.teradata.com/jobs/220667/cao-innovation-and-automation-intern?j_idx=32
+- CAO Innovation and Automation Intern - 220668 · Full Time Hybrid Pune, Maharashtra, India | Airoli, Navi Mumbai, Maharashtra 400708, India Posted 10 days ago Apply Our Company At Teradata, we believ ·  · https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=33
+- HR Innovation and Automation Intern - 220670 · Part Time Hybrid San Diego, CA, USA Posted 14 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=37
+- Legal Innovation and Automation Intern - 220669 · Part Time Hybrid San Diego, CA, USA Posted 14 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=38
 
 ## General Atomics
+- Intern - Software Engineer ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
+- Intern - Materials Scientist ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
 - Intern - Mechanical Engineer ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238021
 - Intern - Energy Management ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238177
 - Intern - Materials Modeling Engineering ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238297
@@ -107,24 +115,6 @@ Run: 2026-12-17 05:02 PT (approx) · 28 ok · 4 failed · 101 postings
 - Intern - Nuclear Engineering ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234630
 - Intern - Information Technology Systems ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234629
 - Intern - Chemical Engineering ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234634
-- Intern - Aerospace/ Aeronautical Engineering ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234632
-- Intern - Electrical Engineering ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234635
-
-## Viasat
-- Mechanical Engineer Intern · Duluth · 2026-12-16T19:16:00+0000 · https://careers.viasat.com/jobs/14669?lang=en-us
-- Industrial Engineer Intern · Duluth · 2026-11-06T21:22:00+0000 · https://careers.viasat.com/jobs/6691?lang=en-us
-- Industrial Engineer Intern · Tempe · 2026-11-06T21:22:00+0000 · https://careers.viasat.com/jobs/6691?lang=en-us
-- Program Management Intern · Duluth · 2026-11-19T15:45:00+0000 · https://careers.viasat.com/jobs/8491?lang=en-us
-- Cybersecurity Software Engineer Intern · Carlsbad · 2026-12-14T16:49:00+0000 · https://careers.viasat.com/jobs/14009?lang=en-us
-- System Test Automation Engineer Intern · Germantown · 2026-12-10T17:37:00+0000 · https://careers.viasat.com/jobs/11933?lang=en-us
-- Early career internships ·  ·  · https://careers.viasat.com/internships
-- Read More about Industrial Engineer Intern 6691 ·  ·  · https://careers.viasat.com/jobs/6691?lang=en-us
-- Read More about Industrial Engineer Intern 6692 ·  ·  · https://careers.viasat.com/jobs/6692?lang=en-us
-- Read More about Program Management Intern 8491 ·  ·  · https://careers.viasat.com/jobs/8491?lang=en-us
-- Read More about Cybersecurity Software Engineer Intern 14009 ·  ·  · https://careers.viasat.com/jobs/14009?lang=en-us
-- Read More about System Test Automation Engineer Intern 11933 ·  ·  · https://careers.viasat.com/jobs/11933?lang=en-us
-- Read More about Mechanical Engineer Intern 14669 ·  ·  · https://careers.viasat.com/jobs/14669?lang=en-us
-- Early careers internship ·  ·  · https://careers.viasat.com/internships
 
 ## Dexcom
 - 2027 US Summer Internship - Early Interest · San Diego, California ·  · https://careers.dexcom.com/careers/job/40100410
@@ -148,15 +138,15 @@ Run: 2026-12-17 05:02 PT (approx) · 28 ok · 4 failed · 101 postings
 - Summer Associate Internship (Technical Risk Analyst) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Technical Risk Analyst - Security) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Legal) · Vienna, VA, United States · 2026-09-09 · 
-- Summer Associate Internship (Product Security Engineer) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Consumer Lending Experience Management) · Vienna, VA, United States · 2026-09-09 · 
 - Summer Associate Internship (Identity & Access Management) · Vienna, VA, United States · 2026-09-09 · 
+- Summer Associate Internship (Product Security Engineer) · Vienna, VA, United States · 2026-09-09 · 
 - Interns ·  ·  · 
 
 ## Schwab
 - Interns ·  ·  · https://www.schwabjobs.com/internship-academy
-- 2027 Treasury Modeling Intern · Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 ·  · https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
-- 2027 Model Risk Software Engineering Intern (Southlake Only) · Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 ·  · https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
+- 2027 Treasury Modeling Intern · Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save for Later ·  · https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
+- 2027 Model Risk Software Engineering Intern (Southlake Only) · Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save for Later ·  · https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
 - Students · We’re all-in when it comes to developing talent – from internships and academies to our tech leader program. Learn more ·  · https://www.schwabjobs.com/internship-academy
 
 ## Reef
