@@ -1,4 +1,4 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-17 21:22 Pacific (2026-12-18T05:22:16+00:00)
+LOOKOUT SCRAPER FEED · generated 2026-12-18 04:44 Pacific (2026-12-18T12:44:36+00:00)
 25 boards read, 7 failed, 86 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
