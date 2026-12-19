@@ -1,17 +1,17 @@
 # Lookout scraper report
 
-Run: 2026-12-19 09:04 PT (approx) · 27 ok · 5 failed · 101 postings
+Run: 2026-12-19 13:18 PT (approx) · 29 ok · 3 failed · 99 postings
 
 | Company | Method | Status | Postings | Detail / error | Secs |
 |---|---|---|---|---|---|
-| Kaiser Permanente | browser | ok | 14 | browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 10.1 |
-| Intuit | browser | ok | 19 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 24.8 |
-| Qualcomm | browser (api fallback) | ok | 12 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 10.4 |
-| ResMed | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs / browser: blocked or  | 14.3 |
-| Shield AI | lever | ok | 0 | api: 0 jobs checked | 0.4 |
+| Kaiser Permanente | browser | ok | 14 | browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 8.9 |
+| Intuit | browser | ok | 16 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 23.4 |
+| Qualcomm | browser (api fallback) | ok | 12 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 8.4 |
+| ResMed | browser (api fallback) | ok | 1 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | 13.4 |
+| Shield AI | lever | ok | 0 | api: 0 jobs checked | 0.7 |
 | ServiceNow | smartrecruiters | ok | 0 | api: 0 jobs checked | 0.3 |
-| Teradata | browser | ok | 9 | browser: http 200, 174 links, 9 json responses, title 'Search Careers at Teradata' | 8.5 |
-| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 4 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 7.7 |
+| Teradata | browser | ok | 9 | browser: http 200, 174 links, 9 json responses, title 'Search Careers at Teradata' | 7.7 |
+| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 8.3 |
 | Viasat | browser | failed | 0 | browser: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "https://careers.viasat.com/jobs?keywords=intern", waiting until "domcontentloaded"
@@ -19,26 +19,26 @@ Call log:
 | Drata | ashby | ok | 0 | api: 5 jobs checked | 0.1 |
 | Cordial | greenhouse | ok | 0 | api: 9 jobs checked | 0.2 |
 | ClickUp | ashby | ok | 0 | api: 42 jobs checked | 0.1 |
-| Scripps Health | browser | failed | 0 | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden') | 6.2 |
-| Illumina | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | 13.6 |
-| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 21.2 |
+| Scripps Health | browser | ok | 0 | browser: http 200, 58 links, 2 json responses, title 'Scripps Health Careers – Job Search Results' | 9.6 |
+| Illumina | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | 12.6 |
+| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 9.1 |
 | Cortica | greenhouse | ok | 0 | api: 54 jobs checked | 0.1 |
-| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 7.6 |
-| Dexcom | browser (api fallback) | ok | 1 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 8.3 |
-| LPL Financial | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | 11.5 |
-| Experian | smartrecruiters | ok | 3 | api: 64 jobs checked | 0.4 |
-| Petco | browser | ok | 2 | browser: http 200, 49 links, 34 json responses, title 'Search our Job Opportunities at Petco' | 10.7 |
-| SDCCU | browser | ok | 0 | browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 10.6 |
-| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 11.0 |
-| Axos | browser (api fallback) | ok | 13 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | 12.4 |
+| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 8.7 |
+| Dexcom | browser (api fallback) | ok | 1 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 9.0 |
+| LPL Financial | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | 11.2 |
+| Experian | smartrecruiters | ok | 3 | api: 64 jobs checked | 0.2 |
+| Petco | browser | ok | 2 | browser: http 200, 49 links, 32 json responses, title 'Search our Job Opportunities at Petco' | 10.3 |
+| SDCCU | browser | ok | 0 | browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 9.4 |
+| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 9.6 |
+| Axos | browser (api fallback) | ok | 13 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | 10.9 |
 | Trust+Will | greenhouse | ok | 0 | api: 2 jobs checked | 0.1 |
 | Clear Street | greenhouse | ok | 0 | api: 30 jobs checked | 0.1 |
-| Schwab | browser | ok | 4 | browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 9.4 |
-| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 6.8 |
-| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 8.5 |
-| WD-40 | browser | ok | 0 | browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 6.4 |
-| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 7.9 |
-| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 8 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.3 |
+| Schwab | browser | ok | 4 | browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 9.2 |
+| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 6.4 |
+| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 9.9 |
+| WD-40 | browser | ok | 0 | browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 5.9 |
+| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 7.5 |
+| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 8 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.6 |
 
 ## Kaiser Permanente
 - Internships ·  ·  · https://www.kaiserpermanentejobs.org/internships
@@ -73,9 +73,6 @@ Call log:
 - Summer 2027: MBA Product Marketing Intern, Payments · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
 - Summer 2027: MBA Strategic Finance Intern, Tech Eco · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
 - Summer 2027: Software Engineering Intern - Cybersecurity · Mountain View, California Save ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
-- Summer 2027: Design Technologist Intern · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-- Summer 2027: Cybersecurity Compliance Intern · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
-- Summer 2027: MBA Strategic Finance Intern, Corporate FP&A · Mountain View, California ·  · https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
 
 ## Qualcomm
 - Sales & Business Development Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446721346084
@@ -91,6 +88,9 @@ Call log:
 - Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED · San Diego, California, United States of America ·  · 
 - Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446720740636
 
+## ResMed
+- Technical Service & Support Intern LATAM · Brooklin, Sao Paulo, BR · Posted 30+ Days Ago · https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Technical-Service---Support-Intern-LATAM_JR_047268-1
+
 ## Teradata
 - College & Interns ·  ·  · 
 - Agentic AI Intern ·  · 2026-12-16T00:33:20.07Z · 
@@ -99,8 +99,8 @@ Call log:
 - Legal Innovation and Automation Intern ·  · 2026-12-03T17:14:14.96Z · 
 - Agentic AI Intern - 220847 · Full Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 we ·  · https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=11
 - CAO Innovation and Automation Intern - 220668 · Full Time Hybrid Madhapur, Hyderabad, Telangana, India Posted 12 days ago Apply Our Company At Teradata, we believe that people thrive when empowered ·  · https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=38
-- HR Innovation and Automation Intern - 220670 · Part Time Hybrid San Diego, CA, USA Posted 15 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=41
-- Legal Innovation and Automation Intern - 220669 · Part Time Hybrid San Diego, CA, USA Posted 15 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=42
+- HR Innovation and Automation Intern - 220670 · Part Time Hybrid San Diego, CA, USA Posted 16 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=41
+- Legal Innovation and Automation Intern - 220669 · Part Time Hybrid San Diego, CA, USA Posted 16 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa ·  · https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=42
 
 ## General Atomics
 - Intern - Software Engineer ·  ·  · https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938

@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-19T17:04:08+00:00",
- "generated_at_pacific_approx": "2026-12-19 09:04",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/50514581391",
+ "generated_at_utc": "2026-12-19T21:18:22+00:00",
+ "generated_at_pacific_approx": "2026-12-19 13:18",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/50540721748",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 27,
-  "failed": 5,
-  "postings": 101
+  "ok": 29,
+  "failed": 3,
+  "postings": 99
  },
  "companies": [
   {
@@ -103,7 +103,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.1
+   "seconds": 8.9
   },
   {
    "name": "Intuit",
@@ -208,27 +208,9 @@
      "location": "Mountain View, California Save",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616",
      "posted": ""
-    },
-    {
-     "title": "Summer 2027: Design Technologist Intern",
-     "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912",
-     "posted": ""
-    },
-    {
-     "title": "Summer 2027: Cybersecurity Compliance Intern",
-     "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192",
-     "posted": ""
-    },
-    {
-     "title": "Summer 2027: MBA Strategic Finance Intern, Corporate FP&A",
-     "location": "Mountain View, California",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896",
-     "posted": ""
     }
    ],
-   "seconds": 24.8
+   "seconds": 23.4
   },
   {
    "name": "Qualcomm",
@@ -311,17 +293,24 @@
      "posted": ""
     }
    ],
-   "seconds": 10.4
+   "seconds": 8.4
   },
   {
    "name": "ResMed",
    "method": "browser (api fallback)",
    "source": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
-   "postings": [],
-   "seconds": 14.3
+   "status": "ok",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs",
+   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
+   "postings": [
+    {
+     "title": "Technical Service & Support Intern LATAM",
+     "location": "Brooklin, Sao Paulo, BR",
+     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Technical-Service---Support-Intern-LATAM_JR_047268-1",
+     "posted": "Posted 30+ Days Ago"
+    }
+   ],
+   "seconds": 13.4
   },
   {
    "name": "Shield AI",
@@ -331,7 +320,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "name": "ServiceNow",
@@ -395,18 +384,18 @@
     },
     {
      "title": "HR Innovation and Automation Intern - 220670",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 15 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
+     "location": "Part Time Hybrid San Diego, CA, USA Posted 16 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
      "url": "https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=41",
      "posted": ""
     },
     {
      "title": "Legal Innovation and Automation Intern - 220669",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 15 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
+     "location": "Part Time Hybrid San Diego, CA, USA Posted 16 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
      "url": "https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=42",
      "posted": ""
     }
    ],
-   "seconds": 8.5
+   "seconds": 7.7
   },
   {
    "name": "General Atomics",
@@ -414,7 +403,7 @@
    "source": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=25539&siteid=5310#keyWordSearch=intern&locationSearch=",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 52 links, 4 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
+   "detail": "browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
    "postings": [
     {
      "title": "Intern - Software Engineer",
@@ -477,7 +466,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.7
+   "seconds": 8.3
   },
   {
    "name": "Viasat",
@@ -523,11 +512,11 @@
    "name": "Scripps Health",
    "method": "browser",
    "source": "https://careers.scripps.org/job-search/?keyword=intern",
-   "status": "failed",
-   "error": "browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')",
-   "detail": "",
+   "status": "ok",
+   "error": "",
+   "detail": "browser: http 200, 58 links, 2 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 6.2
+   "seconds": 9.6
   },
   {
    "name": "Illumina",
@@ -537,7 +526,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
    "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 13.6
+   "seconds": 12.6
   },
   {
    "name": "Turquoise Health",
@@ -547,7 +536,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 163 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 21.2
+   "seconds": 9.1
   },
   {
    "name": "Cortica",
@@ -567,7 +556,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.6
+   "seconds": 8.7
   },
   {
    "name": "Dexcom",
@@ -584,7 +573,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.3
+   "seconds": 9.0
   },
   {
    "name": "LPL Financial",
@@ -594,7 +583,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs",
    "detail": "browser: http 200, 7 links, 11 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 11.5
+   "seconds": 11.2
   },
   {
    "name": "Experian",
@@ -623,7 +612,7 @@
      "posted": "2026-10-19"
     }
    ],
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "name": "Petco",
@@ -631,7 +620,7 @@
    "source": "https://careers.petco.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 49 links, 34 json responses, title 'Search our Job Opportunities at Petco'",
+   "detail": "browser: http 200, 49 links, 32 json responses, title 'Search our Job Opportunities at Petco'",
    "postings": [
     {
      "title": "Intern, Accounting – Accounts Payable",
@@ -646,7 +635,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.7
+   "seconds": 10.3
   },
   {
    "name": "SDCCU",
@@ -656,7 +645,7 @@
    "error": "",
    "detail": "browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 10.6
+   "seconds": 9.4
   },
   {
    "name": "Navy Federal",
@@ -745,7 +734,7 @@
      "posted": ""
     }
    ],
-   "seconds": 11.0
+   "seconds": 9.6
   },
   {
    "name": "Axos",
@@ -834,7 +823,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 12.4
+   "seconds": 10.9
   },
   {
    "name": "Trust+Will",
@@ -889,7 +878,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.4
+   "seconds": 9.2
   },
   {
    "name": "In-N-Out",
@@ -899,7 +888,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 6.8
+   "seconds": 6.4
   },
   {
    "name": "Reef",
@@ -916,7 +905,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.5
+   "seconds": 9.9
   },
   {
    "name": "WD-40",
@@ -926,7 +915,7 @@
    "error": "",
    "detail": "browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 6.4
+   "seconds": 5.9
   },
   {
    "name": "Karl Strauss",
@@ -936,7 +925,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 7.9
+   "seconds": 7.5
   },
   {
    "name": "AleSmith",
@@ -946,7 +935,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 31.3
+   "seconds": 31.6
   }
  ]
 }
