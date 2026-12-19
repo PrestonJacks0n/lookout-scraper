@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-18T23:44:01+00:00",
- "generated_at_pacific_approx": "2026-12-18 15:44",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/50412306533",
+ "generated_at_utc": "2026-12-19T05:11:16+00:00",
+ "generated_at_pacific_approx": "2026-12-18 21:11",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/50447204730",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
   "ok": 26,
   "failed": 6,
-  "postings": 96
+  "postings": 89
  },
  "companies": [
   {
@@ -103,7 +103,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.2
+   "seconds": 9.9
   },
   {
    "name": "Intuit",
@@ -228,7 +228,7 @@
      "posted": ""
     }
    ],
-   "seconds": 23.5
+   "seconds": 24.2
   },
   {
    "name": "Qualcomm",
@@ -236,7 +236,7 @@
    "source": "https://careers.qualcomm.com/careers?query=intern&location=United%20States",
    "status": "ok",
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100",
-   "detail": "browser: http 200, 44 links, 17 json responses, title 'intern at United States | Qualcomm'",
+   "detail": "browser: http 200, 45 links, 13 json responses, title 'intern at United States | Qualcomm'",
    "postings": [
     {
      "title": "Sales & Business Development Internship - Summer 2027",
@@ -311,7 +311,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.5
+   "seconds": 8.2
   },
   {
    "name": "ResMed",
@@ -319,9 +319,16 @@
    "source": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
    "status": "ok",
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs",
-   "detail": "browser: http 200, 8 links, 11 json responses, title 'Search for Jobs'",
-   "postings": [],
-   "seconds": 12.6
+   "detail": "browser: http 200, 28 links, 16 json responses, title 'Search for Jobs'",
+   "postings": [
+    {
+     "title": "Technical Service & Support Intern LATAM",
+     "location": "Brooklin, Sao Paulo, BR",
+     "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Technical-Service---Support-Intern-LATAM_JR_047268-1",
+     "posted": "Posted 30+ Days Ago"
+    }
+   ],
+   "seconds": 12.7
   },
   {
    "name": "Shield AI",
@@ -331,7 +338,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.4
+   "seconds": 0.1
   },
   {
    "name": "ServiceNow",
@@ -383,13 +390,13 @@
     },
     {
      "title": "Agentic AI Intern - 220847",
-     "location": "Full Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 we",
+     "location": "Full Time Hybrid San Diego, CA, USA Posted 3 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 we",
      "url": "https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=10",
      "posted": ""
     },
     {
      "title": "CAO Innovation and Automation Intern - 220668",
-     "location": "Full Time Hybrid Madhapur, Hyderabad, Telangana, India Posted 11 days ago Apply Our Company At Teradata, we believe that people thrive when empowered",
+     "location": "Full Time Hybrid Madhapur, Hyderabad, Telangana, India Posted 12 days ago Apply Our Company At Teradata, we believe that people thrive when empowered",
      "url": "https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=37",
      "posted": ""
     },
@@ -406,7 +413,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.4
+   "seconds": 8.8
   },
   {
    "name": "General Atomics",
@@ -477,7 +484,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.5
+   "seconds": 8.2
   },
   {
    "name": "Viasat",
@@ -497,7 +504,7 @@
    "error": "",
    "detail": "api: 5 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Cordial",
@@ -517,17 +524,17 @@
    "error": "",
    "detail": "api: 42 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Scripps Health",
    "method": "browser",
    "source": "https://careers.scripps.org/job-search/?keyword=intern",
-   "status": "failed",
-   "error": "browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')",
-   "detail": "",
+   "status": "ok",
+   "error": "",
+   "detail": "browser: http 200, 58 links, 2 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 6.0
+   "seconds": 9.6
   },
   {
    "name": "Illumina",
@@ -537,7 +544,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 9.8
+   "seconds": 10.3
   },
   {
    "name": "Turquoise Health",
@@ -547,7 +554,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 163 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 10.6
+   "seconds": 11.2
   },
   {
    "name": "Cortica",
@@ -567,7 +574,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.2
+   "seconds": 7.3
   },
   {
    "name": "Dexcom",
@@ -584,66 +591,17 @@
      "posted": ""
     }
    ],
-   "seconds": 9.1
+   "seconds": 8.9
   },
   {
    "name": "LPL Financial",
    "method": "browser (api fallback)",
    "source": "https://lplfinancial.wd1.myworkdayjobs.com/University",
-   "status": "ok",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs",
-   "detail": "browser: http 200, 31 links, 16 json responses, title 'Search for Jobs'",
-   "postings": [
-    {
-     "title": "New Grad Summer 2027 - Financial Service Professional (Tempe)",
-     "location": "Tempe",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611",
-     "posted": "Posted 15 Days Ago"
-    },
-    {
-     "title": "New Grad Summer 2027 - Financial Service Professional (Fort Mill)",
-     "location": "Fort Mill/Charlotte",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Business Development",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Transition Support Partner",
-     "location": "Fort Mill/Charlotte",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Product Analyst",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Cybersecurity Analyst",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Data Engineer",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914",
-     "posted": "Posted 30+ Days Ago"
-    },
-    {
-     "title": "Intern 2027 - Project Management and Business Analyst",
-     "location": "2 Locations",
-     "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922",
-     "posted": "Posted 30+ Days Ago"
-    }
-   ],
-   "seconds": 11.5
+   "status": "failed",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
+   "detail": "",
+   "postings": [],
+   "seconds": 9.8
   },
   {
    "name": "Experian",
@@ -672,7 +630,7 @@
      "posted": "2026-10-19"
     }
    ],
-   "seconds": 0.2
+   "seconds": 0.6
   },
   {
    "name": "Petco",
@@ -680,7 +638,7 @@
    "source": "https://careers.petco.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 49 links, 33 json responses, title 'Search our Job Opportunities at Petco'",
+   "detail": "browser: http 200, 49 links, 31 json responses, title 'Search our Job Opportunities at Petco'",
    "postings": [
     {
      "title": "Intern, Accounting – Accounts Payable",
@@ -695,7 +653,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.0
+   "seconds": 11.2
   },
   {
    "name": "SDCCU",
@@ -703,9 +661,9 @@
    "source": "https://www.sdccu.com/careers",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
+   "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 9.5
+   "seconds": 8.5
   },
   {
    "name": "Navy Federal",
@@ -794,7 +752,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.6
+   "seconds": 9.9
   },
   {
    "name": "Axos",
@@ -804,7 +762,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 10.2
+   "seconds": 10.0
   },
   {
    "name": "Trust+Will",
@@ -814,7 +772,7 @@
    "error": "",
    "detail": "api: 2 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Clear Street",
@@ -832,7 +790,7 @@
    "source": "https://www.schwabjobs.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab'",
+   "detail": "browser: http 200, 62 links, 5 json responses, title 'Search our Job Opportunities at Charles Schwab'",
    "postings": [
     {
      "title": "Interns",
@@ -859,7 +817,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.7
+   "seconds": 9.3
   },
   {
    "name": "In-N-Out",
@@ -869,7 +827,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 6.2
+   "seconds": 6.8
   },
   {
    "name": "Reef",
@@ -886,7 +844,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.2
+   "seconds": 10.5
   },
   {
    "name": "WD-40",
@@ -896,7 +854,7 @@
    "error": "",
    "detail": "browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 6.0
+   "seconds": 6.2
   },
   {
    "name": "Karl Strauss",
@@ -906,7 +864,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 8.6
+   "seconds": 9.5
   },
   {
    "name": "AleSmith",
@@ -916,7 +874,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 31.3
+   "seconds": 31.1
   }
  ]
 }
