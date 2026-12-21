@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-21T15:17:38+00:00",
- "generated_at_pacific_approx": "2026-12-21 07:17",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/50831625326",
+ "generated_at_utc": "2026-12-21T23:02:30+00:00",
+ "generated_at_pacific_approx": "2026-12-21 15:02",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/50920273020",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
-  "ok": 25,
-  "failed": 7,
-  "postings": 88
+  "ok": 26,
+  "failed": 6,
+  "postings": 84
  },
  "companies": [
   {
@@ -103,7 +103,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.4
+   "seconds": 9.6
   },
   {
    "name": "Intuit",
@@ -168,12 +168,6 @@
      "posted": ""
     },
     {
-     "title": "Summer 2027: MS Fraud & Risk Intern",
-     "location": "Multiple Locations Save",
-     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744",
-     "posted": ""
-    },
-    {
      "title": "Summer 2027: Technical Program Manager (TPM) Intern",
      "location": "Multiple Locations Save",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664",
@@ -210,6 +204,12 @@
      "posted": ""
     },
     {
+     "title": "Summer 2027: MBA Strategic Finance Intern, Corporate FP&A",
+     "location": "Mountain View, California Save",
+     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896",
+     "posted": ""
+    },
+    {
      "title": "Summer 2027: Design Technologist Intern",
      "location": "Mountain View, California",
      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912",
@@ -228,7 +228,7 @@
      "posted": ""
     }
    ],
-   "seconds": 23.9
+   "seconds": 24.4
   },
   {
    "name": "Qualcomm",
@@ -311,7 +311,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.3
+   "seconds": 8.9
   },
   {
    "name": "ResMed",
@@ -321,7 +321,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 12.2
+   "seconds": 12.0
   },
   {
    "name": "Shield AI",
@@ -341,7 +341,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "name": "Teradata",
@@ -370,43 +370,19 @@
      "posted": "2026-12-07T05:00:52.317Z"
     },
     {
-     "title": "HR Innovation and Automation Intern",
-     "location": "",
-     "url": "",
-     "posted": "2026-12-03T17:16:44.883Z"
-    },
-    {
-     "title": "Legal Innovation and Automation Intern",
-     "location": "",
-     "url": "",
-     "posted": "2026-12-03T17:14:14.96Z"
-    },
-    {
      "title": "Agentic AI Intern - 220847",
      "location": "Full Time Hybrid San Diego, CA, USA Posted 5 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 we",
-     "url": "https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=16",
+     "url": "https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=21",
      "posted": ""
     },
     {
      "title": "CAO Innovation and Automation Intern - 220668",
      "location": "Full Time Hybrid Madhapur, Hyderabad, Telangana, India Posted 14 days ago Apply Our Company At Teradata, we believe that people thrive when empowered",
-     "url": "https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=43",
-     "posted": ""
-    },
-    {
-     "title": "HR Innovation and Automation Intern - 220670",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 17 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
-     "url": "https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern?j_idx=46",
-     "posted": ""
-    },
-    {
-     "title": "Legal Innovation and Automation Intern - 220669",
-     "location": "Part Time Hybrid San Diego, CA, USA Posted 17 days ago Apply Our company At Teradata, we believe that people thrive when empowered with better informa",
-     "url": "https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern?j_idx=47",
+     "url": "https://careers.teradata.com/jobs/220668/cao-innovation-and-automation-intern?j_idx=48",
      "posted": ""
     }
    ],
-   "seconds": 7.9
+   "seconds": 7.6
   },
   {
    "name": "General Atomics",
@@ -477,7 +453,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.0
+   "seconds": 7.5
   },
   {
    "name": "Viasat",
@@ -505,9 +481,9 @@
    "source": "cordial81",
    "status": "ok",
    "error": "",
-   "detail": "api: 9 jobs checked",
+   "detail": "api: 8 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "ClickUp",
@@ -517,7 +493,7 @@
    "error": "",
    "detail": "api: 42 jobs checked",
    "postings": [],
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Scripps Health",
@@ -527,17 +503,17 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 2 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 8.8
+   "seconds": 8.7
   },
   {
    "name": "Illumina",
    "method": "browser (api fallback)",
    "source": "https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting",
-   "status": "failed",
-   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
-   "detail": "",
+   "status": "ok",
+   "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
+   "detail": "browser: http 200, 0 links, 10 json responses, title ''",
    "postings": [],
-   "seconds": 9.7
+   "seconds": 11.8
   },
   {
    "name": "Turquoise Health",
@@ -547,7 +523,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 163 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 7.9
+   "seconds": 21.0
   },
   {
    "name": "Cortica",
@@ -555,7 +531,7 @@
    "source": "cortica",
    "status": "ok",
    "error": "",
-   "detail": "api: 54 jobs checked",
+   "detail": "api: 53 jobs checked",
    "postings": [],
    "seconds": 0.1
   },
@@ -567,7 +543,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.4
+   "seconds": 7.6
   },
   {
    "name": "Dexcom",
@@ -584,7 +560,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.2
+   "seconds": 9.2
   },
   {
    "name": "LPL Financial",
@@ -602,7 +578,7 @@
    "source": "https://jobs.experian.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "api: 60 jobs checked",
+   "detail": "api: 59 jobs checked",
    "postings": [
     {
      "title": "Operations Assistant Internship",
@@ -623,7 +599,7 @@
      "posted": "2026-10-19"
     }
    ],
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Petco",
@@ -646,7 +622,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.9
+   "seconds": 10.3
   },
   {
    "name": "SDCCU",
@@ -654,9 +630,9 @@
    "source": "https://www.sdccu.com/careers",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 239 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
+   "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 9.2
+   "seconds": 10.6
   },
   {
    "name": "Navy Federal",
@@ -745,7 +721,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.2
+   "seconds": 9.6
   },
   {
    "name": "Axos",
@@ -755,7 +731,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 10.4
+   "seconds": 9.8
   },
   {
    "name": "Trust+Will",
@@ -775,7 +751,7 @@
    "error": "",
    "detail": "api: 30 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Schwab",
@@ -810,7 +786,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.4
+   "seconds": 22.5
   },
   {
    "name": "In-N-Out",
@@ -837,7 +813,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.9
+   "seconds": 9.0
   },
   {
    "name": "WD-40",
@@ -847,7 +823,7 @@
    "error": "",
    "detail": "browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 5.9
+   "seconds": 6.1
   },
   {
    "name": "Karl Strauss",
@@ -857,7 +833,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 8.0
+   "seconds": 8.3
   },
   {
    "name": "AleSmith",
