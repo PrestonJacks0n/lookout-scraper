@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-22 07:54 Pacific (2026-12-22T15:54:27+00:00)
-25 boards read, 7 failed, 84 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-22 13:29 Pacific (2026-12-22T21:29:32+00:00)
+26 boards read, 6 failed, 97 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -27,7 +27,7 @@ STATUS | Experian | ok | smartrecruiters |
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
 STATUS | Navy Federal | ok | browser | 
-STATUS | Axos | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/
+STATUS | Axos | ok | browser (api fallback) | 
 STATUS | Trust+Will | ok | greenhouse | 
 STATUS | Clear Street | ok | greenhouse | 
 STATUS | Schwab | ok | browser | 
@@ -52,20 +52,23 @@ POSTING | Kaiser Permanente | Intern Pharmacist | Redlands, CA, Onsite, Regular,
 POSTING | Kaiser Permanente | Intern Pharmacist | Victorville, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/victorville/intern-pharmacist/641/104104299216
 POSTING | Kaiser Permanente | Intern Pharmacist | Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
-POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
-POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
+POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
+POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
+POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
+POSTING | Intuit | Summer 2027: AI Science Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
+POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, GBSG | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
+POSTING | Intuit | Summer 2027: PhD AI Research Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
+POSTING | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Consumer Group | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
+POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
+POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
+POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
+POSTING | Intuit | Summer 2027: MBA Business Operations Intern, Consumer Group | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128
 POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-POSTING | Intuit | Summer 2027: AI Science Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
 POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, GBSG | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
-POSTING | Intuit | Summer 2027: Technical Compliance Manager Intern | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496
-POSTING | Intuit | Summer 2027: PhD AI Research Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
-POSTING | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Consumer Group | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
-POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
-POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
-POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
@@ -76,12 +79,11 @@ POSTING | Qualcomm | FY27 Intern - Business Development/Sales intern - Colombia 
 POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
 POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
-POSTING | Teradata | Digital Marketing Analytics Intern |  | 2026-12-22T04:07:15.333Z | 
 POSTING | Teradata | College & Interns |  |  | 
+POSTING | Teradata | Digital Marketing Analytics Intern |  | 2026-12-22T04:07:15.333Z | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
-POSTING | Teradata | CAO Innovation and Automation Intern |  | 2026-12-07T05:00:52.317Z | 
-POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted within last 24 Hours Apply Our Company: At Teradat |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=2
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 6 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=24
+POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted within last 24 Hours Apply Our Company: At Teradat |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=4
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 6 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=26
 POSTING | General Atomics | Intern - Configuration Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5240654
 POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
 POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
@@ -106,13 +108,25 @@ POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst) | 
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - Security) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Legal) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Consumer Lending Experience Management) | Vienna, VA, United States | 2026-09-09 | 
-POSTING | Navy Federal | Summer Associate Internship (Identity & Access Management) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | 2026-09-09 | 
+POSTING | Navy Federal | Summer Associate Internship (Identity & Access Management) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Interns |  |  | 
+POSTING | Axos | Accounting Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5613
+POSTING | Axos | Product Intern | 4 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Edison-NJ/Product-Intern_JR5663
+POSTING | Axos | Product Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5664
+POSTING | Axos | Accounting Intern | Omaha, NE | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Accounting-Intern_JR5618
+POSTING | Axos | Enablement Intern | Centennial, CO | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Enablement-Intern_JR5669
+POSTING | Axos | Product Intern | 2 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661
+POSTING | Axos | Finance Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5615
+POSTING | Axos | Legal Intern | HQ - San Diego, CA | Posted 7 Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Legal-Intern_JR6114
+POSTING | Axos | Program Management Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Program-Management-Intern_JR5587
+POSTING | Axos | Commercial Banking Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594
+POSTING | Axos | Risk & Compliance Intern | Omaha, NE | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Risk---Compliance-Intern_JR5631
+POSTING | Axos | Commercial Banking Intern | San Francisco, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/San-Francisco-CA/Commercial-Banking-Intern_JR5588
 POSTING | Schwab | Interns |  |  | https://www.schwabjobs.com/internship-academy
-POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
-POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
+POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save  |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
+POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save  |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 POSTING | Reef | Intern, Materials |  |  | 
 
-(7 postings located only outside the US are left out of this file; they are in postings.json.)
+(6 postings located only outside the US are left out of this file; they are in postings.json.)
