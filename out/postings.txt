@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-22 13:29 Pacific (2026-12-22T21:29:32+00:00)
-26 boards read, 6 failed, 97 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-22 18:20 Pacific (2026-12-23T02:20:41+00:00)
+25 boards read, 7 failed, 97 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -16,7 +16,7 @@ Call log:
 STATUS | Drata | ok | ashby | 
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
-STATUS | Scripps Health | ok | browser | 
+STATUS | Scripps Health | failed | browser | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')
 STATUS | Illumina | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
@@ -38,6 +38,7 @@ STATUS | Karl Strauss | ok | browser |
 STATUS | AleSmith | ok | browser | 
 
 POSTING | Kaiser Permanente | Internships |  |  | https://www.kaiserpermanentejobs.org/internships
+POSTING | Kaiser Permanente | Pharmacy Intern | South San Francisco, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hour |  | https://www.kaiserpermanentejobs.org/job/south-san-francisco/pharmacy-intern/641/104943021872
 POSTING | Kaiser Permanente | Pharmacy Intern | Manteca, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/manteca/pharmacy-intern/641/103892092992
 POSTING | Kaiser Permanente | Pharmacy Intern | San Jose, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264
 POSTING | Kaiser Permanente | Pharmacy Intern | Sacramento, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/sacramento/pharmacy-intern/641/103576516784
@@ -47,10 +48,10 @@ POSTING | Kaiser Permanente | Consulting Master's Intern | Pasadena, CA, Flexibl
 POSTING | Kaiser Permanente | Actuarial Services Bachelor's Intern | Renton, WA, Flexible, Regular, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/renton/actuarial-services-bachelor-s-intern/641/104619641072
 POSTING | Kaiser Permanente | Actuarial Services Bachelor's Intern | Hyattsville, MD, Flexible, Regular, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/hyattsville/actuarial-services-bachelor-s-intern/641/104453358896
 POSTING | Kaiser Permanente | Intern Pharmacist | Los Angeles, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist/641/98719524864
+POSTING | Kaiser Permanente | Intern Pharmacist | Downey, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/downey/intern-pharmacist/641/104949208896
 POSTING | Kaiser Permanente | Intern Pharmacist | Irvine, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/irvine/intern-pharmacist/641/104731708848
 POSTING | Kaiser Permanente | Intern Pharmacist | Redlands, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/redlands/intern-pharmacist/641/104412537808
 POSTING | Kaiser Permanente | Intern Pharmacist | Victorville, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/victorville/intern-pharmacist/641/104104299216
-POSTING | Kaiser Permanente | Intern Pharmacist | Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
 POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
 POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
@@ -72,18 +73,17 @@ POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View,
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
-POSTING | Qualcomm | Software Engineering Internship - Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740529
+POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
 POSTING | Qualcomm | Product Management Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720741706
 POSTING | Qualcomm | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740525
 POSTING | Qualcomm | FY27 Intern - Business Development/Sales intern - Colombia Remote | Colombia - Remote, Colombia; Remote |  | https://careers.qualcomm.com/careers/job/446719378698
 POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
-POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
 POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | Digital Marketing Analytics Intern |  | 2026-12-22T04:07:15.333Z | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
-POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted within last 24 Hours Apply Our Company: At Teradat |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=4
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 6 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=26
+POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted within last 24 Hours Apply Our Company: At Teradat |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=7
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 7 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=29
 POSTING | General Atomics | Intern - Configuration Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5240654
 POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
 POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
