@@ -1,11 +1,11 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-22 18:20 Pacific (2026-12-23T02:20:41+00:00)
-25 boards read, 7 failed, 97 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-23 03:30 Pacific (2026-12-23T11:30:02+00:00)
+27 boards read, 5 failed, 95 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
 STATUS | Intuit | ok | browser | 
 STATUS | Qualcomm | ok | browser (api fallback) | 
-STATUS | ResMed | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cx
+STATUS | ResMed | ok | browser (api fallback) | 
 STATUS | Shield AI | ok | lever | 
 STATUS | ServiceNow | ok | smartrecruiters | 
 STATUS | Teradata | ok | browser | 
@@ -17,7 +17,7 @@ STATUS | Drata | ok | ashby |
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
 STATUS | Scripps Health | failed | browser | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')
-STATUS | Illumina | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/
+STATUS | Illumina | ok | browser (api fallback) | 
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
@@ -68,22 +68,20 @@ POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountai
 POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
 POSTING | Intuit | Summer 2027: MBA Business Operations Intern, Consumer Group | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128
-POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Finance & Accounting Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721159170
-POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
+POSTING | Qualcomm | Wireless Systems Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborough, Massachusetts, Unit |  | https://careers.qualcomm.com/careers/job/446720740637
 POSTING | Qualcomm | Product Management Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720741706
 POSTING | Qualcomm | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740525
 POSTING | Qualcomm | FY27 Intern - Business Development/Sales intern - Colombia Remote | Colombia - Remote, Colombia; Remote |  | https://careers.qualcomm.com/careers/job/446719378698
 POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
+POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
 POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | Digital Marketing Analytics Intern |  | 2026-12-22T04:07:15.333Z | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
-POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted within last 24 Hours Apply Our Company: At Teradat |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=7
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 7 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=29
+POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted 1 day ago Apply Our Company: At Teradata, we belie |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=8
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 7 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=40
 POSTING | General Atomics | Intern - Configuration Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5240654
 POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
 POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
@@ -118,7 +116,7 @@ POSTING | Axos | Accounting Intern | Omaha, NE | Posted 30+ Days Ago | https://a
 POSTING | Axos | Enablement Intern | Centennial, CO | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Enablement-Intern_JR5669
 POSTING | Axos | Product Intern | 2 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661
 POSTING | Axos | Finance Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Finance-Intern_JR5615
-POSTING | Axos | Legal Intern | HQ - San Diego, CA | Posted 7 Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Legal-Intern_JR6114
+POSTING | Axos | Legal Intern | HQ - San Diego, CA | Posted 8 Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Legal-Intern_JR6114
 POSTING | Axos | Program Management Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Program-Management-Intern_JR5587
 POSTING | Axos | Commercial Banking Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594
 POSTING | Axos | Risk & Compliance Intern | Omaha, NE | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Risk---Compliance-Intern_JR5631
