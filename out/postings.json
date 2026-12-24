@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-24T17:17:37+00:00",
- "generated_at_pacific_approx": "2026-12-24 09:17",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/51632438616",
+ "generated_at_utc": "2026-12-24T22:54:56+00:00",
+ "generated_at_pacific_approx": "2026-12-24 14:54",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/51681607002",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
@@ -16,7 +16,7 @@
    "source": "https://www.kaiserpermanentejobs.org/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 73 links, 2 json responses, title 'Search our Job Opportunities at Kaiser Permanente'",
+   "detail": "browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente'",
    "postings": [
     {
      "title": "Internships",
@@ -109,7 +109,7 @@
      "posted": ""
     }
    ],
-   "seconds": 13.7
+   "seconds": 9.5
   },
   {
    "name": "Intuit",
@@ -234,7 +234,7 @@
      "posted": ""
     }
    ],
-   "seconds": 23.5
+   "seconds": 24.6
   },
   {
    "name": "Qualcomm",
@@ -242,7 +242,7 @@
    "source": "https://careers.qualcomm.com/careers?query=intern&location=United%20States",
    "status": "ok",
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100",
-   "detail": "browser: http 200, 44 links, 17 json responses, title 'intern at United States | Qualcomm'",
+   "detail": "browser: http 200, 45 links, 13 json responses, title 'intern at United States | Qualcomm'",
    "postings": [
     {
      "title": "Sales & Business Development Internship - Summer 2027",
@@ -257,9 +257,9 @@
      "posted": ""
     },
     {
-     "title": "Software Engineering Internship - Summer 2027",
-     "location": "San Diego, California, United States of America; Austin, Texas, United States of America; Boxborough, Massachusetts, United States of America; New Jersey, United States of America; Tempe, Arizona, Uni",
-     "url": "https://careers.qualcomm.com/careers/job/446720740529",
+     "title": "Automotive Engineering Internship – Summer 2027",
+     "location": "San Diego, California, United States of America",
+     "url": "https://careers.qualcomm.com/careers/job/446720740553",
      "posted": ""
     },
     {
@@ -323,7 +323,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.3
+   "seconds": 8.1
   },
   {
    "name": "ResMed",
@@ -333,7 +333,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 12.0
+   "seconds": 14.1
   },
   {
    "name": "Shield AI",
@@ -343,7 +343,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.6
+   "seconds": 0.2
   },
   {
    "name": "ServiceNow",
@@ -353,7 +353,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Teradata",
@@ -394,7 +394,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.8
+   "seconds": 8.0
   },
   {
    "name": "General Atomics",
@@ -402,7 +402,7 @@
    "source": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=25539&siteid=5310#keyWordSearch=intern&locationSearch=",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 52 links, 4 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
+   "detail": "browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
    "postings": [
     {
      "title": "Intern - Configuration Management",
@@ -465,7 +465,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.8
+   "seconds": 8.6
   },
   {
    "name": "Viasat",
@@ -505,7 +505,7 @@
    "error": "",
    "detail": "api: 41 jobs checked",
    "postings": [],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Scripps Health",
@@ -515,7 +515,7 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 9.7
+   "seconds": 9.6
   },
   {
    "name": "Illumina",
@@ -523,9 +523,9 @@
    "source": "https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting",
    "status": "ok",
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
-   "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
+   "detail": "browser: http 200, 0 links, 10 json responses, title ''",
    "postings": [],
-   "seconds": 12.3
+   "seconds": 9.5
   },
   {
    "name": "Turquoise Health",
@@ -533,9 +533,9 @@
    "source": "https://turquoise.health/careers",
    "status": "ok",
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
-   "detail": "browser: http 200, 165 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
+   "detail": "browser: http 200, 165 links, 19 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 9.9
+   "seconds": 20.9
   },
   {
    "name": "Cortica",
@@ -565,7 +565,7 @@
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100",
    "detail": "browser: http 200, 8 links, 7 json responses, title 'intern at United States | Dexcom'",
    "postings": [],
-   "seconds": 8.2
+   "seconds": 8.7
   },
   {
    "name": "LPL Financial",
@@ -575,7 +575,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 9.8
+   "seconds": 10.5
   },
   {
    "name": "Experian",
@@ -592,7 +592,7 @@
      "posted": "2026-11-17"
     }
    ],
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Petco",
@@ -609,7 +609,7 @@
      "posted": ""
     }
    ],
-   "seconds": 11.2
+   "seconds": 11.3
   },
   {
    "name": "SDCCU",
@@ -619,7 +619,7 @@
    "error": "",
    "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 10.8
+   "seconds": 8.5
   },
   {
    "name": "Navy Federal",
@@ -708,7 +708,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.5
+   "seconds": 10.2
   },
   {
    "name": "Axos",
@@ -791,7 +791,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 10.9
+   "seconds": 14.8
   },
   {
    "name": "Trust+Will",
@@ -819,7 +819,7 @@
    "source": "https://www.schwabjobs.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 61 links, 3 json responses, title 'Search our Job Opportunities at Charles Schwab'",
+   "detail": "browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab'",
    "postings": [
     {
      "title": "Interns",
@@ -829,13 +829,13 @@
     },
     {
      "title": "2027 Treasury Modeling Intern",
-     "location": "Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18",
+     "location": "Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save for Later",
      "url": "https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240",
      "posted": ""
     },
     {
      "title": "2027 Model Risk Software Engineering Intern (Southlake Only)",
-     "location": "Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21",
+     "location": "Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save for Later",
      "url": "https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680",
      "posted": ""
     },
@@ -846,7 +846,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.0
+   "seconds": 9.4
   },
   {
    "name": "In-N-Out",
@@ -856,7 +856,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 6.3
+   "seconds": 6.8
   },
   {
    "name": "Reef",
@@ -873,7 +873,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.2
+   "seconds": 8.7
   },
   {
    "name": "WD-40",
@@ -883,7 +883,7 @@
    "error": "",
    "detail": "browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company'",
    "postings": [],
-   "seconds": 6.1
+   "seconds": 6.0
   },
   {
    "name": "Karl Strauss",
@@ -893,7 +893,7 @@
    "error": "",
    "detail": "browser: http 200, 12 links, 15 json responses, title 'Job Opportunities'",
    "postings": [],
-   "seconds": 8.3
+   "seconds": 9.0
   },
   {
    "name": "AleSmith",
@@ -903,7 +903,7 @@
    "error": "",
    "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 33.8
+   "seconds": 31.1
   }
  ]
 }
