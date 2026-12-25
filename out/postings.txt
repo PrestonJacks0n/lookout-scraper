@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-24 14:54 Pacific (2026-12-24T22:54:56+00:00)
-27 boards read, 5 failed, 94 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-24 21:59 Pacific (2026-12-25T05:59:50+00:00)
+28 boards read, 4 failed, 94 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -22,7 +22,7 @@ STATUS | Turquoise Health | ok | browser (api fallback) |
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/w
+STATUS | LPL Financial | ok | browser (api fallback) | 
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
@@ -83,8 +83,8 @@ POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship -
 POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | Digital Marketing Analytics Intern |  | 2026-12-22T04:07:15.333Z | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
-POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted 2 days ago Apply Our Company: At Teradata, we beli |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=12
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 8 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=33
+POSTING | Teradata | Digital Marketing Analytics Intern - 221150 | Full Time Remote India Posted 3 days ago Apply Our Company: At Teradata, we beli |  | https://careers.teradata.com/jobs/221150/digital-marketing-analytics-intern?j_idx=12
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 9 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=33
 POSTING | General Atomics | Intern - Configuration Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5240654
 POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
 POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
