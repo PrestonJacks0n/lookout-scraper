@@ -1,11 +1,11 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-25 16:00 Pacific (2026-12-26T00:00:30+00:00)
-29 boards read, 3 failed, 94 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-25 21:53 Pacific (2026-12-26T05:53:05+00:00)
+26 boards read, 6 failed, 92 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
 STATUS | Intuit | ok | browser | 
 STATUS | Qualcomm | ok | browser (api fallback) | 
-STATUS | ResMed | ok | workday | 
+STATUS | ResMed | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cx
 STATUS | Shield AI | ok | lever | 
 STATUS | ServiceNow | ok | smartrecruiters | 
 STATUS | Teradata | ok | browser | 
@@ -17,12 +17,12 @@ STATUS | Drata | ok | ashby |
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
 STATUS | Scripps Health | ok | browser | 
-STATUS | Illumina | ok | browser (api fallback) | 
+STATUS | Illumina | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | ok | browser (api fallback) | 
+STATUS | LPL Financial | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/w
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
@@ -82,7 +82,7 @@ POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Interns
 POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
 POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 9 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=34
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 10 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=34
 POSTING | General Atomics | Intern - Configuration Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5240654
 POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
 POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
@@ -125,4 +125,4 @@ POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) 
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 POSTING | Reef | Intern, Materials |  |  | 
 
-(7 postings located only outside the US are left out of this file; they are in postings.json.)
+(5 postings located only outside the US are left out of this file; they are in postings.json.)
