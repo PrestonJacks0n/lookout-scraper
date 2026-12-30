@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-29 13:14 Pacific (2026-12-29T21:14:11+00:00)
-26 boards read, 6 failed, 107 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-29 18:43 Pacific (2026-12-30T02:43:03+00:00)
+28 boards read, 4 failed, 102 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -16,18 +16,18 @@ Call log:
 STATUS | Drata | ok | ashby | 
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
-STATUS | Scripps Health | failed | browser | browser: blocked or error page (http 403, 1 links, 0 json responses, title '403 Forbidden')
+STATUS | Scripps Health | ok | browser | 
 STATUS | Illumina | ok | browser (api fallback) | 
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/w
+STATUS | LPL Financial | ok | browser (api fallback) | 
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
 STATUS | Navy Federal | ok | browser | 
-STATUS | Axos | ok | workday | 
+STATUS | Axos | ok | browser (api fallback) | 
 STATUS | Trust+Will | ok | greenhouse | 
 STATUS | Clear Street | ok | greenhouse | 
 STATUS | Schwab | ok | browser | 
@@ -39,6 +39,7 @@ STATUS | AleSmith | ok | browser |
 
 POSTING | Kaiser Permanente | Internships |  |  | https://www.kaiserpermanentejobs.org/internships
 POSTING | Kaiser Permanente | Pharmacy Intern | Santa Rosa, CA, Onsite, Regular, Call-in/On-Call, Day shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/santa-rosa/pharmacy-intern/641/105217676128
+POSTING | Kaiser Permanente | Pharmacy Intern | South San Francisco, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hour |  | https://www.kaiserpermanentejobs.org/job/south-san-francisco/pharmacy-intern/641/104943021872
 POSTING | Kaiser Permanente | Pharmacy Intern | San Jose, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264
 POSTING | Kaiser Permanente | Pharmacy Intern | Sacramento, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/sacramento/pharmacy-intern/641/103576516784
 POSTING | Kaiser Permanente | Consulting Master's Intern | Pleasanton, CA, Remote, Temporary, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008
@@ -51,7 +52,6 @@ POSTING | Kaiser Permanente | Intern Pharmacist | Los Angeles, CA, Onsite, Regul
 POSTING | Kaiser Permanente | Intern Pharmacist | Riverside, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/riverside/intern-pharmacist/641/104973622144
 POSTING | Kaiser Permanente | Intern Pharmacist | Downey, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/downey/intern-pharmacist/641/104949208896
 POSTING | Kaiser Permanente | Intern Pharmacist | Irvine, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/irvine/intern-pharmacist/641/104731708848
-POSTING | Kaiser Permanente | Intern Pharmacist | Redlands, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/redlands/intern-pharmacist/641/104412537808
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
 POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
 POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
@@ -79,11 +79,11 @@ POSTING | Qualcomm | Machine Learning & Artificial Intelligence Engineering Inte
 POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Clara, California, United |  | https://careers.qualcomm.com/careers/job/446720740640
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
 POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
-POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | Product Manager Intern - Agentic Developer Platform |  | 2026-12-29T00:57:37.26Z | 
+POSTING | Teradata | College & Interns |  |  | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
-POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Part Time Hybrid San Diego, CA, USA Posted within last 24 Hours Apply Our Intern |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=1
-POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 13 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=35
+POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Part Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Progra |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=1
+POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 14 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=35
 POSTING | General Atomics | Intern - Configuration Management |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5240654
 POSTING | General Atomics | Intern - Software Engineer |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5237938
 POSTING | General Atomics | Intern - Materials Scientist |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238299
@@ -94,6 +94,14 @@ POSTING | General Atomics | Intern - Research & Development |  |  | https://sjob
 POSTING | General Atomics | Intern - Accounting |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363
 POSTING | General Atomics | Intern - Nuclear Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234630
 POSTING | General Atomics | Intern - Information Technology Systems |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234629
+POSTING | LPL Financial | New Grad Summer 2027 - Financial Service Professional (Tempe) | Tempe | Posted 26 Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611
+POSTING | LPL Financial | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | Fort Mill/Charlotte | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598
+POSTING | LPL Financial | Intern 2027 - Business Development | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926
+POSTING | LPL Financial | Intern 2027 - Transition Support Partner | Fort Mill/Charlotte | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345
+POSTING | LPL Financial | Intern 2027 - Product Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918
+POSTING | LPL Financial | Intern 2027 - Cybersecurity Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919
+POSTING | LPL Financial | Intern 2027 - Data Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914
+POSTING | LPL Financial | Intern 2027 - Project Management and Business Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922
 POSTING | Petco | Intern, Accounting – Accounts Payable |  |  | https://careers.petco.com/job/san-antonio/intern-accounting-accounts-payable/47428/101142234992
 POSTING | Navy Federal | Year-Round Interns |  |  | https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#interns
 POSTING | Navy Federal | Summer Associate Internships |  |  | https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#associates
@@ -104,9 +112,9 @@ POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - S
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Technical Risk Analyst - Security) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Summer Associate Internship (Legal) | Vienna, VA, United States | 2026-09-09 | 
-POSTING | Navy Federal | Summer Associate Internship (Consumer Lending Experience Management) | Vienna, VA, United States | 2026-09-09 | 
-POSTING | Navy Federal | Intern - Year Round (Facilities Management) | Pensacola, FL, United States | 2026-12-28 | 
 POSTING | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | 2026-09-09 | 
+POSTING | Navy Federal | Summer Associate Internship (Consumer Lending Experience Management) | Vienna, VA, United States | 2026-09-09 | 
+POSTING | Navy Federal | Summer Associate Internship (Identity & Access Management) | Vienna, VA, United States | 2026-09-09 | 
 POSTING | Navy Federal | Interns |  |  | 
 POSTING | Axos | Accounting Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5613
 POSTING | Axos | Product Intern | 4 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Edison-NJ/Product-Intern_JR5663
@@ -120,19 +128,6 @@ POSTING | Axos | Program Management Intern | HQ - San Diego, CA | Posted 30+ Day
 POSTING | Axos | Commercial Banking Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594
 POSTING | Axos | Risk & Compliance Intern | Omaha, NE | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Risk---Compliance-Intern_JR5631
 POSTING | Axos | Commercial Banking Intern | San Francisco, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/San-Francisco-CA/Commercial-Banking-Intern_JR5588
-POSTING | Axos | Data Analyst Intern | Omaha, NE | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Data-Intern_JR5642
-POSTING | Axos | Software Development Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Software-Development-Intern_JR5647
-POSTING | Axos | Commercial Lending Intern | 2 Locations | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Menlo-Park-CA/Commercial-Lending-Intern_JR5695
-POSTING | Axos | AI Engineer Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer-Intern_JR5658
-POSTING | Axos | Commercial Lending Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Lending-Intern_JR5698
-POSTING | Axos | Risk & Compliance Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Risk---Compliance-Intern_JR5636
-POSTING | Axos | Financial Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Financial-Analyst-Intern_JR5645
-POSTING | Axos | Commercial Banking Intern | Centennial, CO | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Commercial-Banking-Intern_JR5605
-POSTING | Axos | Commercial Lending Intern | New York, NY | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/New-York-NY/Commercial-Lending-Intern_JR5699
-POSTING | Axos | Business Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Business-Analyst-Intern_JR5704
-POSTING | Axos | Treasury Management Sales Intern | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Treasury-Management-Sales-Intern_JR5604
-POSTING | Axos | Client Service & Operations Intern | Centennial, CO | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Client-Service---Operations-Intern_JR5709
-POSTING | Axos | Commercial Banking Intern - Digital Product | HQ - San Diego, CA | Posted 30+ Days Ago | https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern---Digital-Product_JR5646
 POSTING | Schwab | Interns |  |  | https://www.schwabjobs.com/internship-academy
 POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save  |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
 POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save  |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
