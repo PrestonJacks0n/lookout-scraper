@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-30T02:43:03+00:00",
- "generated_at_pacific_approx": "2026-12-29 18:43",
- "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/52664778294",
+ "generated_at_utc": "2026-12-30T11:54:04+00:00",
+ "generated_at_pacific_approx": "2026-12-30 03:54",
+ "run_url": "https://github.com/PrestonJacks0n/lookout-scraper/actions/runs/52744175156",
  "about": "Internship-like postings (intern, internship, co-op, early interest, summer 2027) read directly from each company's job board. status=ok means the board was read; zero postings then means none were listed. status=failed means the board could not be read this run.",
  "summary": {
   "companies": 32,
@@ -22,12 +22,6 @@
      "title": "Internships",
      "location": "",
      "url": "https://www.kaiserpermanentejobs.org/internships",
-     "posted": ""
-    },
-    {
-     "title": "Pharmacy Intern",
-     "location": "Santa Rosa, CA, Onsite, Regular, Call-in/On-Call, Day shift, 1 hours",
-     "url": "https://www.kaiserpermanentejobs.org/job/santa-rosa/pharmacy-intern/641/105217676128",
      "posted": ""
     },
     {
@@ -107,9 +101,15 @@
      "location": "Irvine, CA, Onsite, Regular, Part-time, Variable shift, 16 hours",
      "url": "https://www.kaiserpermanentejobs.org/job/irvine/intern-pharmacist/641/104731708848",
      "posted": ""
+    },
+    {
+     "title": "Intern Pharmacist",
+     "location": "Redlands, CA, Onsite, Regular, Part-time, Variable shift, 16 hours",
+     "url": "https://www.kaiserpermanentejobs.org/job/redlands/intern-pharmacist/641/104412537808",
+     "posted": ""
     }
    ],
-   "seconds": 9.9
+   "seconds": 9.7
   },
   {
    "name": "Intuit",
@@ -234,7 +234,7 @@
      "posted": ""
     }
    ],
-   "seconds": 23.4
+   "seconds": 24.0
   },
   {
    "name": "Qualcomm",
@@ -323,7 +323,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.5
+   "seconds": 8.9
   },
   {
    "name": "ResMed",
@@ -333,7 +333,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | browser: blocked or error page (http 429, 0 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 12.2
+   "seconds": 13.2
   },
   {
    "name": "Shield AI",
@@ -353,7 +353,7 @@
    "error": "",
    "detail": "api: 0 jobs checked",
    "postings": [],
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Teradata",
@@ -384,17 +384,17 @@
     {
      "title": "Product Manager Intern - Agentic Developer Platform - 220857",
      "location": "Part Time Hybrid San Diego, CA, USA Posted 1 day ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 wee",
-     "url": "https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=1",
+     "url": "https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=3",
      "posted": ""
     },
     {
      "title": "Agentic AI Intern - 220847",
      "location": "Full Time Hybrid San Diego, CA, USA Posted 14 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 w",
-     "url": "https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=35",
+     "url": "https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=37",
      "posted": ""
     }
    ],
-   "seconds": 8.1
+   "seconds": 7.6
   },
   {
    "name": "General Atomics",
@@ -402,7 +402,7 @@
    "source": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=25539&siteid=5310#keyWordSearch=intern&locationSearch=",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 52 links, 4 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
+   "detail": "browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies'",
    "postings": [
     {
      "title": "Intern - Configuration Management",
@@ -465,7 +465,7 @@
      "posted": ""
     }
    ],
-   "seconds": 7.9
+   "seconds": 8.1
   },
   {
    "name": "Viasat",
@@ -515,7 +515,7 @@
    "error": "",
    "detail": "browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results'",
    "postings": [],
-   "seconds": 10.3
+   "seconds": 9.8
   },
   {
    "name": "Illumina",
@@ -525,7 +525,7 @@
    "error": "workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs",
    "detail": "browser: http 200, 8 links, 16 json responses, title 'Search for Jobs'",
    "postings": [],
-   "seconds": 12.6
+   "seconds": 12.9
   },
   {
    "name": "Turquoise Health",
@@ -535,7 +535,7 @@
    "error": "ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth",
    "detail": "browser: http 200, 165 links, 17 json responses, title 'Careers at Turquoise Health | Join us in fixing healthcare p'",
    "postings": [],
-   "seconds": 10.3
+   "seconds": 9.5
   },
   {
    "name": "Cortica",
@@ -555,7 +555,7 @@
    "error": "browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')",
    "detail": "",
    "postings": [],
-   "seconds": 7.0
+   "seconds": 7.2
   },
   {
    "name": "Dexcom",
@@ -565,7 +565,7 @@
    "error": "eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100",
    "detail": "browser: http 200, 8 links, 7 json responses, title 'intern at United States | Dexcom'",
    "postings": [],
-   "seconds": 7.6
+   "seconds": 8.1
   },
   {
    "name": "LPL Financial",
@@ -579,7 +579,7 @@
      "title": "New Grad Summer 2027 - Financial Service Professional (Tempe)",
      "location": "Tempe",
      "url": "https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611",
-     "posted": "Posted 26 Days Ago"
+     "posted": "Posted 27 Days Ago"
     },
     {
      "title": "New Grad Summer 2027 - Financial Service Professional (Fort Mill)",
@@ -624,7 +624,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 11.6
+   "seconds": 12.0
   },
   {
    "name": "Experian",
@@ -632,7 +632,7 @@
    "source": "https://jobs.experian.com/jobs?search=intern",
    "status": "ok",
    "error": "",
-   "detail": "api: 42 jobs checked",
+   "detail": "api: 41 jobs checked",
    "postings": [
     {
      "title": "Software Engineering Intern",
@@ -649,7 +649,7 @@
    "source": "https://careers.petco.com/search-jobs/intern",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 51 links, 32 json responses, title 'Search our Job Opportunities at Petco'",
+   "detail": "browser: http 200, 51 links, 34 json responses, title 'Search our Job Opportunities at Petco'",
    "postings": [
     {
      "title": "Intern, Accounting – Accounts Payable",
@@ -658,7 +658,7 @@
      "posted": ""
     }
    ],
-   "seconds": 10.8
+   "seconds": 11.2
   },
   {
    "name": "SDCCU",
@@ -668,7 +668,7 @@
    "error": "",
    "detail": "browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor'",
    "postings": [],
-   "seconds": 9.3
+   "seconds": 11.6
   },
   {
    "name": "Navy Federal",
@@ -733,19 +733,19 @@
      "posted": "2026-09-09"
     },
     {
-     "title": "Summer Associate Internship (Product Security Engineer)",
-     "location": "Vienna, VA, United States",
-     "url": "",
-     "posted": "2026-09-09"
-    },
-    {
      "title": "Summer Associate Internship (Consumer Lending Experience Management)",
      "location": "Vienna, VA, United States",
      "url": "",
      "posted": "2026-09-09"
     },
     {
-     "title": "Summer Associate Internship (Identity & Access Management)",
+     "title": "Intern - Year Round (Facilities Management)",
+     "location": "Pensacola, FL, United States",
+     "url": "",
+     "posted": "2026-12-28"
+    },
+    {
+     "title": "Summer Associate Internship (Product Security Engineer)",
      "location": "Vienna, VA, United States",
      "url": "",
      "posted": "2026-09-09"
@@ -757,7 +757,7 @@
      "posted": ""
     }
    ],
-   "seconds": 9.6
+   "seconds": 9.2
   },
   {
    "name": "Axos",
@@ -813,7 +813,7 @@
      "title": "Legal Intern",
      "location": "HQ - San Diego, CA",
      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Legal-Intern_JR6114",
-     "posted": "Posted 14 Days Ago"
+     "posted": "Posted 15 Days Ago"
     },
     {
      "title": "Program Management Intern",
@@ -840,7 +840,7 @@
      "posted": "Posted 30+ Days Ago"
     }
    ],
-   "seconds": 11.0
+   "seconds": 11.5
   },
   {
    "name": "Trust+Will",
@@ -895,7 +895,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.7
+   "seconds": 8.9
   },
   {
    "name": "In-N-Out",
@@ -905,7 +905,7 @@
    "error": "browser: page asks for a login (title: Login | In-N-Out)",
    "detail": "",
    "postings": [],
-   "seconds": 6.4
+   "seconds": 6.5
   },
   {
    "name": "Reef",
@@ -922,7 +922,7 @@
      "posted": ""
     }
    ],
-   "seconds": 8.1
+   "seconds": 8.0
   },
   {
    "name": "WD-40",
@@ -950,9 +950,9 @@
    "source": "https://alesmith.com/career-opportunities/",
    "status": "ok",
    "error": "",
-   "detail": "browser: http 200, 78 links, 12 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
+   "detail": "browser: http 200, 78 links, 8 json responses, title 'Career Opportunities | AleSmith Brewing Company'",
    "postings": [],
-   "seconds": 31.7
+   "seconds": 31.5
   }
  ]
 }
