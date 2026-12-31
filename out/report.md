@@ -1,48 +1,47 @@
 # Lookout scraper report
 
-Run: 2026-12-31 01:26 PT (approx) · 27 ok · 5 failed · 92 postings
+Run: 2026-12-31 09:56 PT (approx) · 26 ok · 6 failed · 90 postings
 
 | Company | Method | Status | Postings | Detail / error | Secs |
 |---|---|---|---|---|---|
-| Kaiser Permanente | browser | ok | 15 | browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 9.4 |
-| Intuit | browser | ok | 19 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 24.0 |
-| Qualcomm | browser (api fallback) | ok | 13 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 9.0 |
-| ResMed | browser (api fallback) | ok | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs | 11.5 |
-| Shield AI | lever | ok | 0 | api: 0 jobs checked | 0.4 |
-| ServiceNow | smartrecruiters | ok | 0 | api: 0 jobs checked | 0.2 |
-| Teradata | browser | ok | 5 | browser: http 200, 174 links, 9 json responses, title 'Search Careers at Teradata' | 8.0 |
-| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 4 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 7.9 |
+| Kaiser Permanente | browser | ok | 15 | browser: http 200, 73 links, 3 json responses, title 'Search our Job Opportunities at Kaiser Permanente' | 9.6 |
+| Intuit | browser | ok | 19 | browser: http 200, 112 links, 15 json responses, title 'Explore Careers at Intuit / Open Positions Available' | 24.2 |
+| Qualcomm | browser (api fallback) | ok | 13 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&start=0&num=100 | 8.0 |
+| ResMed | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs / browser: blocked or  | 14.1 |
+| Shield AI | lever | ok | 0 | api: 0 jobs checked | 0.2 |
+| ServiceNow | smartrecruiters | ok | 0 | api: 0 jobs checked | 0.3 |
+| Teradata | browser | ok | 5 | browser: http 200, 173 links, 9 json responses, title 'Search Careers at Teradata' | 7.7 |
+| General Atomics | browser | ok | 10 | browser: http 200, 52 links, 3 json responses, title 'Search Jobs at General Atomics and Affiliated Companies' | 8.5 |
 | Viasat | browser | failed | 0 | browser: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "https://careers.viasat.com/jobs?keywords=intern", waiting until "domcontentloaded"
  | 45.1 |
-| Drata | ashby | ok | 0 | api: 7 jobs checked | 0.0 |
+| Drata | ashby | ok | 0 | api: 7 jobs checked | 0.1 |
 | Cordial | greenhouse | ok | 0 | api: 8 jobs checked | 0.1 |
-| ClickUp | ashby | ok | 0 | api: 35 jobs checked | 0.0 |
-| Scripps Health | browser | ok | 0 | browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results' | 9.2 |
-| Illumina | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs / browser: b | 10.7 |
-| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 20.7 |
+| ClickUp | ashby | ok | 0 | api: 35 jobs checked | 0.1 |
+| Scripps Health | browser | ok | 0 | browser: http 200, 58 links, 4 json responses, title 'Scripps Health Careers – Job Search Results' | 10.0 |
+| Illumina | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-universityrecruiting/jobs / browser: b | 10.4 |
+| Turquoise Health | browser (api fallback) | ok | 0 | ashby api failed: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/turquoisehealth | 10.1 |
 | Cortica | greenhouse | ok | 0 | api: 54 jobs checked | 0.1 |
-| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 8.7 |
-| Dexcom | browser (api fallback) | ok | 0 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 9.0 |
-| LPL Financial | workday | ok | 10 | api: 44 jobs checked | 1.1 |
-| Experian | smartrecruiters | ok | 1 | api: 41 jobs checked | 0.4 |
-| Petco | browser | ok | 1 | browser: http 200, 51 links, 33 json responses, title 'Search our Job Opportunities at Petco' | 10.9 |
-| SDCCU | browser | ok | 0 | browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 11.3 |
-| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 8.7 |
-| Axos | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs / browser: blocked or error page (http 429, 0 | 10.5 |
-| Trust+Will | greenhouse | ok | 0 | api: 2 jobs checked | 0.0 |
-| Clear Street | greenhouse | ok | 0 | api: 28 jobs checked | 0.0 |
-| Schwab | browser | ok | 4 | browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 23.3 |
-| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 6.3 |
-| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 8.3 |
+| Aya Healthcare | browser | failed | 0 | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...') | 8.0 |
+| Dexcom | browser (api fallback) | ok | 0 | eightfold api failed: HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.dexcom.com/api/apply/v2/jobs?domain=dexcom.com&query=intern&start=0&num=100 | 8.1 |
+| LPL Financial | browser (api fallback) | ok | 8 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/University/jobs | 12.3 |
+| Experian | smartrecruiters | ok | 1 | api: 44 jobs checked | 0.3 |
+| Petco | browser | ok | 1 | browser: http 200, 51 links, 33 json responses, title 'Search our Job Opportunities at Petco' | 11.5 |
+| SDCCU | browser | ok | 0 | browser: http 200, 240 links, 11 json responses, title 'Work for San Diego’s BEST Credit Union and BEST Place to Wor' | 9.8 |
+| Navy Federal | browser | ok | 13 | browser: http 200, 109 links, 7 json responses, title 'Search Jobs - Navy Federal Credit Union Careers' | 11.0 |
+| Axos | browser (api fallback) | failed | 0 | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://axos.wd5.myworkdayjobs.com/wday/cxs/axos/Axos/jobs / browser: blocked or error page (http 429, 0 | 10.3 |
+| Trust+Will | greenhouse | ok | 0 | api: 2 jobs checked | 0.1 |
+| Clear Street | greenhouse | ok | 0 | api: 28 jobs checked | 0.1 |
+| Schwab | browser | ok | 4 | browser: http 200, 62 links, 4 json responses, title 'Search our Job Opportunities at Charles Schwab' | 9.3 |
+| In-N-Out | browser | failed | 0 | browser: page asks for a login (title: Login / In-N-Out) | 6.9 |
+| Reef | browser | ok | 1 | browser: http 200, 3 links, 16 json responses, title 'Career Center / Recruitment' | 8.5 |
 | WD-40 | browser | ok | 0 | browser: http 200, 109 links, 4 json responses, title 'Current Opportunities - WD-40 Company' | 6.0 |
-| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 8.4 |
-| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 8 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.6 |
+| Karl Strauss | browser | ok | 0 | browser: http 200, 12 links, 15 json responses, title 'Job Opportunities' | 8.5 |
+| AleSmith | browser | ok | 0 | browser: http 200, 78 links, 8 json responses, title 'Career Opportunities / AleSmith Brewing Company' | 31.0 |
 
 ## Kaiser Permanente
 - Internships ·  ·  · https://www.kaiserpermanentejobs.org/internships
-- Pharmacy Intern · South San Francisco, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours ·  · https://www.kaiserpermanentejobs.org/job/south-san-francisco/pharmacy-intern/641/104943021872
 - Pharmacy Intern · San Jose, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours ·  · https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264
 - Pharmacy Intern · Sacramento, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours ·  · https://www.kaiserpermanentejobs.org/job/sacramento/pharmacy-intern/641/103576516784
 - Consulting Master's Intern · Pleasanton, CA, Remote, Temporary, Full-time, Day shift, 40 hours ·  · https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008
@@ -56,6 +55,7 @@ Call log:
 - Intern Pharmacist · Irvine, CA, Onsite, Regular, Part-time, Variable shift, 16 hours ·  · https://www.kaiserpermanentejobs.org/job/irvine/intern-pharmacist/641/104731708848
 - Intern Pharmacist · Redlands, CA, Onsite, Regular, Part-time, Variable shift, 16 hours ·  · https://www.kaiserpermanentejobs.org/job/redlands/intern-pharmacist/641/104412537808
 - Intern Pharmacist · Victorville, CA, Onsite, Regular, Part-time, Variable shift, 16 hours ·  · https://www.kaiserpermanentejobs.org/job/victorville/intern-pharmacist/641/104104299216
+- Intern Pharmacist · Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours ·  · https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160
 
 ## Intuit
 - Internships ·  ·  · https://www.intuit.com/careers/programs/internships/
@@ -94,8 +94,8 @@ Call log:
 - Automotive Engineering Internship – Summer 2027 · San Diego, California, United States of America ·  · https://careers.qualcomm.com/careers/job/446720740553
 
 ## Teradata
-- Product Manager Intern - Agentic Developer Platform ·  · 2026-12-29T00:57:37.26Z · 
 - College & Interns ·  ·  · 
+- Product Manager Intern - Agentic Developer Platform ·  · 2026-12-29T00:57:37.26Z · 
 - Agentic AI Intern ·  · 2026-12-16T00:33:20.07Z · 
 - Product Manager Intern - Agentic Developer Platform - 220857 · Part Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 we ·  · https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=6
 - Agentic AI Intern - 220847 · Full Time Hybrid San Diego, CA, USA Posted 15 days ago Apply Our Internship Program Our Internship Program Our summer internship program lasts 10-12 w ·  · https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=40
@@ -121,8 +121,6 @@ Call log:
 - Intern 2027 - Cybersecurity Analyst · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919
 - Intern 2027 - Data Engineer · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914
 - Intern 2027 - Project Management and Business Analyst · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922
-- Intern 2027- Platform Engineer · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1
-- Intern 2027- Software Engineer · 2 Locations · Posted 30+ Days Ago · https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921
 
 ## Experian
 - Software Engineering Intern · Cyberjaya, Selangor, Malaysia · 2026-11-17 · https://jobs.smartrecruiters.com/Experian/744000161988609

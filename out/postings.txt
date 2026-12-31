@@ -1,11 +1,11 @@
-LOOKOUT SCRAPER FEED · generated 2026-12-31 01:26 Pacific (2026-12-31T09:26:25+00:00)
-27 boards read, 5 failed, 92 internship postings.
+LOOKOUT SCRAPER FEED · generated 2026-12-31 09:56 Pacific (2026-12-31T17:56:06+00:00)
+26 boards read, 6 failed, 90 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
 STATUS | Intuit | ok | browser | 
 STATUS | Qualcomm | ok | browser (api fallback) | 
-STATUS | ResMed | ok | browser (api fallback) | 
+STATUS | ResMed | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://resmed.wd3.myworkdayjobs.com/wday/cx
 STATUS | Shield AI | ok | lever | 
 STATUS | ServiceNow | ok | smartrecruiters | 
 STATUS | Teradata | ok | browser | 
@@ -22,7 +22,7 @@ STATUS | Turquoise Health | ok | browser (api fallback) |
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | ok | workday | 
+STATUS | LPL Financial | ok | browser (api fallback) | 
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
@@ -38,7 +38,6 @@ STATUS | Karl Strauss | ok | browser |
 STATUS | AleSmith | ok | browser | 
 
 POSTING | Kaiser Permanente | Internships |  |  | https://www.kaiserpermanentejobs.org/internships
-POSTING | Kaiser Permanente | Pharmacy Intern | South San Francisco, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hour |  | https://www.kaiserpermanentejobs.org/job/south-san-francisco/pharmacy-intern/641/104943021872
 POSTING | Kaiser Permanente | Pharmacy Intern | San Jose, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264
 POSTING | Kaiser Permanente | Pharmacy Intern | Sacramento, CA, Onsite, Regular, Call-in/On-Call, Evening shift, 1 hours |  | https://www.kaiserpermanentejobs.org/job/sacramento/pharmacy-intern/641/103576516784
 POSTING | Kaiser Permanente | Consulting Master's Intern | Pleasanton, CA, Remote, Temporary, Full-time, Day shift, 40 hours |  | https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008
@@ -52,6 +51,7 @@ POSTING | Kaiser Permanente | Intern Pharmacist | Downey, CA, Onsite, Regular, P
 POSTING | Kaiser Permanente | Intern Pharmacist | Irvine, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/irvine/intern-pharmacist/641/104731708848
 POSTING | Kaiser Permanente | Intern Pharmacist | Redlands, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/redlands/intern-pharmacist/641/104412537808
 POSTING | Kaiser Permanente | Intern Pharmacist | Victorville, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/victorville/intern-pharmacist/641/104104299216
+POSTING | Kaiser Permanente | Intern Pharmacist | Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
 POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
 POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
@@ -80,8 +80,8 @@ POSTING | Qualcomm | Multimedia Engineering Internship – Summer 2027 | San Die
 POSTING | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740636
 POSTING | Qualcomm | Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, Texas, United States of |  | https://careers.qualcomm.com/careers/job/446720740649
 POSTING | Qualcomm | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446720740553
-POSTING | Teradata | Product Manager Intern - Agentic Developer Platform |  | 2026-12-29T00:57:37.26Z | 
 POSTING | Teradata | College & Interns |  |  | 
+POSTING | Teradata | Product Manager Intern - Agentic Developer Platform |  | 2026-12-29T00:57:37.26Z | 
 POSTING | Teradata | Agentic AI Intern |  | 2026-12-16T00:33:20.07Z | 
 POSTING | Teradata | Product Manager Intern - Agentic Developer Platform - 220857 | Part Time Hybrid San Diego, CA, USA Posted 2 days ago Apply Our Internship Progr |  | https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform?j_idx=6
 POSTING | Teradata | Agentic AI Intern - 220847 | Full Time Hybrid San Diego, CA, USA Posted 15 days ago Apply Our Internship Prog |  | https://careers.teradata.com/jobs/220847/agentic-ai-intern?j_idx=40
@@ -103,8 +103,6 @@ POSTING | LPL Financial | Intern 2027 - Product Analyst | 2 Locations | Posted 3
 POSTING | LPL Financial | Intern 2027 - Cybersecurity Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919
 POSTING | LPL Financial | Intern 2027 - Data Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914
 POSTING | LPL Financial | Intern 2027 - Project Management and Business Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922
-POSTING | LPL Financial | Intern 2027- Platform Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1
-POSTING | LPL Financial | Intern 2027- Software Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921
 POSTING | Petco | Intern, Accounting – Accounts Payable |  |  | https://careers.petco.com/job/san-antonio/intern-accounting-accounts-payable/47428/101142234992
 POSTING | Navy Federal | Year-Round Interns |  |  | https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#interns
 POSTING | Navy Federal | Summer Associate Internships |  |  | https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#associates
