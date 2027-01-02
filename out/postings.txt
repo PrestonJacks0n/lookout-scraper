@@ -1,5 +1,5 @@
-LOOKOUT SCRAPER FEED · generated 2027-01-01 22:10 Pacific (2027-01-02T06:10:15+00:00)
-26 boards read, 6 failed, 79 internship postings.
+LOOKOUT SCRAPER FEED · generated 2027-01-02 05:42 Pacific (2027-01-02T13:42:39+00:00)
+26 boards read, 6 failed, 84 internship postings.
 STATUS lines: company | ok or failed | how it was read | error. POSTING lines: company | title | location | posted | url.
 
 STATUS | Kaiser Permanente | ok | browser | 
@@ -17,12 +17,12 @@ STATUS | Drata | ok | ashby |
 STATUS | Cordial | ok | greenhouse | 
 STATUS | ClickUp | ok | ashby | 
 STATUS | Scripps Health | ok | browser | 
-STATUS | Illumina | ok | browser (api fallback) | 
+STATUS | Illumina | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://illumina.wd1.myworkdayjobs.com/wday/
 STATUS | Turquoise Health | ok | browser (api fallback) | 
 STATUS | Cortica | ok | greenhouse | 
 STATUS | Aya Healthcare | failed | browser | browser: blocked or error page (http 403, 2 links, 0 json responses, title 'Just a moment...')
 STATUS | Dexcom | ok | browser (api fallback) | 
-STATUS | LPL Financial | failed | browser (api fallback) | workday api failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/w
+STATUS | LPL Financial | ok | browser (api fallback) | 
 STATUS | Experian | ok | smartrecruiters | 
 STATUS | Petco | ok | browser | 
 STATUS | SDCCU | ok | browser | 
@@ -53,24 +53,21 @@ POSTING | Kaiser Permanente | Intern Pharmacist | Redlands, CA, Onsite, Regular,
 POSTING | Kaiser Permanente | Intern Pharmacist | Victorville, CA, Onsite, Regular, Part-time, Variable shift, 16 hours |  | https://www.kaiserpermanentejobs.org/job/victorville/intern-pharmacist/641/104104299216
 POSTING | Kaiser Permanente | Intern Pharmacist | Baldwin Park, CA, Onsite, Regular, Part-time, Variable shift, 24 hours |  | https://www.kaiserpermanentejobs.org/job/baldwin-park/intern-pharmacist/641/104104298160
 POSTING | Intuit | Internships |  |  | https://www.intuit.com/careers/programs/internships/
-POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
-POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
-POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-POSTING | Intuit | Summer 2027: AI Science Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
-POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, GBSG | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
-POSTING | Intuit | Summer 2027: PhD AI Research Intern | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
-POSTING | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Multiple Locations Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Consumer Group | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
-POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
-POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
-POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
-POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California Save |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
-POSTING | Intuit | Summer 2027: MBA Business Operations Intern, Consumer Group | San Diego, California Save |  | https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128
+POSTING | Intuit | Summer 2027 Product Manager Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632
+POSTING | Intuit | Summer 2027: Product Design Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648
 POSTING | Intuit | Summer 2027: Design Technologist Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
+POSTING | Intuit | Summer 2027: AI Science Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536
 POSTING | Intuit | Summer 2027: Cybersecurity Compliance Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, GBSG | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576
+POSTING | Intuit | Summer 2027: PhD AI Research Intern | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776
+POSTING | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Multiple Locations |  | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Consumer Group | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560
+POSTING | Intuit | Summer 2027: Strategic MBA Finance Intern, Consumer Group | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544
+POSTING | Intuit | Summer 2027: MBA Product Marketing Intern, Payments | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448
+POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Tech Eco | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624
+POSTING | Intuit | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
 POSTING | Intuit | Summer 2027: MBA Strategic Finance Intern, Corporate FP&A | Mountain View, California |  | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896
+POSTING | Intuit | Summer 2027: MBA Business Operations Intern, Consumer Group | San Diego, California |  | https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128
 POSTING | Qualcomm | Sales & Business Development Internship - Summer 2027 | San Diego, California, United States of America |  | https://careers.qualcomm.com/careers/job/446721346084
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
 POSTING | Qualcomm | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED | San Diego, California, United States of America |  | 
@@ -96,6 +93,14 @@ POSTING | General Atomics | Intern - Materials Modeling Engineering |  |  | http
 POSTING | General Atomics | Intern - Research & Development |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238167
 POSTING | General Atomics | Intern - Accounting |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5238363
 POSTING | General Atomics | Intern - Nuclear Engineering |  |  | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5310&PageType=JobDetails&jobid=5234630
+POSTING | LPL Financial | New Grad Summer 2027 - Financial Service Professional (Tempe) | Tempe | Posted 30 Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611
+POSTING | LPL Financial | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | Fort Mill/Charlotte | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598
+POSTING | LPL Financial | Intern 2027 - Business Development | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926
+POSTING | LPL Financial | Intern 2027 - Transition Support Partner | Fort Mill/Charlotte | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345
+POSTING | LPL Financial | Intern 2027 - Product Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918
+POSTING | LPL Financial | Intern 2027 - Cybersecurity Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919
+POSTING | LPL Financial | Intern 2027 - Data Engineer | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914
+POSTING | LPL Financial | Intern 2027 - Project Management and Business Analyst | 2 Locations | Posted 30+ Days Ago | https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Business-Analyst-and-Project-Management_R-052922
 POSTING | Petco | Intern, Accounting – Accounts Payable |  |  | https://careers.petco.com/job/san-antonio/intern-accounting-accounts-payable/47428/101142234992
 POSTING | Navy Federal | Year-Round Interns |  |  | https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#interns
 POSTING | Navy Federal | Summer Associate Internships |  |  | https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#associates
@@ -109,8 +114,8 @@ POSTING | Navy Federal | Intern - Year Round (Facilities Management) | Pensacola
 POSTING | Navy Federal | Intern - Year Round (Desktop Request Management) | Winchester, VA, United States | 2026-12-07 | 
 POSTING | Navy Federal | Interns |  |  | 
 POSTING | Schwab | Interns |  |  | https://www.schwabjobs.com/internship-academy
-POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 Save  |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
-POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 Save  |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
+POSTING | Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO Requisition ID: 2026-126255 Application deadline: 2026-12-18 |  | https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240
+POSTING | Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | Southlake, TX Requisition ID: 2026-126262 Application deadline: 2026-12-21 |  | https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680
 POSTING | Schwab | Students | We’re all-in when it comes to developing talent – from internships and academies |  | https://www.schwabjobs.com/internship-academy
 POSTING | Reef | Intern, Materials |  |  | 
 
